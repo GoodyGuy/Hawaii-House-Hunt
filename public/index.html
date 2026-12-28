@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oʻahu house hunt</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#homes">Oʻahu house hunt</a>
+  <nav aria-label="Main">
+    <a href="#homes">Homes</a>
+    <a href="#areas">Areas</a>
+    <a href="#office">Office and commute</a>
+    <a href="#living">Living here</a>
+    <a href="#saved">Saved <span id="saved-count"></span></a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><p class="wait">Loading your homes</p></main>
+<div id="tray" class="tray" hidden></div>
+<dialog id="panel" class="panel" aria-label="Home details"></dialog>
+<dialog id="compare" class="compare" aria-label="Compare homes"></dialog>
+<dialog id="setup" class="compare setup" aria-label="Turn on the Refresh button"></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="vendor/leaflet.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

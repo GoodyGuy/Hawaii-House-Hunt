@@ -1,0 +1,408 @@
+{
+ "slug": "kahala-diamond-head",
+ "name": "Kāhala, Diamond Head and Kaimukī",
+ "tagline": "Quiet house streets, reef shoreline and Kaimukī's restaurants, close to town",
+ "summary": "This is the nearest mostly-houses area to the office that also has the ocean at its edge. Kāhala is flat, quiet and expensive, Diamond Head sits on the slope above the surf, and Kaimukī is the older, busier part where most of the food and coffee is. The shoreline is mainly shallow reef, so for an easy swim most people go to Kaimana Beach at the Waikīkī end.",
+ "bestFor": [
+  "Short drive to Nuʻuanu",
+  "Eating out and coffee in Kaimukī",
+  "Surfers who can handle reef and wind",
+  "House living near the water"
+ ],
+ "watchOuts": [
+  "The water in front of Kāhala is shallow and rocky. It is better for wading, fishing and looking at than for swimming.",
+  "No lifeguards at Waiʻalae Beach Park or below Diamond Head. The nearest guarded beach is Kaimana.",
+  "Shoreline fishing from the Natatorium to the Diamond Head Lighthouse is closed for all of 2027. It opens again on January 1, 2028.",
+  "Cars left at the Diamond Head Road lookouts get broken into. Leave nothing inside.",
+  "The Waikīkī Natatorium, next to Kaimana Beach, is closed. A major restoration was planned to run into August 2027, but we could not confirm that work has started."
+ ],
+ "beaches": [
+  {
+   "name": "Kaimana Beach (Sans Souci)",
+   "lat": 21.26299,
+   "lon": -157.82091,
+   "summary": "A small sandy beach at the quiet end of Waikīkī, between the Natatorium and the Kaimana Beach Hotel. It is the best everyday swim within reach of this area.",
+   "swim": "good",
+   "swimNote": "Shallow sand bottom behind a wide reef, calm on normal days. Kapua Channel can have a strong current, so ask the lifeguard where to go in.",
+   "snorkel": "fair",
+   "snorkelNote": "Usually calm enough to snorkel over the reef. Stay clear of the channel.",
+   "surf": "intermediate",
+   "surfNote": "No waves at the beach itself. Surfers paddle out from here to a break called Old Man's; the level shown is our estimate.",
+   "lifeguard": true,
+   "facilities": [
+    "showers",
+    "restrooms",
+    "lifeguard"
+   ],
+   "parking": "Street parking is limited and fills early. There is also a free lot across the road in Kapiʻolani Park.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/kaimana-beach/"
+  },
+  {
+   "name": "Waiʻalae Beach Park",
+   "lat": 21.27015,
+   "lon": -157.77754,
+   "summary": "Kāhala's neighborhood beach park at 4925 Kāhala Avenue, with grass, shade and picnic tables. People come to fish, windsurf and sit by the water more than to swim.",
+   "swim": "fair",
+   "swimNote": "Shallow with rock and reef in many places. Fine for a dip at higher tide with water shoes, not for laps.",
+   "snorkel": "poor",
+   "snorkelNote": "Shallow reef flat with rocky patches. Go to Kaimana or Hanauma Bay instead.",
+   "surf": "none",
+   "surfNote": "The waves break well offshore. The park is better known for windsurfing.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables"
+   ],
+   "parking": "Small free lot that fills on weekends, then nearby residential streets.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/waialae-beach-park/"
+  },
+  {
+   "name": "Kuilei Cliffs and Diamond Head Beach",
+   "lat": 21.25608,
+   "lon": -157.80495,
+   "summary": "A narrow beach below the Diamond Head Road lookouts, reached by a steep path. It is mostly used by surfers, and by walkers at low tide.",
+   "swim": "poor",
+   "swimNote": "Shallow reef close to shore, waves and no lifeguard.",
+   "snorkel": "poor",
+   "snorkelNote": "Usually windy with surf on the reef.",
+   "surf": "intermediate",
+   "surfNote": "The access point for the Cliffs and Lighthouse breaks.",
+   "lifeguard": false,
+   "facilities": [
+    "showers"
+   ],
+   "parking": "Free roadside stalls at the lookouts. They fill when the surf is good, and break-ins are common.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/kuilei-cliffs-beach-park/"
+  },
+  {
+   "name": "Lēʻahi Beach Park",
+   "lat": 21.25604,
+   "lon": -157.81444,
+   "summary": "A small grass park on a seawall along Diamond Head Road, between Waikīkī and the lighthouse. It is a sunset and wave-watching spot, not a beach for getting in the water.",
+   "swim": "poor",
+   "swimNote": "No regular sand beach. The seawall, rocks and surge make getting in and out unsafe.",
+   "snorkel": "poor",
+   "snorkelNote": "Rocky entry with wave surge.",
+   "surf": "none",
+   "surfNote": "For watching surf only.",
+   "lifeguard": false,
+   "facilities": [],
+   "parking": "A few legal roadside spaces.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/leahi-beach-park/"
+  }
+ ],
+ "surfSpots": [
+  {
+   "name": "Diamond Head Cliffs",
+   "level": "intermediate",
+   "season": "Most of the year, best on summer south swells",
+   "note": "Several soft peaks over reef, with a gentler inside section on small days. Go early: the trade wind usually roughs it up by late morning. Summer swells can get too big for learners.",
+   "lat": 21.25608,
+   "lon": -157.80495,
+   "source": "https://hawaii.com/blog/surfing-on-oahu"
+  },
+  {
+   "name": "Lighthouse",
+   "level": "expert",
+   "season": "Best on summer south swells",
+   "note": "The steeper, faster peak nearest the lighthouse, over shallow reef. For confident shortboarders.",
+   "lat": 21.25565,
+   "lon": -157.80767,
+   "source": "https://hawaii.com/blog/surfing-on-oahu"
+  }
+ ],
+ "fishing": [
+  {
+   "name": "Waiʻalae Beach Park flats",
+   "kind": "shore",
+   "note": "A shallow flat cut by sandy channels, known for bonefish (ʻōʻio) caught wading. It falls inside the Maunalua Bay rules that began in May 2025: no taking lobster, Kona crab, helmet shell or Triton's trumpet, and no night spearfishing.",
+   "lat": 21.27015,
+   "lon": -157.77754,
+   "source": "https://www.saltwatersportsman.com/?p=54603"
+  },
+  {
+   "name": "Kaimana to Diamond Head Lighthouse shoreline",
+   "kind": "shore",
+   "note": "Open in even years only. It is closed from January 1 to December 31, 2027, and opens again in 2028. In open years: hook and line, thrownet, spear (not 6 p.m. to 6 a.m.) and hand gathering only. The stretch just toward Waikīkī, from the Natatorium to the Kapahulu groin, never opens.",
+   "lat": 21.26299,
+   "lon": -157.82091,
+   "source": "https://dlnr.hawaii.gov/dar/regulated-areas/waikiki-diamond-head-shoreline-fisheries-management-area/"
+  }
+ ],
+ "hikes": [
+  {
+   "name": "Diamond Head Summit Trail",
+   "miles": 1.6,
+   "gainFt": 560,
+   "difficulty": "moderate",
+   "note": "Short, steep and exposed, with stairs at the top. Open 6 a.m. to 6 p.m., last entry 4:30 p.m., closed Christmas and New Year's Day. Go at opening for cooler air.",
+   "permit": "Hawaiʻi residents: free with state ID, no reservation. Everyone else must reserve ahead: $5 a person, plus $10 a vehicle to park. Visiting friends still need a reservation even when they come with you.",
+   "lat": 21.26352,
+   "lon": -157.80607,
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/"
+  },
+  {
+   "name": "Waʻahila Ridge Trail",
+   "miles": null,
+   "gainFt": 500,
+   "difficulty": "moderate",
+   "note": "A forest ridge walk from the back of Waʻahila Ridge State Recreation Area, above St. Louis Heights. The state lists 2.4 miles without saying if that is one way or round trip, and rates it moderate to difficult. Leashed dogs are allowed.",
+   "permit": "None. The park gate opens at 7 a.m. and closes at 6:45 p.m. in winter, 7:45 p.m. in summer.",
+   "lat": 21.30731,
+   "lon": -157.79732,
+   "source": "https://dlnr.hawaii.gov/dsp/hiking/oahu/waahila-ridge-trail/"
+  },
+  {
+   "name": "Wiliwilinui Ridge Trail",
+   "miles": 4.6,
+   "gainFt": 1275,
+   "difficulty": "moderate",
+   "note": "An access road, then a ridge trail with steps to a view over Waimānalo. It gets muddy after rain. Leashed dogs are allowed. Difficulty is our estimate from the distance and climb.",
+   "permit": "Free, but you must check in with the guard on Laukahi Street for a parking pass. Only a few passes are given at a time.",
+   "lat": 21.29897,
+   "lon": -157.76273,
+   "source": "https://hawaiibirdingtrails.hawaii.gov/?p=1658"
+  }
+ ],
+ "restaurants": [
+  {
+   "name": "The Pig and the Lady",
+   "kind": "Vietnamese and local",
+   "price": "$$$",
+   "note": "Moved from Chinatown and reopened here in October 2025. Book ahead. Parking is validated.",
+   "address": "3650 Waiʻalae Ave #120, Honolulu, HI 96816",
+   "source": "https://wanderlustyle.com/oahu-family-owned-restaurants/",
+   "lat": 21.282388,
+   "lon": -157.798187
+  },
+  {
+   "name": "Mud Hen Water",
+   "kind": "Modern Hawaiian",
+   "price": "$$$",
+   "note": "Plates built on local ingredients. Dinner Tuesday to Saturday, brunch Friday to Sunday.",
+   "address": "3452 Waiʻalae Ave, Honolulu, HI 96816",
+   "source": "https://beatofhawaii.com/get-here-fast-james-beard-honolulu-restaurants-wont-stay-the-same/",
+   "lat": 21.284443,
+   "lon": -157.802198
+  },
+  {
+   "name": "Koko Head Cafe",
+   "kind": "Brunch",
+   "price": "$$",
+   "note": "Local-style brunch, known for cornflake French toast and breakfast bibimbap.",
+   "address": "1120 12th Ave, Honolulu, HI 96816",
+   "source": "https://www.opentable.com/r/koko-head-cafe-honolulu",
+   "lat": 21.281441,
+   "lon": -157.799575
+  },
+  {
+   "name": "Alan Wong's",
+   "kind": "Hawaiʻi regional",
+   "price": "$$$",
+   "note": "The special-occasion choice, at the Kāhala Hotel. Opened to the public in April 2026. Dinner Tuesday to Saturday.",
+   "address": "5000 Kāhala Ave, Honolulu, HI 96816",
+   "source": "https://alohastatedaily.com/2026/04/08/alan-wongs-restaurant-opens-to-the-public-at-the-kahala-hotel-resort",
+   "lat": 21.271326,
+   "lon": -157.776657
+  },
+  {
+   "name": "Diamond Head Market & Grill",
+   "kind": "Plate lunch and bakery",
+   "price": "$$",
+   "note": "Grilled plates and a bakery with grab-and-go food, handy for a quick dinner at home.",
+   "address": "3158 Monsarrat Ave, Honolulu, HI 96815",
+   "source": "https://www.hawaiinewsnow.com/2025/12/07/whats-cooking-diamond-head-market-grill-welcomes-award-winning-chef-offers-holiday-specials/?outputType=amp",
+   "lat": 21.269386,
+   "lon": -157.812107
+  },
+  {
+   "name": "Rainbow Drive-In",
+   "kind": "Plate lunch",
+   "price": "$",
+   "note": "Open since 1961. Mix plates and loco moco at outdoor tables.",
+   "address": "3308 Kanaina Ave, Honolulu, HI 96815",
+   "source": "https://wanderlustyle.com/oahu-family-owned-restaurants/",
+   "lat": 21.275861,
+   "lon": -157.814759
+  },
+  {
+   "name": "Ono Seafood",
+   "kind": "Poke",
+   "price": "$",
+   "note": "Small takeaway counter where poke is mixed to order.",
+   "address": "747 Kapahulu Ave, Honolulu, HI 96816",
+   "source": "https://www.staradvertiser.com/2026/02/04/food/island-eats/kapahulu-longtime-community-gems/",
+   "lat": 21.280895,
+   "lon": -157.814078
+  },
+  {
+   "name": "Leonard's Bakery",
+   "kind": "Bakery",
+   "price": "$",
+   "note": "Hot malasadas since 1952. Expect a line. Open daily from 5:30 a.m.",
+   "address": "933 Kapahulu Ave, Honolulu, HI 96816",
+   "source": "https://wanderlustyle.com/oahu-family-owned-restaurants/",
+   "lat": 21.285066,
+   "lon": -157.813452
+  }
+ ],
+ "coffee": [
+  {
+   "name": "Coffee Talk",
+   "note": "Long-running corner café with wifi and the longest hours in Kaimukī, 6 a.m. to 8 p.m.",
+   "address": "3601 Waiʻalae Ave, Honolulu, HI 96816",
+   "source": "https://wanderlustyle.com/best-coffee-shops-oahu-work-chill-grab-go/",
+   "lat": 21.282563,
+   "lon": -157.798782
+  },
+  {
+   "name": "The Curb Kaimukī",
+   "note": "Specialty coffee and pastries by day, natural wine in the evening.",
+   "address": "3408 Waiʻalae Ave #103, Honolulu, HI 96816",
+   "source": "https://hawaii.com/blog/editors-picks-shops-cafes",
+   "lat": 21.284959,
+   "lon": -157.803191
+  },
+  {
+   "name": "Bean About Town",
+   "note": "Roasts its own beans in the shop.",
+   "address": "3538 Waiʻalae Ave #101, Honolulu, HI 96816",
+   "source": "https://hawaii.com/blog/editors-picks-shops-cafes",
+   "lat": 21.283509,
+   "lon": -157.800379
+  },
+  {
+   "name": "Ars Cafe",
+   "note": "Small café on the Diamond Head side, good before or after a surf. 8 a.m. to 4 p.m.",
+   "address": "3116 Monsarrat Ave, Honolulu, HI 96815",
+   "source": "https://wanderlustyle.com/best-coffee-shops-oahu-work-chill-grab-go/",
+   "lat": 21.269156,
+   "lon": -157.812832
+  },
+  {
+   "name": "Kaffe Kāhala",
+   "note": "Self-serve coffee, pastries and musubi inside the Kāhala Hotel. Opened January 2026. Hotel prices, but one of the few cafés close to the Kāhala shore.",
+   "address": "5000 Kāhala Ave, Honolulu, HI 96816",
+   "source": "https://alohastatedaily.com/2026/01/16/the-kahala-hotel-resort-has-a-new-coffee-shop",
+   "lat": 21.271326,
+   "lon": -157.776657
+  }
+ ],
+ "groceries": [
+  {
+   "name": "Whole Foods Market Kāhala Mall",
+   "note": "Full-size store, open until 10 p.m. most nights.",
+   "address": "4211 Waiʻalae Ave, Suite 2000, Honolulu, HI 96816",
+   "source": "https://www.wholefoodsmarket.com/stores/honolulu",
+   "lat": 21.276536,
+   "lon": -157.786283
+  },
+  {
+   "name": "Kāhala MKT. by Foodland",
+   "note": "Local chain's smaller upscale store with prepared food, across from the mall. Daily 6 a.m. to 10 p.m.",
+   "address": "4210 Waiʻalae Ave, Suite 301, Honolulu, HI 96816",
+   "source": "https://foodland.com/?p=3413",
+   "lat": 21.27821,
+   "lon": -157.784079
+  },
+  {
+   "name": "Safeway Kapahulu",
+   "note": "Big everyday supermarket. The store page lists 24-hour opening.",
+   "address": "888 Kapahulu Ave, Honolulu, HI 96816",
+   "source": "https://local.safeway.com/safeway/hi/honolulu/888-kapahulu-ave/grocery-delivery-pickup.html",
+   "lat": 21.283888,
+   "lon": -157.813831
+  },
+  {
+   "name": "KCC Farmers Market",
+   "note": "Saturdays 7:30 to 11 a.m. at Kapiʻolani Community College. Local produce and hot food. Go early, it gets crowded.",
+   "address": "4303 Diamond Head Rd, Honolulu, HI 96816",
+   "source": "https://waikikitrolley.com/en-kcc-farmers-market-info/",
+   "lat": 21.268097,
+   "lon": -157.800405
+  }
+ ],
+ "essentials": [
+  {
+   "name": "Kāhala Mall",
+   "kind": "mall",
+   "note": "Nearly 100 shops and services plus an eight-screen cinema. Monday to Saturday 10 a.m. to 9 p.m., Sunday to 6 p.m.",
+   "address": "4211 Waiʻalae Ave, Honolulu, HI 96816",
+   "source": "https://alohastatedaily.com/2025/10/01/55-years-of-kahala-mall",
+   "lat": 21.276536,
+   "lon": -157.786283
+  },
+  {
+   "name": "City Mill Kaimukī",
+   "kind": "hardware",
+   "note": "Local hardware and home store, open daily.",
+   "address": "3086 Waiʻalae Ave, Honolulu, HI 96816",
+   "source": "https://www.citymill.com/locations",
+   "lat": 21.288593,
+   "lon": -157.810332
+  },
+  {
+   "name": "Queen's Island Urgent Care, Kāhala",
+   "kind": "hospital",
+   "note": "Walk-in urgent care, 8 a.m. to 8 p.m. daily. It is not an emergency room.",
+   "address": "1215 Hunakai St, Honolulu, HI 96816",
+   "source": "https://healthy.kaiserpermanente.org/hawaii/facilities/queens-island-urgent-care-kahala-528379",
+   "lat": 21.276819,
+   "lon": -157.788106
+  },
+  {
+   "name": "The Queen's Medical Center",
+   "kind": "hospital",
+   "note": "24-hour emergency room and the state's only Level 1 trauma center, in town near the office.",
+   "address": "1301 Punchbowl St, Honolulu, HI 96813",
+   "source": "https://www.queens.org/locations/hospitals/qmc/services/emergency/",
+   "lat": 21.30765,
+   "lon": -157.855111
+  },
+  {
+   "name": "Kaimukī Public Library",
+   "kind": "library",
+   "note": "Open Sunday to Friday, closed Saturday.",
+   "address": "1041 Koko Head Ave, Honolulu, HI 96816",
+   "source": "https://www.librarieshawaii.org/branch/kaimuki-public-library",
+   "lat": 21.27932,
+   "lon": -157.798998
+  }
+ ],
+ "transport": {
+  "driving": "Waiʻalae Avenue feeds onto H-1 westbound, and you leave the freeway near the Pali Highway, just below the office. H-1 is the slow part in the morning. If it is jammed, Waiʻalae Avenue to Beretania Street is the usual surface-street route into town.",
+  "bus": [
+   {
+    "route": "1",
+    "note": "Kāhala Mall through Kaimukī to downtown and Kalihi, from early morning until after midnight. The simplest bus toward the office.",
+    "source": "https://en.wikipedia.org/wiki/List_of_TheBus_routes"
+   },
+   {
+    "route": "2 / 2L",
+    "note": "Kāhala Mall, Diamond Head and Waikīkī to downtown. The 2L makes fewer stops and runs on weekdays.",
+    "source": "https://en.wikipedia.org/wiki/List_of_TheBus_routes"
+   },
+   {
+    "route": "14",
+    "note": "Neighborhood loop linking St. Louis Heights, Kaimukī and Maunalani Heights.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "23",
+    "note": "From Kāhala Mall out to Hawaiʻi Kai, Sandy Beach and Sea Life Park.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   }
+  ],
+  "skyline": "No station here and none planned on the current route. The nearest future stop would be in Kakaʻako, planned for 2031 and possibly later.",
+  "bike": "Kāhala is flat and easy to ride; Kaimukī is hilly. The protected lane on King Street starts closer to town. Biki bikeshare reaches Kaimukī, but the system had only about half its bikes in mid-2026, so do not count on it.",
+  "parking": "Residential streets are mostly free with no resident-permit zone that we could find. Kaimukī's shops use meters and small city lots with short limits. Around the surf lookouts and beach parks, spaces go early on weekends."
+ },
+ "hazards": [
+  "Tsunami: low streets near the Kāhala and Diamond Head shore are in the evacuation zone. Check each address on the city map, and note the larger zone used for an extreme tsunami.",
+  "Box jellyfish tend to reach the south shore 8 to 10 days after a full moon. Look for signs at Kaimana before swimming.",
+  "Reef, sea urchins and strong afternoon trade wind along Diamond Head. Wear reef shoes and keep off the coral.",
+  "Hawaiian monk seals sometimes rest on Kaimana Beach, and parts of it can be roped off without notice.",
+  "Heavy rain turns the nearshore water brown. Stay out until it clears."
+ ]
+}

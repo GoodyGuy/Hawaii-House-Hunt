@@ -1,0 +1,465 @@
+{
+ "slug": "nuuanu-manoa",
+ "name": "Nuʻuanu, Mānoa and Pacific Heights",
+ "tagline": "Green valleys and ridges minutes from the office, no beach",
+ "summary": "These are the residential valleys and ridges directly above downtown Honolulu. The drive to Nuʻuanu Avenue is short from all of them, and forest trails start at the back of the valleys. You drive to the beach, and the back of each valley is wet for much of the year.",
+ "bestFor": [
+  "The shortest commute of any area",
+  "Forest hikes close to home",
+  "Chinatown restaurants nearby",
+  "Calm-water beaches a short drive away"
+ ],
+ "watchOuts": [
+  "No beach. The closest one, Ala Moana, is about 3.5 miles from Mānoa and 5 miles from upper Nuʻuanu.",
+  "Wet and humid. Mānoa gets rain on roughly 145 days a year, so check any house for mold and ask about dehumidifiers.",
+  "Mānoa Stream flooded East Mānoa Road and Woodlawn Drive in March 2026. Check the flood zone before renting near the stream.",
+  "Pacific Heights is a steep, winding ridge road with few services. You drive for almost everything.",
+  "The Mānoa Cliff Trail is marked closed by the State. The Kaniakapūpū ruins in Nuʻuanu are also closed, and trespassers can be cited."
+ ],
+ "beaches": [
+  {
+   "name": "Ala Moana Beach and Magic Island",
+   "lat": 21.28716,
+   "lon": -157.84508,
+   "summary": "The nearest beach: a mile of sand behind a reef, plus a walled lagoon at Magic Island. About 3.5 miles from Mānoa and 5 miles from upper Nuʻuanu.",
+   "swim": "good",
+   "swimNote": "Calm most of the year. The lagoon is the easiest spot for weak swimmers.",
+   "snorkel": "poor",
+   "snorkelNote": "Not a snorkeling beach.",
+   "surf": "expert",
+   "surfNote": "Ala Moana Bowls breaks beyond the reef on the Magic Island side. It is not for beginners.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "parking"
+   ],
+   "parking": "About 1,000 free stalls, including a large lot at Magic Island. Busy on weekends.",
+   "source": "https://www.gohawaii.com/islands/oahu/things-to-do/beaches/magic-island-lagoon"
+  },
+  {
+   "name": "Kūhiō Beach, Waikīkī",
+   "lat": 21.27571,
+   "lon": -157.82535,
+   "summary": "Two walled swimming ponds in the middle of Waikīkī, with beginner surf just outside. About 4 miles from Mānoa and 6.5 from upper Nuʻuanu.",
+   "swim": "good",
+   "swimNote": "The walls keep the water shallow and calm. It can turn cloudy.",
+   "snorkel": "poor",
+   "snorkelNote": "Crowded and murky. Go to Kaimana instead.",
+   "surf": "beginner",
+   "surfNote": "Canoes and Queens are straight off the beach.",
+   "lifeguard": true,
+   "facilities": [
+    "showers",
+    "food stands",
+    "wheelchair access"
+   ],
+   "parking": "Hard to find. Expect to pay, or take the bus.",
+   "source": "https://www.gohawaii.com/islands/oahu/things-to-do/beaches/kuhio-beach"
+  },
+  {
+   "name": "Kaimana Beach (Sans Souci)",
+   "lat": 21.26371,
+   "lon": -157.82077,
+   "summary": "A small beach at the quiet Diamond Head end of Waikīkī. About 4.5 miles from Mānoa and 7 from upper Nuʻuanu.",
+   "swim": "good",
+   "swimNote": "Shallow, sandy and usually calm. Stay out of Kapua Channel, where currents can be strong.",
+   "snorkel": "fair",
+   "snorkelNote": "A shallow reef close to shore. Best on calm mornings.",
+   "surf": "none",
+   "surfNote": "The reef keeps waves away from the beach.",
+   "lifeguard": true,
+   "facilities": [
+    "showers",
+    "picnic areas",
+    "parking"
+   ],
+   "parking": "Limited street parking along Kalākaua Avenue that fills quickly.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/kaimana-beach/"
+  },
+  {
+   "name": "Hanauma Bay",
+   "lat": 21.27385,
+   "lon": -157.69397,
+   "summary": "A protected bay with the easiest reef snorkeling on this side of the island. About 11 miles from Mānoa and 14 from upper Nuʻuanu.",
+   "swim": "fair",
+   "swimNote": "Good inside the reef, but much of the bottom is coral and rock.",
+   "snorkel": "good",
+   "snorkelNote": "Lots of fish because no fishing is allowed. Go early for clear water.",
+   "surf": "none",
+   "surfNote": "",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "education center",
+    "parking"
+   ],
+   "parking": "Paid lot that fills early. Open Wednesday to Sunday, entry 6:45 a.m. to 1:30 p.m. Hawaiʻi residents with photo ID get in free with no reservation. Visitors must book and pay.",
+   "source": "https://www.honolulu.gov/dpr/hanauma-bay-nature-preserve/"
+  },
+  {
+   "name": "Kailua Beach Park",
+   "lat": 21.39728,
+   "lon": -157.7269,
+   "summary": "A long, soft-sand beach on the other side of the mountains. About 10 miles from upper Nuʻuanu, straight over the Pali.",
+   "swim": "good",
+   "swimNote": "Gentle slope and usually calm, best before the wind picks up.",
+   "snorkel": "fair",
+   "snorkelNote": "Mostly sand. Better around Popoiʻa (Flat Island).",
+   "surf": "beginner",
+   "surfNote": "Small and often choppy.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "parking"
+   ],
+   "parking": "Free lots that fill on weekends.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/kailua-beach-park/"
+  }
+ ],
+ "surfSpots": [
+  {
+   "name": "Canoes, Waikīkī",
+   "level": "beginner",
+   "season": "April to September",
+   "note": "Long, slow waves and plenty of surf schools. Watch for other learners and outrigger canoes.",
+   "lat": 21.27571,
+   "lon": -157.82535,
+   "source": "https://hawaii.com/blog/surfing-on-oahu"
+  },
+  {
+   "name": "Queens, Waikīkī",
+   "level": "intermediate",
+   "season": "April to September",
+   "note": "A well-known longboard wave next to Canoes. Learn at Canoes first.",
+   "lat": 21.27571,
+   "lon": -157.82535,
+   "source": "https://hawaii.com/blog/surfing-on-oahu"
+  },
+  {
+   "name": "Kewalos",
+   "level": "intermediate",
+   "season": "May to September",
+   "note": "Reef break off Kewalo Basin Park for confident surfers. Shallow reef and boat traffic in the channel.",
+   "lat": 21.29144,
+   "lon": -157.85771,
+   "source": "https://hawaii.com/blog/surfing-on-oahu"
+  },
+  {
+   "name": "Ala Moana Bowls",
+   "level": "expert",
+   "season": "May to September",
+   "note": "Fast left over shallow reef by the boat harbor channel. You can watch it from Magic Island.",
+   "lat": 21.28716,
+   "lon": -157.84508,
+   "source": "https://www.hawaii-guide.com/blog/hawaii-south-shore-surf-season-summer-2026"
+  }
+ ],
+ "fishing": [
+  {
+   "name": "Magic Island, Ala Moana",
+   "kind": "shore",
+   "note": "The closest shore fishing to home. Fish away from the swimming lagoon.",
+   "lat": 21.28716,
+   "lon": -157.84508,
+   "source": "https://www.gohawaii.com/islands/oahu/things-to-do/beaches/magic-island-lagoon"
+  },
+  {
+   "name": "Kaimana to Diamond Head shoreline",
+   "kind": "shore",
+   "note": "Open to fishing in even-numbered years only. Closed for all of 2027 and open again in 2028. No fishing at any time between Kapahulu groin and the Natatorium.",
+   "lat": 21.26371,
+   "lon": -157.82077,
+   "source": "https://dlnr.hawaii.gov/dar/?p=91"
+  }
+ ],
+ "hikes": [
+  {
+   "name": "Mānoa Falls Trail",
+   "miles": 1.6,
+   "gainFt": 396,
+   "difficulty": "easy",
+   "note": "Rainforest walk to a tall waterfall. Muddy and busy. Swimming at the falls is not allowed. The private lot charges about $7, less with a Hawaiʻi ID.",
+   "permit": "None",
+   "lat": 21.33238,
+   "lon": -157.80041,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/manoa-falls-trail/225"
+  },
+  {
+   "name": "Puʻu Pia Trail",
+   "miles": 2.4,
+   "gainFt": 400,
+   "difficulty": "easy",
+   "note": "Quiet forest climb to a small hilltop above Mānoa. Street parking on Alani Drive. Often muddy.",
+   "permit": "None",
+   "lat": 21.32303,
+   "lon": -157.79635,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/puu-pia-trail-manoa/243"
+  },
+  {
+   "name": "Judd Trail",
+   "miles": 1,
+   "gainFt": 96,
+   "difficulty": "easy",
+   "note": "Short loop through bamboo and ironwood in Nuʻuanu. You cross the stream on slippery rocks at the start. Dogs must be leashed.",
+   "permit": "None",
+   "lat": 21.34693,
+   "lon": -157.82081,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/judd-trail/215"
+  },
+  {
+   "name": "Nuʻuanu Trail from Judd Trail",
+   "miles": 5,
+   "gainFt": 891,
+   "difficulty": "moderate",
+   "note": "Climbs from the Judd loop to a ridge with city views. Distance includes the walk in on Judd. Pig hunters with dogs use it on Wednesdays and Sundays.",
+   "permit": "None",
+   "lat": 21.34693,
+   "lon": -157.82081,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/nuuanu-trail/241"
+  },
+  {
+   "name": "Makiki Valley Loop",
+   "miles": 2.5,
+   "gainFt": null,
+   "difficulty": "moderate",
+   "note": "Three linked forest trails from the Hawaiʻi Nature Center. Kanealole is the gentler way up and Maunalaha is steep and rocky.",
+   "permit": "None",
+   "lat": 21.31421,
+   "lon": -157.8291,
+   "source": "https://hawaii.com/blog/hiking-makiki-valley-loop-trail"
+  }
+ ],
+ "restaurants": [
+  {
+   "name": "Little Plum",
+   "kind": "Local-Asian comfort food",
+   "price": null,
+   "note": "Lunch and dinner Monday to Saturday in Mānoa Marketplace.",
+   "address": "2756 Woodlawn Dr, Ste 6-102, Honolulu, HI 96822",
+   "source": "https://www.loversxfighters.com/",
+   "lat": 21.307796,
+   "lon": -157.809403
+  },
+  {
+   "name": "Lady Elaine",
+   "kind": "Mediterranean",
+   "price": null,
+   "note": "Sister restaurant to Little Plum, with the same hours. Good for a sit-down dinner without leaving the valley.",
+   "address": "2756 Woodlawn Dr, Ste 6-102, Honolulu, HI 96822",
+   "source": "https://www.loversxfighters.com/",
+   "lat": 21.307796,
+   "lon": -157.809403
+  },
+  {
+   "name": "FEAST by Jon Matsubara",
+   "kind": "Chef-run casual",
+   "price": "$$",
+   "note": "Known for its lobster roll. Breakfast Thursday to Sunday. Most items are $14 to $35.",
+   "address": "2970 E Mānoa Rd, Honolulu, HI 96822",
+   "source": "https://alohastatedaily.com/2026/07/02/feast-by-jon-matsubara-has-a-new-local-style-breakfast/",
+   "lat": 21.310624,
+   "lon": -157.808912
+  },
+  {
+   "name": "Waiʻoli Kitchen & Bake Shop",
+   "kind": "Breakfast and bakery",
+   "price": "$$",
+   "note": "Breakfast and lunch in a historic building in upper Mānoa. Closed Mondays.",
+   "address": "2950 Mānoa Rd, Honolulu, HI 96822",
+   "source": "https://waiolikitchen.com/menu",
+   "lat": 21.31534,
+   "lon": -157.812109
+  },
+  {
+   "name": "Liliha Bakery",
+   "kind": "Diner and bakery",
+   "price": "$",
+   "note": "The original counter diner, known for coco puffs. Open daily 6 a.m. to 10 p.m.",
+   "address": "515 N Kuakini St, Honolulu, HI 96817",
+   "source": "https://www.lilihabakery.com/",
+   "lat": 21.323653,
+   "lon": -157.857604
+  },
+  {
+   "name": "Liliha Food Court",
+   "kind": "Food court",
+   "price": null,
+   "note": "Seven local vendors under one roof, open daily 10 a.m. to 9 p.m.",
+   "address": "414 N School St, Honolulu, HI 96817",
+   "source": "https://www.hawaiinewsnow.com/2026/02/14/whats-cooking-showcase-local-eats-liliha-food-court/?outputType=amp",
+   "lat": 21.320926,
+   "lon": -157.859357
+  },
+  {
+   "name": "Fête",
+   "kind": "New American",
+   "price": null,
+   "note": "Award-winning Chinatown restaurant using local ingredients. Open daily; dinner only on Sundays.",
+   "address": "2 N Hotel St, Honolulu, HI 96817",
+   "source": "https://www.fetehawaii.com/",
+   "lat": 21.311125,
+   "lon": -157.862021
+  },
+  {
+   "name": "Livestock Tavern",
+   "kind": "American",
+   "price": null,
+   "note": "Dinner Tuesday to Sunday and weekend brunch in Chinatown.",
+   "address": "49 N Hotel St, Honolulu, HI 96817",
+   "source": "https://livestocktavern.com/",
+   "lat": 21.311671,
+   "lon": -157.862543
+  }
+ ],
+ "coffee": [
+  {
+   "name": "Morning Glass Coffee",
+   "note": "Mānoa neighborhood café with breakfast. Closed Mondays.",
+   "address": "2955 E Mānoa Rd, Honolulu, HI 96822",
+   "source": "https://www.morningglasscoffee.com/",
+   "lat": 21.310434,
+   "lon": -157.809009
+  },
+  {
+   "name": "Hello Again",
+   "note": "Small coffee and matcha shop at the Chinatown end of Nuʻuanu Avenue. Open daily from 8 or 9 a.m.",
+   "address": "1121 Nuʻuanu Ave, Ste 104, Honolulu, HI 96817",
+   "source": "https://www.hawaiianelectric.com/powering-hawaiis-future/shop-small-and-support-local-where-to-grab-matcha-in-downtown-honolulu-chinatown",
+   "lat": 21.311181,
+   "lon": -157.861683
+  },
+  {
+   "name": "Aliʻi Coffee Co.",
+   "note": "Downtown café near the bottom of the valley. Open to 1 p.m. daily.",
+   "address": "35 S Beretania St, Honolulu, HI 96813",
+   "source": "https://www.hawaiianelectric.com/powering-hawaiis-future/shop-small-and-support-local-where-to-grab-matcha-in-downtown-honolulu-chinatown",
+   "lat": 21.311409,
+   "lon": -157.859543
+  },
+  {
+   "name": "Brue Bar",
+   "note": "Downtown espresso bar. Weekdays 7 a.m. to 3 p.m., weekends 8 a.m. to 2 p.m.",
+   "address": "119 Merchant St, Honolulu, HI 96813",
+   "source": "https://wanderlustyle.com/best-coffee-shops-oahu/",
+   "lat": 21.308658,
+   "lon": -157.86281
+  }
+ ],
+ "groceries": [
+  {
+   "name": "Safeway Mānoa",
+   "note": "Main supermarket for the valley, open 24 hours.",
+   "address": "2855 E Mānoa Rd, Honolulu, HI 96822",
+   "source": "https://local.safeway.com/safeway/hi/honolulu/2855-e-manoa-rd.html",
+   "lat": 21.309097,
+   "lon": -157.811402
+  },
+  {
+   "name": "Safeway Pali",
+   "note": "Closest big store for Nuʻuanu and Pacific Heights. Open 5 a.m. to 1 a.m.",
+   "address": "1360 Pali Hwy, Honolulu, HI 96813",
+   "source": "https://local.safeway.com/safeway/hi/honolulu/1360-pali-hwy/deli.html",
+   "lat": 21.312617,
+   "lon": -157.85693
+  },
+  {
+   "name": "Times Supermarket Liliha",
+   "note": "Local chain on the west side of Nuʻuanu.",
+   "address": "1425 Liliha St, Honolulu, HI 96817",
+   "source": "https://www.timessupermarkets.com/store",
+   "lat": 21.320098,
+   "lon": -157.861806
+  },
+  {
+   "name": "Mānoa Marketplace farmers market",
+   "note": "Produce, flowers and hot food on Tuesday, Thursday and Sunday, 7 a.m. to 2 p.m. Closed on holidays.",
+   "address": "2752 Woodlawn Dr, Honolulu, HI 96822",
+   "source": "https://theoahuist.com/blog/manoas-two-augusts-whats-happening-down-at-woodlawn-and-up-at-the-falls",
+   "lat": 21.307734,
+   "lon": -157.809496
+  }
+ ],
+ "essentials": [
+  {
+   "name": "The Queen’s Medical Center",
+   "kind": "hospital",
+   "note": "The state’s top-level trauma center, with a 24-hour emergency room.",
+   "address": "1301 Punchbowl St, Honolulu, HI 96813",
+   "source": "https://www.queens.org/locations/hospitals/qmc/services/emergency/",
+   "lat": 21.30765,
+   "lon": -157.855111
+  },
+  {
+   "name": "City Mill",
+   "kind": "hardware",
+   "note": "Hardware and home store on Nimitz Highway, open daily.",
+   "address": "660 N Nimitz Hwy, Honolulu, HI 96817",
+   "source": "https://www.citymill.com/locations",
+   "lat": 21.313805,
+   "lon": -157.870196
+  },
+  {
+   "name": "Mānoa Public Library",
+   "kind": "library",
+   "note": "Busy neighborhood branch beside Mānoa Marketplace, with events most weeks.",
+   "address": "2716 Woodlawn Dr, Honolulu, HI 96822",
+   "source": "https://www.librarieshawaii.org/branch/manoa-public-library/",
+   "lat": 21.307148,
+   "lon": -157.810389
+  },
+  {
+   "name": "Liliha Public Library",
+   "kind": "library",
+   "note": "Closest branch to lower Nuʻuanu. Closed Sundays and Mondays.",
+   "address": "1515 Liliha St, Honolulu, HI 96817",
+   "source": "https://www.librarieshawaii.org/branch/liliha-public-library/",
+   "lat": 21.320923,
+   "lon": -157.860748
+  }
+ ],
+ "transport": {
+  "driving": "City streets all the way, with no highway commute. A typical midweek trip from Mānoa is 12 to 18 minutes leaving at 7 a.m. and 12 to 22 minutes coming home. School and university traffic slows Mānoa and Punahou Street. From Nuʻuanu, use Nuʻuanu Avenue or Pali Highway and watch for roadwork near Wyllie Street. From Pacific Heights you wind down Pacific Heights Road first.",
+  "bus": [
+   {
+    "route": "4",
+    "note": "Nuʻuanu and Pauoa to UH Mānoa and McCully.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "5",
+    "note": "Mānoa Valley to Ala Moana Center.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "6",
+    "note": "Pauoa Valley and Mānoa Marketplace to Ala Moana Center.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "123",
+    "note": "Pacific Heights and Papakōlea to Alapaʻi Transit Center downtown.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "A Line",
+    "note": "UH Mānoa through downtown, with a connection to the Skyline rail.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   }
+  ],
+  "skyline": "No station in these neighborhoods. The line now ends at Middle Street in Kalihi, and the A Line bus connects to it.",
+  "bike": "The lower valleys are rideable, but the grades get steep toward the back and on Pacific Heights. Biki, the city bikeshare, covers downtown to Diamond Head. In 2026 most of its docks were short of bikes and the City was buying 600 more, so do not count on it yet.",
+  "parking": "Older streets are narrow, so two cars can be hard to fit. Choose a place with its own stalls. The City lists no permit-only parking zone in these valleys, but check street signs, especially near UH."
+ },
+ "hazards": [
+  "Flash flooding along Mānoa Stream. It rose from about 3 to 12 feet in March 2026, and stream clearing was scheduled from August to December 2026.",
+  "Nuʻuanu has old reservoirs above the homes. Reservoir No. 1 had to be pumped down in the March 2026 storm. Ask if a house is in a dam evacuation zone.",
+  "Falling trees and landslides on Pali Highway in heavy rain and wind. It closed in both directions in August 2026.",
+  "Slippery trails, falling rocks and fast-rising streams on the valley hikes.",
+  "Not in a tsunami evacuation zone at the spots checked, but the south shore beaches are at sea level. Box jellyfish reach Waikīkī and Ala Moana about 8 to 10 days after each full moon."
+ ]
+}

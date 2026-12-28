@@ -1,0 +1,450 @@
+{
+ "slug": "kaneohe",
+ "name": "Kāneʻohe",
+ "tagline": "Green bayside suburb with fishing, boating and easy shopping",
+ "summary": "Kāneʻohe is a spread-out suburb between steep green cliffs and the largest sheltered bay in Hawaiʻi. It has the shortest drive to Nuʻuanu of the windward towns and plenty of everyday shopping. It is a boating and fishing bay more than a beach town, so most people drive to Kailua to swim.",
+ "bestFor": [
+  "Fishing, kayaking and boating on the bay",
+  "A shorter windward commute",
+  "Everyday shopping close to home",
+  "Mountain views and green space"
+ ],
+ "watchOuts": [
+  "There is no good swimming beach in town. The bay shore is mostly mudflats and seawalls, and the closest good sand is in Kailua.",
+  "Bay water is often murky, and nearby Kahaluʻu Beach Park failed 92% of recent water tests. Stay out after rain.",
+  "It rains more here than on the south shore, and heavy storms cause flash floods and mudslides on main roads.",
+  "Haʻikū Stairs (Stairway to Heaven) is closed, is being taken down, and hikers there get arrested for trespassing.",
+  "Do not plan on the Puʻu Māʻeliʻeli trail. It crosses private land and is reported closed to the public."
+ ],
+ "beaches": [
+  {
+   "name": "Kualoa Regional Park",
+   "lat": 21.51395,
+   "lon": -157.83707,
+   "summary": "A big grassy park facing Mokoliʻi, the small cone-shaped island offshore, with a long narrow beach. Best for picnics, camping and easy wading.",
+   "swim": "fair",
+   "swimNote": "Shallow with rocky patches. Do not try to wade back from Mokoliʻi as the tide rises. People have drowned.",
+   "snorkel": "fair",
+   "snorkelNote": "Guides disagree. Some fish on calm, clear days, cloudy at other times.",
+   "surf": "none",
+   "surfNote": "The reef and shallow water keep waves small at the beach.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "camping by permit",
+    "parking"
+   ],
+   "parking": "Large free lots. Gates are open 7 a.m. to 8 p.m. The City lists a daily lifeguard tower, but the State says weekends and holidays only outside summer.",
+   "source": "https://www.honolulu.gov/dpr/kualoa-regional-park/"
+  },
+  {
+   "name": "Kahana Bay Beach Park",
+   "lat": 21.5554,
+   "lon": -157.87277,
+   "summary": "A calm, curved bay below steep valley walls, up the coast past Kualoa.",
+   "swim": "fair",
+   "swimNote": "Gentle and shallow, but the stream makes the water murky. No lifeguard.",
+   "snorkel": "poor",
+   "snorkelNote": "Too cloudy most days.",
+   "surf": "none",
+   "surfNote": "Small waves at the beach. The reef break at the south end is a separate, advanced spot.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "camping by permit",
+    "parking"
+   ],
+   "parking": "Free lot off Kamehameha Highway.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/kahana-bay-beach-park/"
+  },
+  {
+   "name": "Kāneʻohe Sandbar (Ahu o Laka)",
+   "lat": 21.44309,
+   "lon": -157.81065,
+   "summary": "A wide sandbar in the middle of the bay where you can stand in shallow water. You need a boat, kayak or tour to get there.",
+   "swim": "good",
+   "swimNote": "Shallow and calm at low tide. Watch the wind and boat traffic on the way out.",
+   "snorkel": "good",
+   "snorkelNote": "Reefs around the edges have fish and turtles. Visibility is usually 10 to 30 feet.",
+   "surf": "none",
+   "surfNote": "",
+   "lifeguard": false,
+   "facilities": [],
+   "parking": "Park at Heʻeia Kea Small Boat Harbor. The map pin is the harbor, not the sandbar. Alcohol is banned on the sandbar on the big summer holiday weekends.",
+   "source": "https://www.hawaiiactivities.com/travelguide/snorkeling-at-kaneohe-sandbar-marine-life-visibility-best-spots"
+  },
+  {
+   "name": "Kailua Beach Park",
+   "lat": 21.39728,
+   "lon": -157.7269,
+   "summary": "The closest good swimming beach to Kāneʻohe, in the next town over. Long, sandy and usually calm.",
+   "swim": "good",
+   "swimNote": "Gentle slope, calmest in the morning.",
+   "snorkel": "fair",
+   "snorkelNote": "Mostly sand near shore. Better around Popoiʻa (Flat Island).",
+   "surf": "beginner",
+   "surfNote": "Small and often choppy.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "parking"
+   ],
+   "parking": "Free lots that fill on weekends.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/kailua-beach-park/"
+  },
+  {
+   "name": "Kalama Beach Park",
+   "lat": 21.40415,
+   "lon": -157.74048,
+   "summary": "The quieter north end of Kailua Beach, and the side closest to Kāneʻohe.",
+   "swim": "fair",
+   "swimNote": "A little rougher than Kailua Beach Park.",
+   "snorkel": "poor",
+   "snorkelNote": "Sandy bottom.",
+   "surf": "beginner",
+   "surfNote": "Bodyboarding and small beach-break waves.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "lawn",
+    "parking"
+   ],
+   "parking": "One small free lot.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/kalama-beach-park/"
+  }
+ ],
+ "surfSpots": [
+  {
+   "name": "Crouching Lion",
+   "level": "expert",
+   "season": "Autumn to spring",
+   "note": "A fast, hollow right over sharp reef at the south end of Kahana Bay. It needs a northeast swell. Long paddle, strong currents and murky water after rain.",
+   "lat": 21.55964,
+   "lon": -157.86261,
+   "source": "https://surfnerd.com/surf-forecast/crouching-lion"
+  },
+  {
+   "name": "Flat Island (Popoiʻa), Kailua",
+   "level": "beginner",
+   "season": "Year-round, rarely big",
+   "note": "The nearest easy longboard wave. Long paddle and a shallow reef, so avoid low tide.",
+   "lat": 21.39551,
+   "lon": -157.72233,
+   "source": "https://www.surfline.com/travel/united-states/hawaii/honolulu-county/o-ahu/kailua-surfing-and-beaches/5847486"
+  }
+ ],
+ "fishing": [
+  {
+   "name": "Heʻeia Kea Wharf",
+   "kind": "pier",
+   "note": "The main public pier on the bay. You may use one line with up to two hooks, and up to 10 small crab nets.",
+   "lat": 21.44309,
+   "lon": -157.81065,
+   "source": "https://dlnr.hawaii.gov/dar/?p=799"
+  },
+  {
+   "name": "Kāneʻohe Bay by kayak or boat",
+   "kind": "boat",
+   "note": "Sheltered water, with a ramp at Heʻeia Kea. No fishing is allowed on the reefs around Coconut Island (Moku o Loʻe).",
+   "lat": 21.44283,
+   "lon": -157.8102,
+   "source": "https://www.moontravelguides.com/travel/outdoors/fishing-on-windward-oahu"
+  },
+  {
+   "name": "Loko Waimaluhia, Hoʻomaluhia Botanical Garden",
+   "kind": "pond",
+   "note": "Free catch-and-release fishing on Wednesdays and Saturdays, by online reservation. It was paused after the August 2026 storm, so check the booking page first.",
+   "lat": 21.39565,
+   "lon": -157.80919,
+   "source": "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/"
+  },
+  {
+   "name": "Kahana Bay",
+   "kind": "shore",
+   "note": "Shore fishing from the beach and from highway pull-offs between Kualoa and Kahana.",
+   "lat": 21.5554,
+   "lon": -157.87277,
+   "source": "https://www.moontravelguides.com/travel/outdoors/fishing-on-windward-oahu"
+  }
+ ],
+ "hikes": [
+  {
+   "name": "Hoʻomaluhia Botanical Garden walk",
+   "miles": null,
+   "gainFt": null,
+   "difficulty": "easy",
+   "note": "Garden roads and paths under the cliffs. The walk from the education center to the lake takes about 20 minutes. Open 9 a.m. to 4 p.m., closed Thursdays.",
+   "permit": "None, free entry",
+   "lat": 21.39565,
+   "lon": -157.80919,
+   "source": "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/"
+  },
+  {
+   "name": "Nakoa Trail, Kahana Valley",
+   "miles": 2.5,
+   "gainFt": 400,
+   "difficulty": "moderate",
+   "note": "Rainforest loop with stream crossings. Do not go when rain is likely. The walk up the valley road to reach it adds distance. Sign in at the check-in station.",
+   "permit": "None, sign in on arrival",
+   "lat": 21.55023,
+   "lon": -157.88172,
+   "source": "https://dlnr.hawaii.gov/dsp/hiking/oahu/nakoa-trail/"
+  },
+  {
+   "name": "Kapaʻeleʻele Trail, Kahana",
+   "miles": 1.2,
+   "gainFt": 130,
+   "difficulty": "easy",
+   "note": "Short loop to a lookout over Kahana Bay. One steep, slippery stretch on the way down.",
+   "permit": "None",
+   "lat": 21.55489,
+   "lon": -157.87672,
+   "source": "https://dlnr.hawaii.gov/dsp/hiking/oahu/kapaeleele-trail/"
+  },
+  {
+   "name": "Maunawili Trail from the Pali lookout side",
+   "miles": null,
+   "gainFt": 500,
+   "difficulty": "moderate",
+   "note": "Long, fairly level trail along the base of the cliffs, 10 miles one way. Turn back when you like. Muddy after rain, and parking at the overlook is limited to 2 hours.",
+   "permit": "None",
+   "lat": 21.36339,
+   "lon": -157.78127,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/maunawili-trail/193"
+  }
+ ],
+ "restaurants": [
+  {
+   "name": "Haleʻiwa Joe’s Haʻikū Gardens",
+   "kind": "Seafood and steak",
+   "price": null,
+   "note": "Open-air dining room above a garden and pond. Dinner only, nightly from 4 p.m.",
+   "address": "46-336 Haʻikū Rd, Kāneʻohe, HI 96744",
+   "source": "https://www.haleiwajoes.com/",
+   "lat": 21.415843,
+   "lon": -157.815016
+  },
+  {
+   "name": "Adela’s Country Eatery",
+   "kind": "Local noodles and plates",
+   "price": "$$",
+   "note": "Fresh noodles made with taro, breadfruit and other local crops, from about $18. Mostly takeout.",
+   "address": "45-1151 Kamehameha Hwy, Kāneʻohe, HI 96744",
+   "source": "https://www.adelascountryeatery.com/menus/",
+   "lat": 21.417622,
+   "lon": -157.801681
+  },
+  {
+   "name": "Waiāhole Poi Factory",
+   "kind": "Hawaiian",
+   "price": "$",
+   "note": "Hawaiian plates and fresh poi in an old roadside poi factory. Most plates are $12 to $20. Closed Tuesdays. There is a second counter at Windward Mall.",
+   "address": "48-140 Kamehameha Hwy, Kāneʻohe, HI 96744",
+   "source": "https://www.waiaholepoifactory.com/menu",
+   "lat": 21.482173,
+   "lon": -157.845069
+  },
+  {
+   "name": "Everest Grill",
+   "kind": "Indian and Nepali",
+   "price": "$$",
+   "note": "Opened in 2026. Curries run about $16 to $21. Closed Tuesdays, with a small lot.",
+   "address": "46-138 Kahuhipa St, Kāneʻohe, HI 96744",
+   "source": "https://alohastatedaily.com/2026/05/27/everest-grill-offers-indian-and-nepali-cuisine-in-windward-oahu/",
+   "lat": 21.41729,
+   "lon": -157.803745
+  },
+  {
+   "name": "Tanaka Ramen & Izakaya",
+   "kind": "Japanese",
+   "price": null,
+   "note": "Opened at Windward Mall in May 2026. Open daily for lunch and dinner.",
+   "address": "46-056 Kamehameha Hwy, Kāneʻohe, HI 96744",
+   "source": "https://www.hawaiimomblog.com/2026/05/tanaka-ramen-izakaya-expands-to.html",
+   "lat": 21.420091,
+   "lon": -157.80313
+  },
+  {
+   "name": "Ayame Curry & Ramen House",
+   "kind": "Japanese curry and ramen",
+   "price": null,
+   "note": "Reopened in October 2026 after a renovation. In Windward City Shopping Center.",
+   "address": "45-480 Kāneʻohe Bay Dr, Kāneʻohe, HI 96744",
+   "source": "https://www.hawaiimomblog.com/2026/10/ayame-curry-ramen-house-re-opens.html",
+   "lat": 21.401554,
+   "lon": -157.79888
+  },
+  {
+   "name": "HI Cravings",
+   "kind": "Açaí bowls",
+   "price": "$",
+   "note": "Bowls from about $8 to $19. Moved into Windward City in May 2026. Closed Mondays.",
+   "address": "45-480 Kāneʻohe Bay Dr, Ste B03, Kāneʻohe, HI 96744",
+   "source": "https://alohastatedaily.com/2026/05/18/this-acai-bowl-shop-has-a-new-location-in-kaneohe/",
+   "lat": 21.401554,
+   "lon": -157.79888
+  }
+ ],
+ "coffee": [
+  {
+   "name": "Bean on the Green",
+   "note": "Coffee stand at the Bay View golf course. Friday to Sunday, 8 a.m. to 2 p.m.",
+   "address": "45-285 Kāneʻohe Bay Dr, Kāneʻohe, HI 96744",
+   "source": "https://alohastatedaily.com/2026/06/04/bean-on-the-green-is-launching-viral-dot-cake-inspired-lattes/",
+   "lat": 21.405835,
+   "lon": -157.788677
+  },
+  {
+   "name": "Da One Stop Shop",
+   "note": "Small bakery with coffee and matcha, opened in October 2026. Tuesday to Friday, 8 a.m. to noon.",
+   "address": "46-018 Kamehameha Hwy, Ste 205, Kāneʻohe, HI 96744",
+   "source": "https://alohastatedaily.com/2026/11/27/da-one-stop-shop-is-now-open-in-kaneohe/",
+   "lat": 21.41882,
+   "lon": -157.802406
+  },
+  {
+   "name": "Kukane St. Stand",
+   "note": "Neighborhood coffee and bake stand run on the honor system. Monday, Wednesday and Friday mornings. No street address is published.",
+   "address": null,
+   "source": "https://alohastatedaily.com/2026/05/13/kukane-street-stand-is-a-new-bake-stand-in-kaneohe/"
+  },
+  {
+   "name": "Starbucks, Windward City",
+   "note": "The dependable daily option. There is another at Windward Mall.",
+   "address": "45-480 Kāneʻohe Bay Dr, Kāneʻohe, HI 96744",
+   "source": "https://www.windwardcity.com/directory/",
+   "lat": 21.401554,
+   "lon": -157.79888
+  }
+ ],
+ "groceries": [
+  {
+   "name": "Foodland",
+   "note": "Local supermarket in Windward City Shopping Center.",
+   "address": "45-480 Kāneʻohe Bay Dr, Kāneʻohe, HI 96744",
+   "source": "https://www.windwardcity.com/directory/",
+   "lat": 21.401554,
+   "lon": -157.79888
+  },
+  {
+   "name": "Safeway",
+   "note": "Large supermarket near Windward Mall, open late.",
+   "address": "46-065 Kamehameha Hwy, Kāneʻohe, HI 96744",
+   "source": "https://local.safeway.com/safeway/hi/kaneohe.html",
+   "lat": 21.421418,
+   "lon": -157.803768
+  },
+  {
+   "name": "Times Supermarket Kāneʻohe",
+   "note": "Local chain in the middle of town.",
+   "address": "45-934 Kamehameha Hwy, Kāneʻohe, HI 96744",
+   "source": "https://www.timessupermarkets.com/store",
+   "lat": 21.413976,
+   "lon": -157.800337
+  },
+  {
+   "name": "Times Supermarket Koʻolau",
+   "note": "Handy for the Kahaluʻu and ʻĀhuimanu end of town.",
+   "address": "47-388 Hui Iwa St, Kāneʻohe, HI 96744",
+   "source": "https://www.timessupermarkets.com/store",
+   "lat": 21.437801,
+   "lon": -157.827554
+  },
+  {
+   "name": "Target, Windward Mall",
+   "note": "Groceries plus household basics in one stop.",
+   "address": "46-056 Kamehameha Hwy, Kāneʻohe, HI 96744",
+   "source": "https://www.windwardmall.com/directory/",
+   "lat": 21.420091,
+   "lon": -157.80313
+  }
+ ],
+ "essentials": [
+  {
+   "name": "Adventist Health Castle",
+   "kind": "hospital",
+   "note": "Nearest hospital, just over the Kailua line, with a 24-hour emergency room.",
+   "address": "640 ʻUlukahiki St, Kailua, HI 96734",
+   "source": "https://www.adventisthealth.org/castle/services/emergency-care/",
+   "lat": 21.381068,
+   "lon": -157.758336
+  },
+  {
+   "name": "Windward Mall",
+   "kind": "mall",
+   "note": "Target, Ross, a cinema, a clinic and a Planet Fitness gym.",
+   "address": "46-056 Kamehameha Hwy, Kāneʻohe, HI 96744",
+   "source": "https://www.windwardmall.com/directory/",
+   "lat": 21.420091,
+   "lon": -157.80313
+  },
+  {
+   "name": "City Mill",
+   "kind": "hardware",
+   "note": "Hardware and home store, open daily from 7 a.m.",
+   "address": "46-209 Kahuhipa St, Kāneʻohe, HI 96744",
+   "source": "https://www.citymill.com/locations",
+   "lat": 21.415335,
+   "lon": -157.807068
+  },
+  {
+   "name": "Longs Drugs, Windward City",
+   "kind": "pharmacy",
+   "note": "Pharmacy and general store.",
+   "address": "45-480 Kāneʻohe Bay Dr, Kāneʻohe, HI 96744",
+   "source": "https://www.windwardcity.com/directory/",
+   "lat": 21.401554,
+   "lon": -157.79888
+  },
+  {
+   "name": "Kāneʻohe Public Library",
+   "kind": "library",
+   "note": "Listing regular hours and January 2027 events after a long closure for construction. Free parking.",
+   "address": "45-829 Kamehameha Hwy, Kāneʻohe, HI 96744",
+   "source": "https://www.librarieshawaii.org/branch/kaneohe-public-library/",
+   "lat": 21.412095,
+   "lon": -157.799378
+  }
+ ],
+ "transport": {
+  "driving": "Likelike Highway (63) is the usual route, about 10 miles to Nuʻuanu. A typical midweek trip takes 20 to 35 minutes leaving at 7 a.m. and 18 to 35 minutes coming home. Pali Highway (61) and H-3 are the backups. Weekday morning traffic and storm damage slow it down. In late December 2026 the State still listed the H-3 on-ramp from Pali-bound Kamehameha Highway as closed around the clock for culvert repairs.",
+  "bus": [
+   {
+    "route": "60",
+    "note": "Windward Mall over Likelike Highway to downtown and Ala Moana Center. The other end runs up the coast to Haleʻiwa.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "61",
+    "note": "Windward Mall to Kalihi Transit Center.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "65",
+    "note": "ʻĀhuimanu and Kāneʻohe over the Pali to downtown and Ala Moana Center.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "86 Express",
+    "note": "Weekdays only: to downtown in the morning, back in the afternoon.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   }
+  ],
+  "skyline": "No Skyline rail station on this side of the island. Bus 61 goes to Kalihi Transit Center, beside the end of the rail line.",
+  "bike": "Harder than Kailua. Bikeways on Kamehameha Highway and Kāneʻohe Bay Drive are still on City and State project lists, so expect to ride with traffic.",
+  "parking": "The City lists no permit-only parking zone here, and the shopping centers have their own lots. Ask how many stalls come with the house and read the street signs before you count on curb parking for guests."
+ },
+ "hazards": [
+  "Flash floods and mudslides. In the August 2026 storm a slide closed Kahekili Highway between Haʻikū Road and Hui Iwa Street.",
+  "Tsunami: low ground at Kahaluʻu is in the evacuation zone for any warning. The bay shore along Kāneʻohe Bay Drive is in the wider zone for an extreme warning. The Windward Mall area is outside both.",
+  "Runoff turns the bay brown after rain and carries bacteria. Wait for clear water before swimming.",
+  "Rising tide and current between Kualoa and Mokoliʻi have drowned people walking back.",
+  "Boat traffic and shallow reefs on the way to the sandbar."
+ ]
+}

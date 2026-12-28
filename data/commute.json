@@ -1,0 +1,19 @@
+{
+  "office": { "address": "1755 Nuʻuanu Avenue, 2nd Floor, Honolulu, HI 96817", "lat": 21.3189289, "lon": -157.8533484 },
+  "note": "Google Maps typical traffic for a normal Wednesday, read on December 28, 2026. Morning leaves home at 7:00 AM, midday at 11:00 AM, evening leaves the office at 4:45 PM.",
+  "anchors": [
+    { "id": "kailua", "area": "kailua", "name": "Kailua", "lat": 21.4021, "lon": -157.7394, "morning": [20, 45], "midday": [20, 35], "evening": [22, 45], "miles": 11.2, "via": "Pali Highway (HI-61)" },
+    { "id": "kaneohe", "area": "kaneohe", "name": "Kāneʻohe", "lat": 21.4180, "lon": -157.8030, "morning": [20, 35], "midday": [18, 30], "evening": [18, 35], "miles": 10.1, "via": "Likelike Highway (HI-63)" },
+    { "id": "manoa", "area": "nuuanu-manoa", "name": "Mānoa", "lat": 21.3090, "lon": -157.8100, "morning": [12, 18], "midday": [10, 16], "evening": [12, 22], "miles": 3.6, "via": "ʻAuwaiolimu Street" },
+    { "id": "kahala", "area": "kahala-diamond-head", "name": "Kāhala", "lat": 21.2800, "lon": -157.7880, "morning": [14, 24], "midday": [10, 18], "evening": [12, 22], "miles": 6.2, "via": "H-1" },
+    { "id": "hawaii-kai", "area": "hawaii-kai", "name": "Hawaiʻi Kai", "lat": 21.2890, "lon": -157.7100, "morning": [28, 60], "midday": [18, 30], "evening": [22, 40], "miles": 11.9, "via": "Kalanianaʻole Highway and H-1" },
+    { "id": "waikiki", "area": "waikiki-kakaako", "name": "Waikīkī", "lat": 21.2790, "lon": -157.8260, "morning": [14, 26], "midday": [14, 26], "evening": [16, 35], "miles": 4.7, "via": "H-1" },
+    { "id": "ko-olina", "area": "kapolei-ewa", "name": "Ko Olina", "lat": 21.3400, "lon": -158.1200, "morning": [55, 90], "midday": [30, 40], "evening": [45, 85], "miles": 24.5, "via": "H-1" },
+    { "id": "ewa", "area": "kapolei-ewa", "name": "ʻEwa Beach", "lat": 21.3160, "lon": -158.0080, "morning": [50, 100], "midday": [28, 50], "evening": [45, 90], "miles": 21.3, "via": "Fort Weaver Road and H-1" },
+    { "id": "haleiwa", "area": "north-shore", "name": "Haleʻiwa", "lat": 21.5900, "lon": -158.1040, "morning": [55, 85], "midday": [40, 60], "evening": [50, 90], "miles": 29.0, "via": "H-2 and H-1" },
+    { "id": "hauula", "area": "north-shore", "name": "Hauʻula", "lat": 21.6130, "lon": -157.9110, "morning": [50, 80], "midday": [50, 70], "evening": [50, 75], "miles": 28.3, "via": "Kamehameha Highway (HI-83)" },
+    { "id": "maili", "area": "waianae", "name": "Māʻili", "lat": 21.4250, "lon": -158.1770, "morning": [60, 100], "midday": [40, 60], "evening": [50, 100], "miles": 30.6, "via": "Farrington Highway and H-1" },
+    { "id": "makaha", "area": "waianae", "name": "Mākaha", "lat": 21.4700, "lon": -158.2150, "morning": [70, 120], "midday": [45, 75], "evening": [60, 110], "miles": 34.7, "via": "Farrington Highway and H-1" },
+    { "id": "aiea", "area": "central", "name": "ʻAiea", "lat": 21.3870, "lon": -157.9330, "morning": [28, 55], "midday": [16, 24], "evening": [18, 40], "miles": 11.9, "via": "H-201 and H-1" }
+  ]
+}

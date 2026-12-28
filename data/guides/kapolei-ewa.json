@@ -1,0 +1,457 @@
+{
+ "slug": "kapolei-ewa",
+ "name": "Kapolei, Ko Olina and ʻEwa Beach",
+ "tagline": "Newer suburbs with big stores, calm lagoons and a hard commute",
+ "summary": "This is Oʻahu’s fast-growing west side: newer houses, large shopping centers and dry, sunny weather. Ko Olina has four man-made swimming lagoons, and White Plains is one of the easier places on the island to learn to surf. The trade is the morning drive into Honolulu, which is among the slowest on the island.",
+ "bestFor": [
+  "Newer homes with parking",
+  "Calm lagoon swimming all year",
+  "Learning to surf at White Plains",
+  "Shopping, groceries and a hospital close by"
+ ],
+ "watchOuts": [
+  "The morning H-1 drive to town is long and one crash can stall it for hours. One local guide updated in December 2026 estimates 45 to 90 minutes or more.",
+  "Skyline trains stop at Middle Street in Kalihi, so you still need a bus to reach downtown or Nuʻuanu.",
+  "City lifeguards do not cover the Ko Olina lagoons, White Plains or ʻEwa Beach. Kahe Point is the one city-guarded beach here.",
+  "Ko Olina’s lagoon rules ban fishing, pets, scuba and personal surfboards, and the free public lots are small.",
+  "Construction is constant. A new Kapolei freeway ramp project runs to about April 2027, and part of the Ko Olina entrance is being rebuilt for a 2028 opening."
+ ],
+ "beaches": [
+  {
+   "name": "Ulua Lagoon (Ko Olina Lagoon 4)",
+   "lat": 21.32757,
+   "lon": -158.12153,
+   "summary": "The southernmost and roomiest of the four man-made lagoons, with the largest public lot. Rock walls keep most waves out.",
+   "swim": "good",
+   "swimNote": "Sheltered all year. No lifeguard, so you swim at your own risk.",
+   "snorkel": "fair",
+   "snorkelNote": "Fine for beginners. Visitors report more fish at lagoons 2 and 3.",
+   "surf": "none",
+   "surfNote": "Personal surfboards are not allowed.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "drinking water",
+    "trash bins"
+   ],
+   "parking": "About 100 free public stalls, first come, sunrise to sunset.",
+   "source": "https://koolina.com/destination/lagoons"
+  },
+  {
+   "name": "Honu and Naiʻa Lagoons (Ko Olina Lagoons 2 and 3)",
+   "lat": 21.33275,
+   "lon": -158.12169,
+   "summary": "Two smaller lagoons in the middle of the resort, joined to the others by a paved shoreline path.",
+   "swim": "good",
+   "swimNote": "Sheltered all year. No lifeguard.",
+   "snorkel": "good",
+   "snorkelNote": "The better pair for fish, mostly along the rock edges near the openings. Stay clear of the current at the gaps.",
+   "surf": "none",
+   "surfNote": "Personal surfboards are not allowed.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "drinking water",
+    "trash bins"
+   ],
+   "parking": "About 20 public stalls at each lagoon, so come early.",
+   "source": "https://wanderlustyle.com/ko-olina-lagoons/"
+  },
+  {
+   "name": "White Plains Beach",
+   "lat": 21.30413,
+   "lon": -158.0454,
+   "summary": "A wide, sandy Navy-run beach that is open to the public. It is known for gentle, spread-out waves and has board rentals and lessons.",
+   "swim": "fair",
+   "swimNote": "Sandy, but you share the water with a lot of surfers. Not on the city lifeguard list. The Navy has hired its own guards, but do not count on one being there.",
+   "snorkel": null,
+   "snorkelNote": "Not rated: no reliable source on snorkeling conditions was found.",
+   "surf": "beginner",
+   "surfNote": "Easy peaks most of the year, with more energy on summer south swells.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "volleyball courts",
+    "beach wheelchairs",
+    "board rental"
+   ],
+   "parking": "Large lot, about 300 stalls. The Navy lists hours of 9 a.m. to 4:30 p.m. daily.",
+   "source": "https://jbphh.greatlifehawaii.com/rec/beaches/white-plains-beach"
+  },
+  {
+   "name": "Kahe Point Beach Park (Electric Beach)",
+   "lat": 21.35316,
+   "lon": -158.13035,
+   "summary": "A small cove across from the power plant. Warm water released by the plant draws a lot of sea life.",
+   "swim": "poor",
+   "swimNote": "Waves, rock and current at the entry. Strong swimmers only.",
+   "snorkel": "good",
+   "snorkelNote": "One of the best on the west side for confident swimmers. Go in the morning, and stay out of the outflow stream. The reef is about 150 yards out.",
+   "surf": "none",
+   "surfNote": "Surfers use Tracks, the next beach north.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "drinking water"
+   ],
+   "parking": "About 58 stalls off Farrington Hwy. Leave nothing in the car.",
+   "source": "https://www.hawaiimagazine.com/snorkeling-at-electric-beach-oahu/"
+  },
+  {
+   "name": "ʻEwa Beach Park (Puʻuloa)",
+   "lat": 21.315,
+   "lon": -157.99166,
+   "summary": "A small neighborhood park at the end of Fort Weaver Road with a narrow beach. People come to fish, picnic and gather limu (seaweed).",
+   "swim": "fair",
+   "swimNote": "Shallow reef and changing water make it better for wading than a proper swim.",
+   "snorkel": null,
+   "snorkelNote": "Not rated: no reliable source on snorkeling conditions was found.",
+   "surf": "intermediate",
+   "surfNote": "People surf here over shallow reef. No published level was found, so ask locals before paddling out.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "playground"
+   ],
+   "parking": "About 70 stalls in a residential area.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/ewa-beach-park/"
+  }
+ ],
+ "surfSpots": [
+  {
+   "name": "White Plains",
+   "level": "beginner",
+   "season": "All year, best on summer south swells",
+   "note": "Sandy bottom near shore and several peaks to spread out on. Navy rental desk has boards from $10 an hour.",
+   "lat": 21.30413,
+   "lon": -158.0454,
+   "source": "https://www.hawaiimagazine.com/content/4-oahu-surf-spots-perfect-beginners"
+  },
+  {
+   "name": "Tracks (Hawaiian Electric Beach Park)",
+   "level": "intermediate",
+   "season": "All year",
+   "note": "Beginner to intermediate waves with rip currents and no lifeguard. Also good for bodyboarding.",
+   "lat": 21.36082,
+   "lon": -158.13191,
+   "source": "https://www.cccarto.com/hawaiisurf/oahusurf/index.html"
+  },
+  {
+   "name": "Oneʻula Beach Park (Hau Bush)",
+   "level": "intermediate",
+   "season": "Reports differ on how often it breaks",
+   "note": "Reef break at the end of Papipi Road, also used for fishing. No lifeguard. No published level was found; it is listed as intermediate because it breaks over reef.",
+   "lat": 21.30569,
+   "lon": -158.02974,
+   "source": "https://www.hawaiilife.com/blog/ewa-beach-hikes-oneula-beach-park/"
+  },
+  {
+   "name": "Wai Kai Wave (man-made)",
+   "level": "beginner",
+   "season": "All year, by booking",
+   "note": "A standing wave pool in ʻEwa Beach. Staff turn the height up or down, so it suits practice sessions. Paid entry.",
+   "lat": 21.31149,
+   "lon": -158.03361,
+   "source": "https://www.waikai.com/"
+  }
+ ],
+ "fishing": [
+  {
+   "name": "Barbers Point Beach Park",
+   "kind": "shore",
+   "note": "Popular shore-casting spot by the lighthouse. Low limestone shelf, strong currents and no lifeguard, so it is for fishing and not swimming.",
+   "lat": 21.29679,
+   "lon": -158.10442,
+   "source": "https://www.to-hawaii.com/oahu/beaches/barbers-point-beach-park/"
+  },
+  {
+   "name": "ʻEwa Beach Park shoreline",
+   "kind": "shore",
+   "note": "Neighborhood shore fishing. Part of the ʻEwa coast is a limu management area: the state lists hand-picking only, one pound a day, 6 a.m. to 6 p.m. in July, November and December.",
+   "lat": 21.315,
+   "lon": -157.99166,
+   "source": "https://dlnr.hawaii.gov/dar/?p=91"
+  },
+  {
+   "name": "Ko Olina Marina charters",
+   "kind": "boat",
+   "note": "Nearshore and deep-sea trips leave from here, with 2026 reviews online. Fishing inside the Ko Olina lagoons is banned.",
+   "lat": 21.32845,
+   "lon": -158.11976,
+   "source": "https://fishingbooker.com/destinations/poi/us/ko-olina-marina"
+  }
+ ],
+ "hikes": [
+  {
+   "name": "Ko Olina lagoon path",
+   "miles": 2.9,
+   "gainFt": null,
+   "difficulty": "easy",
+   "note": "Flat paved path linking all four lagoons. Published lengths run from about 2.9 to 4.7 miles, depending on where you start and turn around.",
+   "permit": "None",
+   "lat": 21.32757,
+   "lon": -158.12153,
+   "source": "https://www.theoutbound.com/hawaii/hiking/ko-olina-beach-park-walking-trail"
+  },
+  {
+   "name": "Leeward Bikeway, ʻEwa to Waipahu",
+   "miles": 7,
+   "gainFt": null,
+   "difficulty": "easy",
+   "note": "Paved path for walking and cycling along the old railway line, finished in November 2024. The 3.5-mile stretch joins the Pearl Harbor path for nearly 11 continuous miles. Little shade.",
+   "permit": "None",
+   "lat": 21.33007,
+   "lon": -158.04465,
+   "source": "https://hidot.hawaii.gov/?p=15345"
+  },
+  {
+   "name": "ʻAiea Loop Trail (outside the area)",
+   "miles": 4.8,
+   "gainFt": 900,
+   "difficulty": "moderate",
+   "note": "Shaded forest loop above Pearl Harbor and one of the nearest state-run trails. It reopened on August 28, 2026 after storm damage. Gate hours are 7 a.m. to 6:45 p.m. in winter and 7:45 p.m. in summer.",
+   "permit": "None",
+   "lat": 21.39616,
+   "lon": -157.90236,
+   "source": "https://dlnr.hawaii.gov/dsp/hiking/oahu/aiea-loop-trail/"
+  }
+ ],
+ "restaurants": [
+  {
+   "name": "Haliʻa by Side Street Inn",
+   "kind": "Local, set menu",
+   "price": "$$$",
+   "note": "Opened in August 2025 with seating beside the Wai Kai lagoon.",
+   "address": "91-1621 Keoneʻula Blvd, ʻEwa Beach, HI 96706",
+   "source": "https://alohastatedaily.com/2025/08/05/halia-by-side-street-inn-is-now-open-in-ewa-beach",
+   "lat": 21.311491,
+   "lon": -158.033606
+  },
+  {
+   "name": "The LookOut at Wai Kai",
+   "kind": "Bar and grill",
+   "price": null,
+   "note": "Casual spot over the surf wave. Open Thursday to Sunday in its latest posted hours.",
+   "address": "91-1621 Keoneʻula Blvd, ʻEwa Beach, HI 96706",
+   "source": "https://www.waikai.com/dining",
+   "lat": 21.311491,
+   "lon": -158.033606
+  },
+  {
+   "name": "Roy’s Ko Olina",
+   "kind": "Hawaiʻi fusion and seafood",
+   "price": "$$$",
+   "note": "Sit-down dinner in the Ko Olina resort area. Free self-parking next door.",
+   "address": "92-1220 Aliʻinui Dr, Kapolei, HI 96707",
+   "source": "https://www.royyamaguchi.com/roys-ko-olina",
+   "lat": 21.335282,
+   "lon": -158.116128
+  },
+  {
+   "name": "Mina’s Fish House",
+   "kind": "Seafood",
+   "price": "$$$",
+   "note": "Oceanfront restaurant at the Four Seasons. A special-occasion price.",
+   "address": "92-1001 Olani St, Kapolei, HI 96707",
+   "source": "https://press.fourseasons.com/oahu/hotel-news/2026/special_dinner",
+   "lat": 21.339857,
+   "lon": -158.12496
+  },
+  {
+   "name": "Jessica’s Restaurant",
+   "kind": "Filipino, Italian and breakfast",
+   "price": "$$$",
+   "note": "New in September 2026 at Kapolei Commons. Open 7 a.m. to 9 p.m., with dishes from $24 to $60.",
+   "address": "4450 Kapolei Pkwy, Kapolei, HI 96707",
+   "source": "https://alohastatedaily.com/2026/09/15/jessicas-restaurant-is-now-open-in-kapolei/",
+   "lat": 21.328749,
+   "lon": -158.09132
+  },
+  {
+   "name": "Miss Kimchi Korean BBQ",
+   "kind": "Korean",
+   "price": "$$",
+   "note": "New in August 2026. Open 10 a.m. to 9 p.m. daily, with combos around $26.",
+   "address": "91-919 Fort Weaver Rd #102-A, ʻEwa Beach, HI 96706",
+   "source": "https://alohastatedaily.com/2026/08/19/miss-kimchi-korean-barbecue-is-now-open-in-ewa-beach/",
+   "lat": 21.317399,
+   "lon": -158.013469
+  },
+  {
+   "name": "Da Burger Wing Hub",
+   "kind": "Burgers and wings",
+   "price": null,
+   "note": "Opened in April 2026 inside the Embassy Suites. Four hours of validated parking.",
+   "address": "725 Manawai St, Kapolei, HI 96707",
+   "source": "https://alohastatedaily.com/2026/04/20/da-burger-wing-hub-opens-second-location-in-kapolei/",
+   "lat": 21.329346,
+   "lon": -158.075144
+  }
+ ],
+ "coffee": [
+  {
+   "name": "Island Vintage Coffee and Wine Bar",
+   "note": "Kona coffee, açaí bowls and full plates, with live music on some days. Weekend lines are long.",
+   "address": "4470 Kapolei Pkwy, Bldg D, Kapolei, HI 96707",
+   "source": "https://ma.to/event/live-music-keoni-coelho-16-aug-2026",
+   "lat": 21.328607,
+   "lon": -158.090796
+  },
+  {
+   "name": "BRUG Bakery Kapolei",
+   "note": "Japanese-style bakery with a full drinks menu. Opened in early 2026.",
+   "address": "4450 Kapolei Pkwy, Ste 204, Kapolei, HI 96707",
+   "source": "https://www.hinowdaily.com/2026/05/09/brug-bakery-is-celebrating-moms-grads-with-sweetest-treats-town/",
+   "lat": 21.328749,
+   "lon": -158.09132
+  },
+  {
+   "name": "FOAM Coffee and Bar",
+   "note": "Coffee counter at Wai Kai, a short walk from the lagoon.",
+   "address": "91-1621 Keoneʻula Blvd, ʻEwa Beach, HI 96706",
+   "source": "https://www.waikai.com/dining",
+   "lat": 21.311491,
+   "lon": -158.033606
+  },
+  {
+   "name": "Coffee Cruiser",
+   "note": "Lattes and filled croissants from a 1973 VW bus. Fridays 8 a.m. to noon, weekends 9 a.m. to 1 p.m.",
+   "address": "Laulani Community Park, 91-6221 Kapolei Pkwy, ʻEwa Beach, HI 96706",
+   "source": "https://alohastatedaily.com/2026/06/11/coffee-cruiser-offers-lattes-and-stuffed-croissants-in-west-oahu/",
+   "lat": 21.325993,
+   "lon": -158.0268
+  }
+ ],
+ "groceries": [
+  {
+   "name": "Foodland Farms Ka Makana Aliʻi",
+   "note": "Large full-service store with a poke counter, inside the mall.",
+   "address": "91-5431 Kapolei Pkwy, Ste 1704, Kapolei, HI 96707",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.33418,
+   "lon": -158.054357
+  },
+  {
+   "name": "Safeway Kapolei",
+   "note": "Standard supermarket near the center of Kapolei.",
+   "address": "91-590 Farrington Hwy, Kapolei, HI 96707",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.336638,
+   "lon": -158.0804
+  },
+  {
+   "name": "Island Country Markets",
+   "note": "The grocery within walking distance of the Ko Olina lagoons.",
+   "address": "92-1048 Olani St, Kapolei, HI 96707",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.342173,
+   "lon": -158.123635
+  },
+  {
+   "name": "Foodland ʻEwa Beach",
+   "note": "Closest full supermarket to the older shoreline streets.",
+   "address": "91-1401 Fort Weaver Rd, ʻEwa Beach, HI 96706",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.334061,
+   "lon": -158.023227
+  },
+  {
+   "name": "Safeway Laulani Village",
+   "note": "Supermarket and gas station in the Laulani Village center.",
+   "address": "91-1119 Keaunui Dr, ʻEwa Beach, HI 96706",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.328232,
+   "lon": -158.021613
+  }
+ ],
+ "essentials": [
+  {
+   "name": "The Queen’s Medical Center – West Oʻahu",
+   "kind": "hospital",
+   "note": "24-hour emergency room for the west side. It is being expanded from 23 to 55 treatment spaces.",
+   "address": "91-2141 Fort Weaver Rd, ʻEwa Beach, HI 96706",
+   "source": "https://queens.org/?p=3954",
+   "lat": 21.37076,
+   "lon": -158.02617
+  },
+  {
+   "name": "Ka Makana Aliʻi",
+   "kind": "mall",
+   "note": "The main mall on this side of the island.",
+   "address": "91-5431 Kapolei Pkwy, Kapolei, HI 96707",
+   "source": "https://kamakanaalii.com/store/foodland-farms",
+   "lat": 21.33418,
+   "lon": -158.054357
+  },
+  {
+   "name": "The Home Depot Kapolei",
+   "kind": "hardware",
+   "note": "Listed hours are 6 a.m. to 10 p.m. Monday to Saturday and 7 a.m. to 8 p.m. Sunday.",
+   "address": "4600 Kapolei Pkwy, Kapolei, HI 96707",
+   "source": "https://www.homedepot.com/l/Kapolei/HI/Kapolei/96707/1706",
+   "lat": 21.328307,
+   "lon": -158.089629
+  },
+  {
+   "name": "Walgreens ʻEwa Beach",
+   "kind": "pharmacy",
+   "note": "Next to Laulani Village.",
+   "address": "91-1081 Keaunui Dr, ʻEwa Beach, HI 96706",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.327036,
+   "lon": -158.022986
+  },
+  {
+   "name": "Kapolei Public Library",
+   "kind": "library",
+   "note": "The largest branch in the area. ʻEwa Beach has its own branch at 91-950 North Rd.",
+   "address": "1020 Manawai St, Kapolei, HI 96707",
+   "source": "https://geodata.hawaii.gov/arcgis/rest/services/Infrastructure/MapServer/28",
+   "lat": 21.334128,
+   "lon": -158.079139
+  }
+ ],
+ "transport": {
+  "driving": "Everyone funnels onto the H-1 freeway toward Honolulu. From ʻEwa Beach you first drive up Fort Weaver Road; from Ko Olina you start on Farrington Highway. The eastbound zipper lane usually runs from 5:30 to 9 a.m. on weekdays. Crashes are the main wildcard: a closure on November 13, 2026 jammed roads across the island.",
+  "bus": [
+   {
+    "route": "C",
+    "note": "CountryExpress from Mākaha through Kapolei to Ala Moana.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "40",
+    "note": "Mākaha to Honolulu through Ko Olina and Kapolei. Since March 2026 it runs until midnight to the Keoneʻae rail station.",
+    "source": "https://www.hawaiinewsnow.com/2026/02/24/city-announces-upcoming-modifications-select-routes-thebus/?outputType=amp"
+   },
+   {
+    "route": "E and 42",
+    "note": "ʻEwa Beach to Waikīkī by way of town.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "91, 94 and 95",
+    "note": "Express buses from ʻEwa Beach (91), the Villages of Kapolei (94) and the Kapolei homesteads (95). Check the timetable for trip times.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   }
+  ],
+  "skyline": "Thirteen stations are open: Kualakaʻi (East Kapolei), Keoneʻae (UH West Oʻahu), Honouliuli (Hoʻopili), Hōʻaeʻae, Pouhala (Waipahu), Hālaulani (Leeward CC), Waiawa (Pearl Highlands), Kalauao (Pearlridge), Hālawa (Aloha Stadium), Makalapa, Lelepaua (airport), Āhua (Lagoon Drive) and Kahauiki (Middle Street, Kalihi). The full ride takes about 34 minutes. It ends in Kalihi, short of downtown, so you change to a bus there or take the A Line bus from Āhua through town. Trains run 4 a.m. to 10:30 p.m. every day, every 10 minutes until 8:30 p.m. The adult fare is $3 with free transfers on a HOLO card. Official schedule: https://www.honolulu.gov/dts/skyline/departure-schedule/",
+  "bike": "Flat and better served than most of Oʻahu. The Leeward Bikeway and Pearl Harbor path give nearly 11 miles of continuous off-road riding, and Fort Weaver Road has a separate path for about 3 miles. Heat and fast traffic at crossings are the main drawbacks.",
+  "parking": "No area-wide ban on overnight street parking was found, but this is not confirmed. Posted signs decide each street, and planned communities can set their own rules, so check the lease. Free rail park-and-ride lots at UH West Oʻahu (304 stalls) and Hoʻopili (344) have a 24-hour limit; the UH West Oʻahu lot fills by about 8 a.m. on weekdays. Beach visitors at Ko Olina compete for small public lots."
+ },
+ "hazards": [
+  "Tsunami: older homes near the ʻEwa Beach shoreline are in the standard evacuation zone. Ocean Pointe and Ko Olina are in the wider zone used for an extreme tsunami warning. Central Kapolei and Makakilo are outside both, on the state map.",
+  "Wildfire: a 2026 statewide hazard inventory rates Kapolei, East Kapolei, Makakilo and ʻEwa Beach severe, and Ko Olina and Ocean Pointe one step lower. Dry grass on the slopes is the fuel.",
+  "Evacuation traffic: the July 2025 tsunami warning caused gridlock across the island, and Kapolei drivers pulled off along Kunia Road.",
+  "Power cuts: a May 2026 storm knocked out power in parts of ʻEwa, Kapolei and Makakilo.",
+  "Ocean currents at Kahe Point, Tracks and Barbers Point can carry swimmers out. Lifeguards at Kahe Point rescued seven people in their first month there in 2023."
+ ]
+}

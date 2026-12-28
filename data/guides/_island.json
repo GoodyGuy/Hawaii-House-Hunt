@@ -1,0 +1,581 @@
+{
+ "officeParking": {
+  "answer": "Nothing published confirms staff parking at 1755 Nuʻuanu Avenue. City permit records (to June 2025) describe a 2 to 3 story building with a store below and offices above, and they do not mention any stalls. Lots on this block are small: the building next door was advertised in 2020 with 14 stalls shared by four tenants, so ask before you count on a space.",
+  "confirmed": false,
+  "onStreet": "Parkopedia shows meters on Nuʻuanu Avenue closer to downtown (about numbers 915 to 1351), charged Monday to Saturday, 7am to 6pm, and free on Sundays and state holidays. Some of those blocks ban parking in the weekday rush (6:30 to 8:30am or 3:30 to 5:30pm). No published rule was found for the block at 1755, so read the signs and do not plan on all-day street parking.",
+  "nearbyLots": [
+   {
+    "name": "Kuakini Medical Center parking building",
+    "address": "321 N. Kuakini St, Honolulu, HI 96817",
+    "walkMinutes": 9,
+    "monthly": "No public monthly rate found",
+    "daily": "About $13 for 7 to 9 hours, up to $25.50 for a full day. Built for patients and visitors, and no overnight parking.",
+    "source": "https://parking.com/kuakini-medical-center",
+    "asOf": "Undated page, seen December 2026",
+    "lat": 21.321909,
+    "lon": -157.856003
+   },
+   {
+    "name": "Kukui Plaza garage (city owned)",
+    "address": "1255 Nuʻuanu Ave, Honolulu, HI 96817",
+    "walkMinutes": 13,
+    "monthly": "$100 public rate; ask if there is a waiting list",
+    "daily": "About $21 for 8 weekday hours ($0.75 per half hour for 2 hours, then $1.50). Evenings and weekends are $3 at most. All-day early-bird parking is allowed; ask for the price.",
+    "source": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=27335",
+    "asOf": "March 2, 2026",
+    "lat": 21.312392,
+    "lon": -157.859665
+   },
+   {
+    "name": "Smith-Beretania garage (city owned)",
+    "address": "35 N. Beretania St, Honolulu, HI 96817",
+    "walkMinutes": 15,
+    "monthly": "$125 public rate; ask if there is a waiting list",
+    "daily": "About $21 for 8 weekday hours. Evenings and weekends are $3 at most.",
+    "source": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=27335",
+    "asOf": "March 2, 2026",
+    "lat": 21.312914,
+    "lon": -157.860892
+   },
+   {
+    "name": "Hale Pauahi garage (city owned)",
+    "address": "155 N. Beretania St, Honolulu, HI 96817",
+    "walkMinutes": 17,
+    "monthly": "$90 public rate; ask if there is a waiting list",
+    "daily": "About $21 for 8 weekday hours. Evenings and weekends are $3 at most.",
+    "source": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=27335",
+    "asOf": "March 2, 2026",
+    "lat": 21.313731,
+    "lon": -157.861628
+   }
+  ],
+  "busNearby": [
+   {
+    "route": "4 Nuʻuanu–Punahou",
+    "note": "Stops at Nuʻuanu and Kuakini, about a minute from the door. Runs to downtown, Punahou and UH Mānoa, roughly every 15 to 30 minutes on weekdays.",
+    "source": "https://www.thebus.org/Route/Timetables/Rt4.pdf",
+    "asOf": "May 31, 2026"
+   },
+   {
+    "route": "2 and 2L",
+    "note": "Runs along School Street, about 5 minutes on foot. Links Waikīkī with the Kalihi Transit Center, where you can change to Skyline.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng",
+    "asOf": "Undated page, seen December 2026"
+   },
+   {
+    "route": "65, 66 and 67 (Windward side)",
+    "note": "These use Pali Highway. The nearest mapped stop is Pali and Vineyard, about 8 minutes on foot.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng",
+    "asOf": "Undated page, seen December 2026"
+   }
+  ],
+  "askEmployer": [
+   "Is there a stall for me at the building, is it assigned, and who pays for it?",
+   "If not, do you pay for a monthly garage space or a bus pass?",
+   "Can staff use the store's stalls, and where should visitors park?"
+  ],
+  "source": "https://data.honolulu.gov/resource/4vab-c87q.json?tmk=22001150",
+  "asOf": "June 2025 (latest permit data)"
+ },
+ "transport": [
+  {
+   "title": "TheBus and HOLO card fares",
+   "text": "A HOLO card costs $2 and works on TheBus and Skyline. A ride is $3.00 with 2 hours of transfers, capped at $7.50 a day and $90 a month; cash is $3.25 with no transfer.",
+   "source": "https://www.thebus.org/Fare/TheBusFares20260701.asp",
+   "asOf": "July 1, 2026"
+  },
+  {
+   "title": "Skyline rail",
+   "text": "Trains serve 13 stations from Kualakaʻi in East Kapolei to Kahauiki at Middle Street, including the airport, daily from 4:00am to 10:30pm, every 10 to 15 minutes. The line does not reach downtown or the office yet, so you would change to a bus at Kahauiki. Parking is free for up to 24 hours at Keoneʻae, Honouliuli, Hālawa and Kahauiki stations.",
+   "source": "https://www.honolulu.gov/dts/skyline/stations-and-parking/",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "H-1 from the west: roadworks until 2028",
+   "text": "H-1 is the main road into town from Kapolei, Waiʻanae and Central Oʻahu. The eastbound side is being rebuilt between Ola Lane and Likelike Highway, with shoulders closed all day and some ramps closed on weeknights from 9pm to 4:30am. The state expects to finish in February 2028.",
+   "source": "https://hidot.hawaii.gov/highways/h-1-h-201-projects-quick-information",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Morning zipper lane",
+   "text": "An extra eastbound H-1 lane usually opens on weekday mornings from 5:30 to 9am, from Manager's Drive to the Keʻehi Interchange. You need two or more people in the car, a motorcycle or an electric-vehicle plate.",
+   "source": "https://hidot.hawaii.gov/?p=15407",
+   "asOf": "December 11, 2024"
+  },
+  {
+   "title": "Pali, Likelike and H-3 from the Windward side",
+   "text": "Three roads cross the mountains from Kailua and Kāneʻohe, and Pali Highway comes down closest to the office. Likelike had night closures for utility work in September 2026, when H-3 and Pali were the other ways across. Check the state's lane closure list before a night drive.",
+   "source": "https://www.hawaiinewsnow.com/2026/09/19/likelike-highway-lane-closures-extended-utility-work/",
+   "asOf": "September 19, 2026"
+  },
+  {
+   "title": "Biki bike share",
+   "text": "A single 30-minute ride costs $5, and monthly plans are $25 or $35. Only 478 bikes were working at the end of April 2026 and the program's future was uncertain, so do not rely on it for your commute.",
+   "source": "https://www.civilbeat.org/2026/06/where-oh-where-have-the-bikis-gone-oahu-is-missing-800-bikes/",
+   "asOf": "June 2026"
+  },
+  {
+   "title": "Airport",
+   "text": "Parking at Honolulu airport costs $29 for 8 hours or more, rising to $30 on July 1, 2027, and the first 15 minutes are free. Skyline and TheBus also stop there, and the trains have luggage racks.",
+   "source": "https://hidot.hawaii.gov/?p=18554",
+   "asOf": "July 1, 2026"
+  }
+ ],
+ "movingChecklist": [
+  {
+   "title": "Book the car, or decide to buy one here",
+   "when": "2 to 3 months before",
+   "text": "Pasha quotes from $1,070 between California and Hawaiʻi. A moving-cost guide puts a sedan from Los Angeles at $1,600 to $2,200 and 7 to 14 days port to port. The car must be clean, empty and have no more than a quarter tank of fuel.",
+   "source": "https://www.movebuddha.com/?p=13844",
+   "asOf": "November 4, 2026"
+  },
+  {
+   "title": "Set aside the move-in money",
+   "when": "2 months before",
+   "text": "A landlord can ask for the first month's rent plus a deposit of up to one month's rent. At $7,000 a month, that is up to $14,000 on signing.",
+   "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/HRS_0521-0044.htm",
+   "asOf": "Current law, seen December 2026"
+  },
+  {
+   "title": "Change your car insurance to Hawaiʻi",
+   "when": "2 to 4 weeks before",
+   "text": "Policies must now cover at least $40,000 per injured person, $80,000 per crash and $20,000 for property damage. You also need $10,000 of personal injury cover. Carry the proof when you drive.",
+   "source": "https://cca.hawaii.gov/ins/files/2023/05/Auto-Minimum-Limits-FAQs.pdf",
+   "asOf": "January 1, 2026"
+  },
+  {
+   "title": "Get renters insurance",
+   "when": "2 weeks before",
+   "text": "The average policy in Hawaiʻi costs about $23 a month. Flood cover is a separate policy, and it is what pays for water damage from a tsunami, hurricane or heavy rain, so price it if the home is near the beach or a stream.",
+   "source": "https://www.valuepenguin.com/best-cheap-renters-insurance-hawaii",
+   "asOf": "December 8, 2026"
+  },
+  {
+   "title": "Start electricity and internet",
+   "when": "1 to 2 weeks before",
+   "text": "Hawaiian Electric needs at least one business day of notice and charges $20 to start service; it may ask for a deposit if you have no credit with them. Check which internet companies serve the exact address before you sign the lease.",
+   "source": "https://eservice.hawaiianelectric.com/bdisu/faq.sap",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Safety check and car registration",
+   "when": "Within 30 days of the car arriving",
+   "text": "Get a safety check first ($25.75), then register the car or get an out-of-state permit. Bring the current registration and the shipping bill with the car's VIN. The city's example for a 3,220-pound car comes to $367.",
+   "source": "https://www.honolulu.gov/csd/?p=3723",
+   "asOf": "Undated page, seen December 2026; safety check fee from July 1, 2025"
+  },
+  {
+   "title": "Get a Hawaiʻi driver's license",
+   "when": "First month",
+   "text": "Book online and bring proof of your name, birth date, legal presence and Social Security number, plus two proofs of your Hawaiʻi address. State law lets adults drive on a valid license from another state and sets no deadline in that section, but a local license also gets you resident entry and fishing rules.",
+   "source": "https://www.honolulu.gov/csd/drivers-license-procedures/",
+   "asOf": "Undated page, seen December 2026"
+  }
+ ],
+ "renting": [
+  {
+   "title": "Security deposit",
+   "text": "The deposit cannot be more than one month's rent, unless you have a pet. The landlord has 14 days after you leave to return it or explain in writing what was kept. You cannot use it as the last month's rent unless you both agree in writing.",
+   "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/HRS_0521-0044.htm",
+   "asOf": "Current law, seen December 2026"
+  },
+  {
+   "title": "General excise tax can be added to rent",
+   "text": "The landlord owes this tax, but may pass it to you if the lease says so. On Oʻahu the most they can add is 4.712%, which is about $330 a month on $7,000. Ask if the advertised rent already includes it.",
+   "source": "https://cca.hawaii.gov/ocp/files/2024/12/2024-Landlord-Tenant-Handbook-Final.pdf",
+   "asOf": "2024 handbook"
+  },
+  {
+   "title": "Check the furniture list before you move in",
+   "text": "The landlord must give you a written record of the home's condition and furnishings at the start. In a furnished home, take dated photos and correct the list before you sign it.",
+   "source": "https://cca.hawaii.gov/ocp/files/2024/12/2024-Landlord-Tenant-Handbook-Final.pdf",
+   "asOf": "2024 handbook"
+  },
+  {
+   "title": "Two-year lease or month to month",
+   "text": "With a fixed lease, the rent and end date are what the lease says. Month to month, the landlord must give 45 days' notice to end it or raise the rent, and you must give 28 days. Late fees cannot be more than 8% of the rent due.",
+   "source": "https://cca.hawaii.gov/ocp/files/2024/12/2024-Landlord-Tenant-Handbook-Final.pdf",
+   "asOf": "2024 handbook"
+  },
+  {
+   "title": "The 30-day and 90-day rules",
+   "text": "Honolulu passed a law to raise the shortest legal rental outside resort areas from 30 to 90 days. A federal judge stopped the city from using it against legal rentals of 30 to 89 days that already existed. A two-year lease is not affected, but it matters if you book a short stay while you look.",
+   "source": "https://www.courthousenews.com/existing-short-term-hawaii-rentals-may-remain-in-operation-judge-rules/",
+   "asOf": "Ruling reported December 2023 to January 2024"
+  },
+  {
+   "title": "How to spot a rental scam",
+   "text": "The state warned in July 2026 about fake listings copied from real ones. Check who owns the address, ask for a live video tour, and never pay by wire, gift card or crypto. Report problems to the Office of Consumer Protection at 1-844-808-3222.",
+   "source": "https://www.hawaiinewsnow.com/2026/07/23/state-officials-that-vacation-rental-listing-could-be-scam/",
+   "asOf": "July 23, 2026"
+  },
+  {
+   "title": "Check the agent's license",
+   "text": "Anyone managing rentals for other people normally needs a real estate license; owners and a caretaker employed by one owner do not. Look the name up on the state's free license and complaint searches. An owner who lives off the island must name an agent on Oʻahu.",
+   "source": "https://cca.hawaii.gov/businesscheck",
+   "asOf": "State guide revised January 2026"
+  }
+ ],
+ "costs": [
+  {
+   "title": "Electricity rate on Oʻahu",
+   "text": "In December 2026 a home using 500 kWh pays $262.83, up from $194.30 in January 2026. Each kWh costs about 49 to 53 cents, plus about $15 in fixed charges. The rate changes every month.",
+   "source": "https://www.hawaiianelectric.com/documents/billing_and_payment/rates/energy_cost_adjustment_filings/oahu/2026/oahu_ecrc_2026_12.pdf",
+   "asOf": "December 1, 2026"
+  },
+  {
+   "title": "Monthly electric bill for a 3-bedroom",
+   "text": "Expect about $290 without air conditioning and $515 with it. This is our estimate, using a local guide's figures of 550 and 1,000 kWh a month at December 2026 rates. Running the air conditioning all day will cost more; ask the landlord for past bills and if there are solar panels.",
+   "source": "https://howtoliveinhawaii.com/hawaii-electric-and-utility-bills-by-island/",
+   "asOf": "December 26, 2026"
+  },
+  {
+   "title": "Water and sewer",
+   "text": "Together they come to about $165 a month for 6,000 gallons, or $215 for 9,000, by our sums from the city's rates. Sewer is the larger part. Both go up on July 1, 2027, and some landlords include them, so ask.",
+   "source": "https://www.honolulu.gov/env/sewer-fee-rates/",
+   "asOf": "July 1, 2026"
+  },
+  {
+   "title": "Home internet",
+   "text": "Hawaiian Telcom advertises fiber at $40 a month for 600 Mbps and $50 for 1 Gig. These are promotional prices for one or two years, with equipment extra, and not every address can get fiber.",
+   "source": "https://www.hawaiiantel.com/offers/plans-and-pricing",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Gas for the car",
+   "text": "Regular gas in Honolulu averaged $5.45 a gallon, against $3.35 across the country.",
+   "source": "https://mauinow.com/2026/12/25/aaa-hawaiʻi-holiday-travelers-face-higher-gas-prices-than-last-year/",
+   "asOf": "December 24, 2026"
+  },
+  {
+   "title": "Groceries versus the mainland",
+   "text": "A national cost survey put Honolulu groceries about 31% above the US average, the highest of the cities it listed. Local grocery prices rose another 2.6% in the year to November 2026, according to federal figures.",
+   "source": "https://www.aol.com/10-cities-highest-grocery-prices-170000475.html",
+   "asOf": "March 5, 2026"
+  },
+  {
+   "title": "What to add to the rent",
+   "text": "Plan for roughly $825 to $1,110 a month on top of a $7,000 rent. That is our total of the electricity, water, sewer and internet figures above, plus the 4.712% tax if the lease passes it on.",
+   "source": "https://cca.hawaii.gov/ocp/files/2024/12/2024-Landlord-Tenant-Handbook-Final.pdf",
+   "asOf": "Our estimate, December 2026"
+  }
+ ],
+ "ocean": [
+  {
+   "title": "Surf seasons by shore",
+   "text": "The North Shore is biggest from November to April, when it can be dangerous, and is often calm in summer. The south shore gets its larger swells from May to October. The west side can be high all year, and the east side is rough when trade winds are strong.",
+   "source": "https://oceansafety.hawaii.gov/hawaiis-surf-seasons/",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Box jellyfish days",
+   "text": "They tend to reach south and west shore beaches, including Waikīkī and Ala Moana, 8 to 10 days after a full moon. The likely dates after your move are April 28 to 30, May 28 to 30 and June 26 to 28, 2027. These are estimates, so read the signs and ask a lifeguard.",
+   "source": "https://beatofhawaii.com/hawaii-jellyfish-stings-arent-happening-where-visitors-expect/",
+   "asOf": "November 15, 2026"
+  },
+  {
+   "title": "Reef-safe sunscreen",
+   "text": "Hawaiʻi has banned the sale of sunscreens with oxybenzone or octinoxate since January 1, 2021. Check the label if you bring some with you.",
+   "source": "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH2018/SLH2018_Act104.pdf",
+   "asOf": "In force since January 1, 2021"
+  },
+  {
+   "title": "Lifeguard hours",
+   "text": "City lifeguard towers are open every day from 8am to 6:30pm, and mobile crews answer 911 calls in those hours. The city's page lists each guarded beach on every shore.",
+   "source": "https://www.honolulu.gov/hosd/lifeguard-tower-locations/",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Where to check conditions",
+   "text": "Start with the state's ocean safety site for beach conditions and warnings. The National Weather Service in Honolulu posts the surf forecast, and the University of Hawaiʻi's PacIOOS site has more ocean data.",
+   "source": "https://oceansafety.hawaii.gov/",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Brown water after rain",
+   "text": "Stay out of the sea for at least 72 hours after heavy rain, and any time the water looks brown or cloudy. Runoff can carry sewage, chemicals and debris.",
+   "source": "https://www.honolulu.gov/mayor/ocean-safety-dept-urges-people-to-stay-out-of-the-ocean-after-the-kona-low-storm/",
+   "asOf": "2026"
+  },
+  {
+   "title": "Snorkeling at Hanauma Bay",
+   "address": "100 Hanauma Bay Rd, Honolulu, HI 96825",
+   "text": "Open Wednesday to Sunday, with entry from 6:45am to 1:30pm. Residents with a Hawaiʻi ID get in free without a booking and pay $1 to park. Out-of-state visitors pay $25 plus $3 parking and book two days ahead.",
+   "source": "https://www.honolulu.gov/dpr/hanauma-bay-nature-preserve/",
+   "asOf": "Undated page, seen December 2026",
+   "lat": 21.27519,
+   "lon": -157.692889
+  }
+ ],
+ "fishing": [
+  {
+   "title": "Ocean fishing license",
+   "text": "Residents do not need one, but nonresidents aged 15 and over do: $20 for a day, $40 for a week or $70 for a year. You count as a resident once you have made Hawaiʻi your home and can show it, for example with a Hawaiʻi driver's license. Until then you need one, and so do your visitors.",
+   "source": "https://dlnr.hawaii.gov/dar/?p=7288",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Freshwater license",
+   "text": "Lakes and reservoirs need a separate license from age 9. For adults it is $5 a year for residents and $25 for nonresidents. Lake Wilson in Wahiawā also needs a free permit.",
+   "source": "https://dar.hawaii.gov/?p=9001",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Common size and bag limits",
+   "text": "Ulua and pāpio must be 10 inches (20 a day), moi 11 inches (15 a day) and kala 14 inches (4 a day). The limit for uhu is 2 a day. Check the state list before you keep a fish.",
+   "source": "https://dar.hawaii.gov/?p=12431",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Closed seasons",
+   "text": "Moi is closed from June to August, lobster from May to August and Kona crab from May to September. ʻAmaʻama (mullet) is closed from December to March.",
+   "source": "https://dar.hawaii.gov/?p=12431",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Places where you cannot fish",
+   "text": "Hanauma Bay and the Waikīkī marine reserve are closed to all fishing. The Waikīkī to Diamond Head shore opens only in even years, so it is closed in 2027 and opens again in 2028. Pūpūkea on the North Shore is mostly closed, but pole fishing from the shore is allowed in Waimea Bay.",
+   "source": "https://dlnr.hawaii.gov/dar/?p=91",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Charters from Kewalo Basin Harbor",
+   "address": "1125 Ala Moana Blvd, Honolulu, HI 96814",
+   "text": "This is the main harbor for fishing charters in town. One listed private half-day trip is about $1,309 for up to six people, and other Honolulu trips run from about $842 to $1,675.",
+   "source": "https://fishingbooker.com/destinations/location/us/HI/honolulu",
+   "asOf": "Undated page, seen December 2026",
+   "lat": 21.293301,
+   "lon": -157.854176
+  },
+  {
+   "title": "Ala Wai Small Boat Harbor",
+   "address": "1651 Ala Moana Blvd, Honolulu, HI 96815",
+   "text": "This state harbor is next to Waikīkī, and some charter trips check in here. Fishing in the harbor itself is limited to certain gear.",
+   "source": "https://dlnr.hawaii.gov/dobor/?p=1429",
+   "asOf": "Undated page, seen December 2026",
+   "lat": 21.287321,
+   "lon": -157.840255
+  }
+ ],
+ "hiking": [
+  {
+   "title": "Diamond Head",
+   "address": null,
+   "text": "Open 6am to 6pm, with last entry at 4:30pm. Residents walk in free with a Hawaiʻi ID. Your visitors must book, up to 30 days ahead, and pay $5 each plus $10 for a car.",
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/",
+   "asOf": "December 2026",
+   "lat": 21.26352,
+   "lon": -157.80607
+  },
+  {
+   "title": "Haʻikū Stairs are closed",
+   "text": "The \"Stairway to Heaven\" is off limits, and people who climb it risk arrest for trespassing. The city began removing it in 2024, but a court order has paused the work and the cases are still open.",
+   "source": "https://htmc1910.org/news/pbs-special-stairway-to-heaven-haiku-stairs-in-paradise/",
+   "asOf": "October 29, 2026"
+  },
+  {
+   "title": "Kaʻena Point",
+   "address": null,
+   "text": "On the Waiʻanae side, the Keawaʻula section was closed for dangerous surf on December 23, 2026, and its trail is closed because of erosion. The Mokulēʻia side is the one to check first; its vehicle road is open to permit holders only.",
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/kaena-point-state-park/",
+   "asOf": "December 23, 2026",
+   "lat": 21.57966,
+   "lon": -158.2372
+  },
+  {
+   "title": "Mānoa Falls",
+   "address": null,
+   "text": "This is a rainforest walk close to town. The trail had shorter hours for repairs in spring 2026, and the state planned to be back to normal by April 11, 2026. Check for alerts before you go.",
+   "source": "https://dlnr.hawaii.gov/?p=37808",
+   "asOf": "March 23, 2026",
+   "lat": 21.33238,
+   "lon": -157.80041
+  },
+  {
+   "title": "Koko Crater stairs",
+   "address": null,
+   "text": "The climb is 1,048 steep railway steps from Koko Head District Park, with free parking. It is open, but stay on the track at the top: a child was badly hurt in 2025 after falling into an old bunker.",
+   "source": "https://hawaii.com/blog/hiking-koko-crater-stairs",
+   "asOf": "June 10, 2026",
+   "lat": 21.28085,
+   "lon": -157.69194
+  },
+  {
+   "title": "Trails that need a permit",
+   "text": "Kuaokalā and Lulumahu need a day permit, which you buy online with a $2.50 processing fee. Poamoho needs a permit and a 4x4; it was closed by a landslide in February 2026, so check its status first.",
+   "source": "https://dlnr.hawaii.gov/dofaw/oahu/faq",
+   "asOf": "2026"
+  },
+  {
+   "title": "Before you go",
+   "text": "Look at the state's trail alerts the same day, and read its hiking safety brochure. Download the OuterSpatial trail app before you leave, because the signal is poor on many trails.",
+   "source": "https://outdoor.hawaii.gov/hiking/",
+   "asOf": "Undated page, seen December 2026"
+  }
+ ],
+ "hazards": [
+  {
+   "title": "Tsunami evacuation zones",
+   "text": "Look up each home on the city's map before you sign, above all near the beach. The standard zone is cleared for every tsunami warning; the extreme zone is cleared only for rare, very large events.",
+   "source": "https://www.honolulu.gov/dem/tsunamimaps/",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "One address check for most risks",
+   "text": "The Oʻahu Hazard Explorer at honolulu.gov/myhazards shows if an address is in a tsunami, flood, dam or levee zone. The city launched it in June 2026.",
+   "source": "https://www.hawaiinewsnow.com/2026/06/17/new-online-tool-helps-oahu-residents-determine-disaster-risk/",
+   "asOf": "June 17, 2026"
+  },
+  {
+   "title": "Hurricane season",
+   "text": "The season runs from June 1 to November 30. The state asks each home to keep two weeks of supplies ready.",
+   "source": "https://governor.hawaii.gov/newsroom/news-release-governor-green-highlights-hurricane-preparedness-for-2026-seas/",
+   "asOf": "2026"
+  },
+  {
+   "title": "Flash floods and winter storms",
+   "text": "Storms in March 2026 closed state parks and roads on Oʻahu. When a flash flood warning is out, stay away from streams, and never drive or walk through moving water.",
+   "source": "https://dlnr.hawaii.gov/blog/2026/03/09/nr26-23/",
+   "asOf": "March 9, 2026"
+  },
+  {
+   "title": "Flood zone map",
+   "text": "The state's Flood Hazard Assessment Tool shows the federal flood zone for any address. Check it for homes near a stream or the beach, and ask your insurer about flood cover.",
+   "source": "https://fhat.hawaii.gov/",
+   "asOf": "Undated page, seen December 2026"
+  },
+  {
+   "title": "Emergency alerts and sirens",
+   "text": "Sign up at hnlalert.gov, or text HNLALERT to 888777 for urgent alerts only. Sirens are tested at 11:45am on the first business day of each month. If you hear a steady siren at any other time, check local news at once.",
+   "source": "https://www.honolulu.gov/dem/stay-informed/",
+   "asOf": "Undated page, seen December 2026"
+  }
+ ],
+ "health": [
+  {
+   "title": "The Queen's Medical Center (downtown)",
+   "address": "1301 Punchbowl St, Honolulu, HI 96813",
+   "text": "The main hospital in town, with a 24-hour emergency room and Hawaiʻi's top-level trauma center. Straub Benioff Medical Center at 888 S. King St also has a 24-hour emergency room, which reopened larger in June 2026.",
+   "source": "https://www.queens.org/locations/hospitals/qmc/services/emergency/",
+   "asOf": "Undated page, seen December 2026",
+   "lat": 21.30765,
+   "lon": -157.855111
+  },
+  {
+   "title": "Kuakini Medical Center (nearest to the office)",
+   "address": "347 N. Kuakini St, Honolulu, HI 96817",
+   "text": "This hospital is about a 9-minute walk from the office and is listed as open 24 hours.",
+   "source": "https://healthy.kaiserpermanente.org/hawaii/facilities/kuakini-medical-center-300443",
+   "asOf": "Undated page, seen December 2026",
+   "lat": 21.322127,
+   "lon": -157.856211
+  },
+  {
+   "title": "Adventist Health Castle (Windward side)",
+   "address": "640 ʻUlukahiki St, Kailua, HI 96734",
+   "text": "The 24-hour emergency room for Kailua and Kāneʻohe. It also runs an urgent care clinic at 660 Kailua Rd, open daily from 7am to 7pm.",
+   "source": "https://adventisthealth.org/castle/services/emergency-room-in-kailua",
+   "asOf": "Undated page, seen December 2026",
+   "lat": 21.381068,
+   "lon": -157.758336
+  },
+  {
+   "title": "The Queen's Medical Center – West Oʻahu",
+   "address": "91-2141 Fort Weaver Rd, ʻEwa Beach, HI 96706",
+   "text": "The 24-hour emergency room for ʻEwa Beach and Kapolei.",
+   "source": "https://queens.org/?p=3954",
+   "asOf": "Undated page, seen December 2026",
+   "lat": 21.37076,
+   "lon": -158.02617
+  },
+  {
+   "title": "Waiʻanae Coast Comprehensive Health Center",
+   "address": "86-260 Farrington Hwy, Waiʻanae, HI 96792",
+   "text": "The only emergency room on the Waiʻanae Coast, open 24 hours every day.",
+   "source": "https://westoahu.hawaii.edu/campushealth/?p=1625",
+   "asOf": "Undated page, seen December 2026",
+   "lat": 21.430058,
+   "lon": -158.181815
+  },
+  {
+   "title": "The Queen's Medical Center – Wahiawā (for the North Shore)",
+   "address": "128 Lehua St, Wahiawā, HI 96786",
+   "text": "A 24-hour emergency room south of Haleʻiwa. For the far north coast, Kahuku Medical Center at 56-117 Pualalea St, Kahuku, is also listed with 24-hour emergency care.",
+   "source": "https://www.queens.org/locations/hospitals/wahiawa/services/emergency-department/",
+   "asOf": "Undated page, seen December 2026",
+   "lat": 21.498311,
+   "lon": -158.027123
+  },
+  {
+   "title": "Queen's Island Urgent Care, Kakaʻako",
+   "address": "400 Keawe St, Suite 100, Honolulu, HI 96813",
+   "text": "For problems that are not emergencies, open daily from 8am to 8pm. Queen's has the same hours at Kāhala, Kapahulu, Pearl Kai and ʻEwa Kapolei.",
+   "source": "https://www.queens.org/urgent-care/locations",
+   "asOf": "Undated page, seen December 2026",
+   "lat": 21.29906,
+   "lon": -157.861359
+  }
+ ],
+ "usefulLinks": [
+  {
+   "title": "TheBus routes and timetables",
+   "url": "https://thebus.org/Route/Routes.asp?l=eng"
+  },
+  {
+   "title": "Skyline schedule",
+   "url": "https://www.honolulu.gov/dts/skyline/departure-schedule/"
+  },
+  {
+   "title": "Oʻahu road and lane closures",
+   "url": "https://hidot.hawaii.gov/highways/?p=1723"
+  },
+  {
+   "title": "Landlord and tenant handbook (state, PDF)",
+   "url": "https://cca.hawaii.gov/ocp/files/2024/12/2024-Landlord-Tenant-Handbook-Final.pdf"
+  },
+  {
+   "title": "Real estate license search",
+   "url": "https://mypvl.dcca.hawaii.gov/public-license-search/"
+  },
+  {
+   "title": "License complaint history search",
+   "url": "https://web2.dcca.hawaii.gov/rico/#/search"
+  },
+  {
+   "title": "Oʻahu Hazard Explorer: check an address",
+   "url": "https://www.honolulu.gov/myhazards"
+  },
+  {
+   "title": "Tsunami zone maps",
+   "url": "https://www.honolulu.gov/dem/tsunamimaps/"
+  },
+  {
+   "title": "HNL Alert sign-up",
+   "url": "https://hnlalert.gov"
+  },
+  {
+   "title": "Beach conditions and ocean safety",
+   "url": "https://oceansafety.hawaii.gov/"
+  },
+  {
+   "title": "National Weather Service Honolulu",
+   "url": "https://www.weather.gov/hfo/"
+  },
+  {
+   "title": "Box jellyfish calendar 2027 (PDF)",
+   "url": "https://oceansafety.hawaii.gov/wp-content/uploads/2024/07/Waikiki_Aquarium_Box_Jellyfish_Calendar_2027.pdf"
+  },
+  {
+   "title": "Fishing licenses",
+   "url": "https://fishing.hawaii.gov"
+  },
+  {
+   "title": "Fishing rules and closed areas",
+   "url": "https://dlnr.hawaii.gov/dar/?p=91"
+  },
+  {
+   "title": "State trail map and alerts",
+   "url": "https://hawaiitrails.hawaii.gov"
+  }
+ ]
+}

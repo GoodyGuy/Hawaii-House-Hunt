@@ -1,0 +1,436 @@
+{
+ "slug": "waianae",
+ "name": "Waiʻanae Coast",
+ "tagline": "Long sandy beaches and local towns on a single road",
+ "summary": "This is a dry, sunny coast of local residential towns, with long sandy beaches right beside the highway and a sheltered bay for swimming. Shops and restaurants are casual and spread out along one road. The cost is distance: one highway in and out, few cafés and a long drive to Honolulu.",
+ "bestFor": [
+  "Living close to long sandy beaches",
+  "Calm swimming at Pōkaʻī Bay all year",
+  "Boat and shore fishing",
+  "Sunsets and dry weather"
+ ],
+ "watchOuts": [
+  "Farrington Highway is the only through road. A crash, fire or broken water main can cut the coast off, as happened in April 2026 when the military’s Kolekole Pass was opened as an emergency route.",
+  "This is the longest commute of the west-side areas. No reliable published drive time was found, so test it at rush hour before you sign a lease.",
+  "Police cover is stretched. In August 2026 the new police chief said the coast does not have enough officers and backed a separate Waiʻanae district; most officers are now based in Kapolei. No 2026 crime figures for the coast were found.",
+  "Homelessness is visible at some beach parks, and the city carried out clean-ups at Lualualei and Keaʻau in 2026. The long-standing harbor village moved to a permanent inland site by December 2026.",
+  "Two popular walks are left out on purpose. The Keawaʻula trail to Kaʻena Point is closed for erosion, and the Māʻili (pink) pillbox ridge is not on the state trail list, has unconfirmed public access and has needed repeated fire department rescues."
+ ],
+ "beaches": [
+  {
+   "name": "Pōkaʻī Bay Beach Park",
+   "lat": 21.44161,
+   "lon": -158.18998,
+   "summary": "A sandy bay behind a breakwater, and the most sheltered swimming spot on this coast. Outrigger canoes are kept on the lawn.",
+   "swim": "good",
+   "swimNote": "Calm most of the year. Stay clear of the boat channel and ask the lifeguard on rough days.",
+   "snorkel": "fair",
+   "snorkelNote": "Possible when the water is still and clear.",
+   "surf": "beginner",
+   "surfNote": "Small waves over the reef in the middle of the bay.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "drinking water"
+   ],
+   "parking": "About 100 stalls. Do not use the military recreation center lot next door.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/pokai-bay-beach-park/"
+  },
+  {
+   "name": "Mākaha Beach Park",
+   "lat": 21.47869,
+   "lon": -158.22195,
+   "summary": "A wide, steep beach with a long surfing history. It is good for swimming and diving in summer and powerful in winter.",
+   "swim": "seasonal",
+   "swimNote": "Good in calm summer water. Strong backwash and rip currents when there is surf, mostly in winter.",
+   "snorkel": "seasonal",
+   "snorkelNote": "Good on calm summer days. Poor and unsafe in winter surf.",
+   "surf": "expert",
+   "surfNote": "Winter waves can reach about 25 feet. Summer is much smaller.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "drinking water"
+   ],
+   "parking": "About 40 stalls. Use the lot and not the highway edge.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/makaha-beach-park/"
+  },
+  {
+   "name": "Māʻili Beach Park",
+   "lat": 21.42155,
+   "lon": -158.17802,
+   "summary": "A long white-sand beach with a big lawn beside Farrington Highway. Rock shelves line parts of the shore.",
+   "swim": "seasonal",
+   "swimNote": "Usually fine in summer at the sandy middle section. Currents can be strong on any day, and winter surf is rough.",
+   "snorkel": "seasonal",
+   "snorkelNote": "Only over the reef shelf when the sea is completely flat, in summer.",
+   "surf": "intermediate",
+   "surfNote": "Reef breaks at both ends.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "drinking water"
+   ],
+   "parking": "About 200 stalls.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/maili-beach-park/"
+  },
+  {
+   "name": "Nānākuli Beach Park (Kalanianaʻole)",
+   "lat": 21.38204,
+   "lon": -158.14661,
+   "summary": "A broad sandy beach between two limestone points, close to homes. Used for swimming, bodyboarding, diving and canoe paddling.",
+   "swim": "seasonal",
+   "swimNote": "Best in summer, though the shorebreak can still be strong. High surf and currents in winter.",
+   "snorkel": "seasonal",
+   "snorkelNote": "Divers use it in calm summer water. No detailed snorkeling report was found.",
+   "surf": "intermediate",
+   "surfNote": "Mostly bodyboarding in a steep shorebreak. No published level was found.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "drinking water"
+   ],
+   "parking": "About 20 stalls in the state count. Busy on weekends and holidays.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/nanakuli-beach-park/"
+  },
+  {
+   "name": "Keawaʻula Beach (Yokohama Bay)",
+   "lat": 21.54885,
+   "lon": -158.24152,
+   "summary": "A remote white-sand beach in Kaʻena Point State Park at the end of the road. There is nothing built up nearby.",
+   "swim": "seasonal",
+   "swimNote": "Calm summer days only. The state closed this section for dangerous surf on December 16 and again on December 23, 2026.",
+   "snorkel": "seasonal",
+   "snorkelNote": "Reported good along the rocks in calm summer water.",
+   "surf": "expert",
+   "surfNote": "State parks lists it as experts only.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms"
+   ],
+   "parking": "About 20 stalls plus roadside. Gates are open 6 a.m. to 7 p.m. Bring water, as there is none.",
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/kaena-point-state-park/"
+  }
+ ],
+ "surfSpots": [
+  {
+   "name": "Pōkaʻī Bay",
+   "level": "beginner",
+   "season": "All year",
+   "note": "Small, slow waves behind the breakwater, with a lifeguard on duty.",
+   "lat": 21.44161,
+   "lon": -158.18998,
+   "source": "https://www.gohawaii.com/islands/oahu/things-to-do/beaches/pokai-beach-park"
+  },
+  {
+   "name": "Māʻili (Green Lanterns and Tumbleland)",
+   "level": "intermediate",
+   "season": "All year, stronger in winter",
+   "note": "Green Lanterns is at the north end. Tumbleland, to the south, is more powerful. Both break over reef.",
+   "lat": 21.42155,
+   "lon": -158.17802,
+   "source": "https://safebeachday.com/ma-ili-beach-park"
+  },
+  {
+   "name": "Mākaha",
+   "level": "expert",
+   "season": "Winter for big waves, summer for small ones",
+   "note": "Long-known big-wave break with a heavy backwash near shore. Summer waves are much smaller.",
+   "lat": 21.47869,
+   "lon": -158.22195,
+   "source": "https://www.gohawaii.com/islands/oahu/regions/leeward-coast/makaha-beach"
+  },
+  {
+   "name": "Keawaʻula (Yokohama Bay)",
+   "level": "expert",
+   "season": "Winter swells, with some summer surf",
+   "note": "Strong shorebreak and currents, and help is far away. Check state park notices for closures.",
+   "lat": 21.54885,
+   "lon": -158.24152,
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/kaena-point-state-park/"
+  }
+ ],
+ "fishing": [
+  {
+   "name": "Waiʻanae Small Boat Harbor charters",
+   "kind": "boat",
+   "note": "Sport-fishing boats leave from this harbor. Live Bait Sport Fishing runs from slip B-2, with a review dated November 30, 2026.",
+   "lat": 21.44954,
+   "lon": -158.19679,
+   "source": "https://fishingbooker.com/charters/view/37834"
+  },
+  {
+   "name": "Pōkaʻī Bay and Waiʻanae harbor shoreline",
+   "kind": "shore",
+   "note": "Special limits apply: one line or rod per person with no more than two hooks, up to 10 small crab nets, and hand nets for bait shrimp. Other methods are not allowed.",
+   "lat": 21.44161,
+   "lon": -158.18998,
+   "source": "https://dlnr.hawaii.gov/dar/?p=91"
+  },
+  {
+   "name": "Keawaʻula shoreline",
+   "kind": "shore",
+   "note": "Shore casting inside the state park during gate hours. Ulua, pāpio, moi and ʻōʻio are reported around Kaʻena. Local residents need no license for ocean fishing, but visitors aged 15 and up do.",
+   "lat": 21.54885,
+   "lon": -158.24152,
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/kaena-point-state-park/"
+  }
+ ],
+ "hikes": [
+  {
+   "name": "Kāneʻīlio Point and Kūʻīlioloa Heiau",
+   "miles": 1,
+   "gainFt": null,
+   "difficulty": "easy",
+   "note": "Short walk from the Pōkaʻī Bay lot to a Hawaiian temple site on the point. Treat it as a sacred place and stay off the stones.",
+   "permit": "None found",
+   "lat": 21.44161,
+   "lon": -158.18998,
+   "source": "https://www.to-hawaii.com/oahu/ancient-sites/kuilioloa-heiau/"
+  },
+  {
+   "name": "Waiʻanae–Kaʻala Trail",
+   "miles": 6.8,
+   "gainFt": 3500,
+   "difficulty": "hard",
+   "note": "Steep climb with ropes and boulders to the top of Oʻahu’s highest mountain, slippery when wet. Reported times run from 4 to 8 hours. Stay on the boardwalk at the top. Car break-ins are reported at the lot at the end of Waiʻanae Valley Road.",
+   "permit": "None mentioned in the sources read",
+   "lat": 21.47625,
+   "lon": -158.15125,
+   "source": "https://www.hawaiimagazine.com/we-hiked-the-tallest-peak-on-oahu/"
+  },
+  {
+   "name": "Kuaokalā Trail",
+   "miles": 4,
+   "gainFt": 500,
+   "difficulty": "moderate",
+   "note": "Ridge trail above Keawaʻula. You reach it by a four-wheel-drive road through the Space Force station, open 6 a.m. to 6 p.m. Vehicle access came back on June 8, 2026.",
+   "permit": "State access permit needed, $2.50 fee",
+   "lat": 21.56342,
+   "lon": -158.23773,
+   "source": "https://camping.ehawaii.gov/camping/all,details,31708.html"
+  }
+ ],
+ "restaurants": [
+  {
+   "name": "Countryside Cafe",
+   "kind": "Breakfast and lunch",
+   "price": "$$",
+   "note": "Daytime spot with ocean views. Open 7 a.m. to 1 p.m. daily.",
+   "address": "87-070 Farrington Hwy #104, Waiʻanae, HI 96792",
+   "source": "https://countrysidecafe808.net/",
+   "lat": 21.427348,
+   "lon": -158.178735
+  },
+  {
+   "name": "Coquito’s",
+   "kind": "Puerto Rican and Caribbean",
+   "price": "$$",
+   "note": "Family-run feel, with dine-in and takeout. Closed Mondays.",
+   "address": "85-773 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://nateeatshawaii.com/food-map/coquitos",
+   "lat": 21.447489,
+   "lon": -158.189119
+  },
+  {
+   "name": "Hannara Restaurant",
+   "kind": "Korean and local",
+   "price": "$",
+   "note": "All-day diner, featured in local news in November 2025.",
+   "address": "86-078 Farrington Hwy #101, Waiʻanae, HI 96792",
+   "source": "https://alohastatedaily.com/2025/11/13/this-is-jason-momoas-second-food-stop-on-oahu-after-zippys",
+   "lat": 21.437765,
+   "lon": -158.185482
+  },
+  {
+   "name": "Aloha Poke",
+   "kind": "Poke bowls",
+   "price": "$",
+   "note": "Build-your-own poke bowls and plates. Closed Tuesdays.",
+   "address": "85-979 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://nateeatshawaii.com/food-map/aloha-poke",
+   "lat": 21.44215,
+   "lon": -158.186984
+  },
+  {
+   "name": "Kahumana Cafe",
+   "kind": "Farm café",
+   "price": "$$",
+   "note": "Lunch and Saturday brunch on an organic farm, with mains around $15 to $16. Closed Sunday and Monday.",
+   "address": "86-660 Lualualei Homestead Rd, Waiʻanae, HI 96792",
+   "source": "https://www.kahumana.org/cafe",
+   "lat": 21.439486,
+   "lon": -158.156257
+  },
+  {
+   "name": "Kaʻahaʻaina Café",
+   "kind": "Local breakfast and lunch",
+   "price": "$",
+   "note": "At the Waiʻanae health center, with an ocean view. Weekdays 7 a.m. to 1:30 p.m. Call first, as one map listing shows it closed.",
+   "address": "86-260 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://nateeatshawaii.com/food-map/kaahaaina-cafe",
+   "lat": 21.430058,
+   "lon": -158.181815
+  },
+  {
+   "name": "A & G Bar and Grill",
+   "kind": "Bar and grill",
+   "price": "$$",
+   "note": "One of the few places open late, until 10 p.m. or 11:30 p.m. on Friday and Saturday. In Nānākuli.",
+   "address": "87-2070 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://nateeatshawaii.com/food-map/a-and-g-bar-and-grill",
+   "lat": 21.386506,
+   "lon": -158.150823
+  }
+ ],
+ "coffee": [
+  {
+   "name": "Surf & Sprout",
+   "note": "Small café in Mākaha. Listed hours are 9 a.m. to 3 p.m. Monday to Thursday and to 4 p.m. Friday to Sunday.",
+   "address": "84-1170 Farrington Hwy, Ste BC, Waiʻanae, HI 96792",
+   "source": "https://nateeatshawaii.com/food-map/surf-and-sprout",
+   "lat": 21.460523,
+   "lon": -158.207271
+  },
+  {
+   "name": "Starbucks Nānākuli",
+   "note": "Near Nānākuli Beach Park. A December 2026 local list still shows Starbucks on this coast.",
+   "address": "89-102 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://www.storeopeninghours.com/starbucks-89-102-farrington-waianae-hi/amp",
+   "lat": 21.381545,
+   "lon": -158.145497
+  }
+ ],
+ "groceries": [
+  {
+   "name": "Tamura Super Market",
+   "note": "Long-standing local supermarket with a deli and seafood counter.",
+   "address": "86-032 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.440201,
+   "lon": -158.186247
+  },
+  {
+   "name": "Sack N Save Nānākuli",
+   "note": "Larger discount supermarket at the south end of the coast.",
+   "address": "87-2070 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.386506,
+   "lon": -158.150823
+  },
+  {
+   "name": "Nānākuli Super",
+   "note": "Neighborhood market next to Sack N Save.",
+   "address": "87-2090 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.386073,
+   "lon": -158.150357
+  },
+  {
+   "name": "Mākaha Ohana Market",
+   "note": "The closest store to Mākaha Beach on this list.",
+   "address": "84-1170 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.460523,
+   "lon": -158.207271
+  },
+  {
+   "name": "Mākeke Waiʻanae farmers market",
+   "note": "Saturdays 8 a.m. to noon at Waiʻanae Mall, with local produce and food.",
+   "address": "86-120 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://wcchc.com/makeke",
+   "lat": 21.436408,
+   "lon": -158.18504
+  }
+ ],
+ "essentials": [
+  {
+   "name": "Waiʻanae Coast Comprehensive Health Center",
+   "kind": "hospital",
+   "note": "24-hour emergency room and clinics. Not a full hospital; the nearest one is Queen’s West Oʻahu in ʻEwa.",
+   "address": "86-260 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://wcchc.com/Clinics/Location/Waianae-Main-Campus",
+   "lat": 21.430058,
+   "lon": -158.181815
+  },
+  {
+   "name": "Longs Drugs Waiʻanae",
+   "kind": "pharmacy",
+   "note": "Store and pharmacy, both listed as open 24 hours.",
+   "address": "86-120 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://www.cvs.com/store-locator/waianae-hi-pharmacies/86-120-farrington-hwy-waianae-hi-96792/storeid=9956",
+   "lat": 21.436408,
+   "lon": -158.18504
+  },
+  {
+   "name": "Longs Drugs Nānākuli",
+   "kind": "pharmacy",
+   "note": "Store and pharmacy at the south end.",
+   "address": "89-102 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://www.cvs.com/store-locator/nanakuli-hi-pharmacies/89-102-farrington-hwy-nanakuli-hi-96792/storeid=7107",
+   "lat": 21.381545,
+   "lon": -158.145497
+  },
+  {
+   "name": "Waiʻanae Public Library",
+   "kind": "library",
+   "note": "State library branch in Waiʻanae town.",
+   "address": "85-625 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://geodata.hawaii.gov/arcgis/rest/services/Infrastructure/MapServer/28",
+   "lat": 21.450534,
+   "lon": -158.192055
+  },
+  {
+   "name": "Nānākuli Public Library",
+   "kind": "library",
+   "note": "State library branch for the south end of the coast.",
+   "address": "89-070 Farrington Hwy, Waiʻanae, HI 96792",
+   "source": "https://www.librarieshawaii.org/branch/nanakuli-public-library/",
+   "lat": 21.381944,
+   "lon": -158.145925
+  }
+ ],
+ "transport": {
+  "driving": "Everyone leaves on Farrington Highway, which joins the H-1 freeway near Kapolei. From there you sit in the same morning traffic as Kapolei and ʻEwa, so expect a longer trip than from either. The H-1 zipper lane usually runs from 5:30 to 9 a.m. on weekdays. Any blockage on Farrington stops the whole coast, because there is no public second road out.",
+  "bus": [
+   {
+    "route": "93",
+    "note": "Mākaha Express to downtown Honolulu. Check the timetable for trip times.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "C",
+    "note": "CountryExpress from Mākaha through Kapolei to town.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "40",
+    "note": "Local service from Mākaha through Kapolei to Honolulu. Since March 2026 it includes late-night trips to the airport.",
+    "source": "https://www.hawaiinewsnow.com/2026/02/24/city-announces-upcoming-modifications-select-routes-thebus/?outputType=amp"
+   },
+   {
+    "route": "401, 402 and 403",
+    "note": "Neighborhood buses within Waiʻanae, Māʻili and Nānākuli.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   }
+  ],
+  "skyline": "There are no rail stations on this coast. The nearest are Kualakaʻi (East Kapolei) and Keoneʻae (UH West Oʻahu), reached by Route 40 or by car. The UH West Oʻahu park-and-ride has 304 free stalls and fills by about 8 a.m. on weekdays. Trains end at Middle Street in Kalihi, so you still need a bus to downtown.",
+  "bike": "Farrington Highway has a marked shoulder or bike lane for much of the coast, and a short separate path of about half a mile in Nānākuli. Traffic is fast, and no long off-road path was found.",
+  "parking": "The biggest beach lots are at Māʻili and Pōkaʻī Bay. Mākaha, Nānākuli and Keawaʻula have far fewer stalls. Leave nothing in the car at beaches and trailheads. No official source was found on street-parking rules for residents, so check signs and ask the landlord."
+ },
+ "hazards": [
+  "Wildfire: a 2026 statewide inventory rates Nānākuli, Māʻili, Lualualei, Waiʻanae and Mākaha severe. A Māʻili fire in July 2025 burned about 95 acres and two homes, and hundreds of homes were evacuated.",
+  "Tsunami: ocean-side homes in Nānākuli and Māʻili are in the zone that evacuates for any warning. Waiʻanae Mall and lower Mākaha are in the extreme-event zone. Waiʻanae Valley and Mākaha Valley are outside both.",
+  "One road out: evacuation and emergency trips all depend on Farrington Highway. Keep water, medicine and fuel on hand.",
+  "High surf in winter brings heavy shorebreak and rip currents at Mākaha, Māʻili, Nānākuli and Keawaʻula.",
+  "Storm surge: Hurricane Lowell in September 2026 filled the restroom building at Ulehawa Beach Park with sand and closed it."
+ ]
+}

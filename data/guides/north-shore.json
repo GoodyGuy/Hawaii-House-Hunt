@@ -1,0 +1,522 @@
+{
+ "slug": "north-shore",
+ "name": "North Shore",
+ "tagline": "Small surf towns, calm summer water and a long commute",
+ "summary": "Life here runs along one two-lane coast road, with small towns, food trucks and beaches a short walk or drive apart. The ocean changes completely with the season: flat and swimmable in summer, and dangerous for anyone but experts in winter. It is quiet at night, far from big stores and a long way from an office in Honolulu.",
+ "bestFor": [
+  "Summer swimming and snorkeling",
+  "Surfing at every level",
+  "Casual food and coffee near the beach",
+  "A quiet, rural pace"
+ ],
+ "watchOuts": [
+  "The commute is the longest trade-off. One local guide updated in December 2026 estimates 60 to 90 minutes or more from Haleʻiwa or Waialua in the morning.",
+  "Most ocean swimming and snorkeling is a summer activity. From about November to February, large waves close out Waimea Bay, Shark’s Cove and Sunset Beach for ordinary swimmers.",
+  "Traffic backs up at Laniākea, where visitors stop to see turtles. Work to move the highway there was paused in October 2026 after burials were found.",
+  "Haleʻiwa and Waialua were told to evacuate in March 2026 because of flooding and high water at the Wahiawā dam. Ask any landlord whether the home flooded.",
+  "Two well-known windward trails are closed: Maʻakua Ridge–Papali in Hauʻula, shut since February 2025 for little fire ants, and Sacred Falls State Park."
+ ],
+ "beaches": [
+  {
+   "name": "Waimea Bay Beach Park",
+   "lat": 21.6396,
+   "lon": -158.06051,
+   "summary": "A deep, sandy bay below steep cliffs. It is a calm swimming beach in summer and a famous big-wave spot in winter.",
+   "swim": "seasonal",
+   "swimNote": "Good in summer when it is flat, though currents still happen. Stay out when winter surf is up; waves can pass 20 feet.",
+   "snorkel": "seasonal",
+   "snorkelNote": "Summer only, around the rocks at the sides of the bay. It is part of a protected marine area.",
+   "surf": "expert",
+   "surfNote": "Winter big-wave break. No regular surf in summer.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "drinking water"
+   ],
+   "parking": "About 80 stalls. The lot fills early on weekends and on big-surf days.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/waimea-bay-beach-park/"
+  },
+  {
+   "name": "Shark’s Cove (Pūpūkea Beach Park)",
+   "lat": 21.64987,
+   "lon": -158.06226,
+   "summary": "A rocky cove with some of the best shore snorkeling on Oʻahu in summer. Fishing and taking sea life are banned.",
+   "swim": "seasonal",
+   "swimNote": "Better for snorkeling than for a swim. The entry is over sharp rock, so wear water shoes.",
+   "snorkel": "seasonal",
+   "snorkelNote": "Good from about May to October, with depths to about 20 feet. Extremely dangerous in winter, including the tide pools.",
+   "surf": "none",
+   "surfNote": "",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers"
+   ],
+   "parking": "About 30 stalls, which go fast in summer.",
+   "source": "https://dlnr.hawaii.gov/dar/?p=243"
+  },
+  {
+   "name": "Sunset Beach",
+   "lat": 21.67415,
+   "lon": -158.04018,
+   "summary": "A long, wide strip of sand beside the highway. It is easygoing in summer and one of the main contest breaks in winter.",
+   "swim": "seasonal",
+   "swimNote": "Fine in calm summer water. Strong currents and huge waves in winter.",
+   "snorkel": "seasonal",
+   "snorkelNote": "Possible over the reef on flat summer days only.",
+   "surf": "expert",
+   "surfNote": "Winter wave faces can top 30 feet over shallow coral.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "drinking water"
+   ],
+   "parking": "About 100 stalls across the road from the sand.",
+   "source": "https://en.wikipedia.org/wiki/Sunset_Beach_(Oahu)"
+  },
+  {
+   "name": "Haleʻiwa Beach Park",
+   "lat": 21.59862,
+   "lon": -158.10338,
+   "summary": "A grassy park on the north side of Haleʻiwa harbor, partly sheltered by a shoal and breakwater. Surf schools and paddleboard rentals work nearby.",
+   "swim": "fair",
+   "swimNote": "Usually calmer than the open beaches, including in winter, but the bottom is rocky and there is no city lifeguard.",
+   "snorkel": "poor",
+   "snorkelNote": "Rocky, shallow shoreline. Go to Shark’s Cove in summer instead.",
+   "surf": "beginner",
+   "surfNote": "Paddle-out area for the learner waves at Puaʻena Point.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "drinking water"
+   ],
+   "parking": "About 100 stalls.",
+   "source": "https://www.gohawaii.com/islands/oahu/things-to-do/beaches/haleiwa-beach-park"
+  },
+  {
+   "name": "Haleʻiwa Aliʻi Beach Park",
+   "lat": 21.5906,
+   "lon": -158.11024,
+   "summary": "A roomy town beach park beside the harbor, with lawn, shade and lifeguards. Turtles are often reported here.",
+   "swim": "seasonal",
+   "swimNote": "Calmer in summer. Rocks, coral and a rip current near the breakwater make it risky when there is surf.",
+   "snorkel": "seasonal",
+   "snorkelNote": "Fair on calm summer days.",
+   "surf": "expert",
+   "surfNote": "Winter surf can pass 25 feet, and low tide over the reef is dangerous. Small summer days are gentler.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "drinking water"
+   ],
+   "parking": "About 85 stalls.",
+   "source": "https://www.gohawaii.com/islands/oahu/things-to-do/beaches/haleiwa-alii-beach-park"
+  },
+  {
+   "name": "Mālaekahana State Recreation Area (Kalanai Point)",
+   "lat": 21.65998,
+   "lon": -157.929,
+   "summary": "A long, tree-lined beach near Lāʻie on the windward end, with camping by permit.",
+   "swim": "fair",
+   "swimNote": "A state-listed swimming and bodysurfing beach. No lifeguard was confirmed, so check the water first.",
+   "snorkel": "fair",
+   "snorkelNote": "Best near Mokuʻauia (Goat Island) on calm days. Only wade across at low tide in calm water.",
+   "surf": "beginner",
+   "surfNote": "Bodysurfing and small beginner waves on gentle days.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "drinking water"
+   ],
+   "parking": "About 200 free stalls. Gates open at 7 a.m. and close at 6:45 p.m. in winter or 7:45 p.m. from April 1.",
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/malaekahana-state-recreation-area/"
+  }
+ ],
+ "surfSpots": [
+  {
+   "name": "Puaʻena Point",
+   "level": "beginner",
+   "season": "Winter, on small to medium days",
+   "note": "Sheltered waves used by surf schools when the rest of the coast is too big. Park at Haleʻiwa Beach Park.",
+   "lat": 21.59862,
+   "lon": -158.10338,
+   "source": "https://northshoresurfgirls.com/surf-lessons-oahu/"
+  },
+  {
+   "name": "Chun’s Reef",
+   "level": "beginner",
+   "season": "Summer for learners, winter for stronger surfers",
+   "note": "The inside suits beginners and the outside suits intermediates. Too big for learners in winter. City lifeguard tower; roadside parking only.",
+   "lat": 21.62134,
+   "lon": -158.08223,
+   "source": "https://www.gohawaii.com/islands/oahu/things-to-do/beaches/chuns-reef"
+  },
+  {
+   "name": "Laniākea",
+   "level": "intermediate",
+   "season": "Winter, on north swells",
+   "note": "A long right-hand point break for intermediate to advanced surfers. City lifeguard tower. There is no lot and heavy turtle-watching traffic.",
+   "lat": 21.61788,
+   "lon": -158.08588,
+   "source": "https://northshoreohanaschoolofsurfing.com/blog/north-shore-oahu-surfing-guide/"
+  },
+  {
+   "name": "ʻEhukai Beach Park (Banzai Pipeline)",
+   "level": "expert",
+   "season": "Winter only",
+   "note": "Powerful waves over shallow reef. Go to watch unless you are an expert.",
+   "lat": 21.66493,
+   "lon": -158.05067,
+   "source": "https://www.cccarto.com/hawaiisurf/oahusurf/index.html"
+  }
+ ],
+ "fishing": [
+  {
+   "name": "Waimea Bay shoreline",
+   "kind": "shore",
+   "note": "The only part of the Pūpūkea protected area where line fishing is allowed. Limits: two poles per person, one line each, two hooks per line, for fin fish from shore. Shark’s Cove and Three Tables are fully closed to fishing.",
+   "lat": 21.6396,
+   "lon": -158.06051,
+   "source": "https://dlnr.hawaii.gov/dar/?p=4890"
+  },
+  {
+   "name": "Haleʻiwa Harbor charters",
+   "kind": "boat",
+   "note": "Sport-fishing trips leave from the harbor, and Flyer Sportfishing had reviews in December 2026. Its listing says licenses are covered.",
+   "lat": 21.59346,
+   "lon": -158.10565,
+   "source": "https://fishingbooker.com/charters/view/17877"
+  },
+  {
+   "name": "Kaʻena Point shoreline, Mokulēʻia side",
+   "kind": "shore",
+   "note": "State park shoreline used for casting, with ulua and pāpio among the reported catch. Remote, no water or restrooms, and driving past the paved road needs a state permit. Local residents need no license for ocean fishing, but visitors aged 15 and up do.",
+   "lat": 21.57966,
+   "lon": -158.2372,
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/kaena-point-state-park/"
+  },
+  {
+   "name": "Mālaekahana shoreline",
+   "kind": "shore",
+   "note": "Shore fishing is a listed activity at this state park. Free entry during gate hours.",
+   "lat": 21.65998,
+   "lon": -157.929,
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/malaekahana-state-recreation-area/"
+  }
+ ],
+ "hikes": [
+  {
+   "name": "Kaʻena Point Trail (Mokulēʻia side)",
+   "miles": 5,
+   "gainFt": null,
+   "difficulty": "moderate",
+   "note": "Flat, exposed coastal walk to the island’s western tip, with seabirds and sometimes monk seals. The state calls the climb negligible. No shade, water, restrooms or dogs. Open 6 a.m. to 7 p.m.",
+   "permit": "None on foot. Driving in needs a state vehicle permit.",
+   "lat": 21.57966,
+   "lon": -158.2372,
+   "source": "https://dlnr.hawaii.gov/dsp/hiking/oahu/kaena-point-trail/"
+  },
+  {
+   "name": "ʻEhukai Pillbox Trail",
+   "miles": 1.2,
+   "gainFt": 421,
+   "difficulty": "moderate",
+   "note": "Short, steep climb to old lookout bunkers above Pipeline. Starts beside Sunset Beach Elementary. Park at ʻEhukai Beach Park.",
+   "permit": "None found",
+   "lat": 21.66331,
+   "lon": -158.04995,
+   "source": "https://www.onxmaps.com/hiking/g8zly8lrgq1w/ehukai-pillbox-trail-sunset-pillbox"
+  },
+  {
+   "name": "Keālia Trail",
+   "miles": 5,
+   "gainFt": 1600,
+   "difficulty": "moderate",
+   "note": "Hot, dry switchbacks behind Dillingham Airfield with wide coast views. Turning around at the shelter makes it about 3 miles. The gate is open 7 a.m. to 6 p.m.",
+   "permit": "None on foot",
+   "lat": 21.57443,
+   "lon": -158.20644,
+   "source": "https://www.honolulumagazine.com/?p=43201"
+  },
+  {
+   "name": "Kaunala Trail",
+   "miles": 6.5,
+   "gainFt": 600,
+   "difficulty": "moderate",
+   "note": "Shaded forest trail above Pūpūkea, open only on weekends and holidays. The distance includes a walk of about three-quarters of a mile from the road each way. Hunters use the area, so wear bright clothes.",
+   "permit": "None for day hiking. Camping needs one.",
+   "lat": 21.6432,
+   "lon": -158.02625,
+   "source": "https://camping.ehawaii.gov/camping/all,details,31706.html"
+  },
+  {
+   "name": "Waimea Valley",
+   "miles": 1.5,
+   "gainFt": null,
+   "difficulty": "easy",
+   "note": "Paved garden path to a waterfall. Swimming depends on the daily lifeguard call. Paid entry, from $26 for adults and $10 for Hawaiʻi residents.",
+   "permit": "Admission ticket",
+   "lat": 21.63637,
+   "lon": -158.0548,
+   "source": "https://www.waimeavalley.net/"
+  }
+ ],
+ "restaurants": [
+  {
+   "name": "Haleʻiwa Beach House",
+   "kind": "Seafood and local",
+   "price": null,
+   "note": "Sit-down lunch and dinner across from the water. Closed Tuesdays and walk-in only.",
+   "address": "62-540 Kamehameha Hwy, Haleʻiwa, HI 96712",
+   "source": "https://www.haleiwabeachhouse.com/",
+   "lat": 21.606037,
+   "lon": -158.097846
+  },
+  {
+   "name": "Haleʻiwa Joe’s",
+   "kind": "Seafood and steak",
+   "price": "$$$",
+   "note": "Dinner by the harbor, 4:30 to 9 p.m. nightly.",
+   "address": "66-011 Kamehameha Hwy, Haleʻiwa, HI 96712",
+   "source": "https://haleiwajoes.com/",
+   "lat": 21.593282,
+   "lon": -158.103486
+  },
+  {
+   "name": "Kono’s Northshore",
+   "kind": "Breakfast and pork plates",
+   "price": "$$",
+   "note": "Small counter known for breakfast burritos. Open 7 a.m. to 2:30 p.m. daily.",
+   "address": "66-250 Kamehameha Hwy, Haleʻiwa, HI 96712",
+   "source": "https://www.konosnorthshore.com/",
+   "lat": 21.586723,
+   "lon": -158.103189
+  },
+  {
+   "name": "Ted’s Bakery",
+   "kind": "Bakery and plate lunch",
+   "price": null,
+   "note": "Known for chocolate haupia (coconut) cream pie. Open 8 a.m. to 6:30 p.m. daily, near Sunset Beach.",
+   "address": "59-024 Kamehameha Hwy, Haleʻiwa, HI 96712",
+   "source": "https://www.tedsbakery.com/",
+   "lat": 21.677679,
+   "lon": -158.036412
+  },
+  {
+   "name": "Giovanni’s Shrimp Truck",
+   "kind": "Garlic shrimp",
+   "price": "$$",
+   "note": "Plates are $18.50. The original is in Kahuku, with a second truck at 66-472 Kamehameha Hwy in Haleʻiwa. Lines are long at midday.",
+   "address": "56-505 Kamehameha Hwy, Kahuku, HI 96731",
+   "source": "https://www.giovannisshrimptruck.com/",
+   "lat": 21.677198,
+   "lon": -157.948421
+  },
+  {
+   "name": "Seven Brothers Kahuku",
+   "kind": "Burgers",
+   "price": null,
+   "note": "Family-run burger place, also known for coconut shrimp. Its Shark’s Cove site may close because the city has bought that property.",
+   "address": "56-565 Kamehameha Hwy, Kahuku, HI 96731",
+   "source": "https://oahuwhalehouse.com/blog/best-north-shore-oahu-restaurants",
+   "lat": 21.677214,
+   "lon": -157.949019
+  },
+  {
+   "name": "Kahuku Farms Café",
+   "kind": "Farm café",
+   "price": null,
+   "note": "Lunch and açaí grown on the farm. Open 11 a.m. to 4 p.m., closed Tuesday and Wednesday.",
+   "address": "56-800 Kamehameha Hwy, Kahuku, HI 96731",
+   "source": "https://kahukufarms.com/",
+   "lat": 21.674098,
+   "lon": -157.943828
+  },
+  {
+   "name": "Alaia at Turtle Bay",
+   "kind": "Resort dining",
+   "price": "$$$",
+   "note": "The main restaurant at the Ritz-Carlton. The resort ran guest-chef dinners in 2026.",
+   "address": "57-049 Kuilima Dr, Kahuku, HI 96731",
+   "source": "https://www.ritzcarlton.com/en/hotels/hnlkz-the-ritz-carlton-oahu-turtle-bay/dining",
+   "lat": 21.701262,
+   "lon": -157.994558
+  }
+ ],
+ "coffee": [
+  {
+   "name": "The Sunrise Shack Haleʻiwa",
+   "note": "Coffee and smoothie bowls, 7:30 a.m. to 4:30 p.m. daily. Opened in June 2026.",
+   "address": "66-526 Kamehameha Hwy, Unit B, Haleʻiwa, HI 96712",
+   "source": "https://www.sunriseshackhawaii.com/pages/locations",
+   "lat": 21.579155,
+   "lon": -158.105326
+  },
+  {
+   "name": "The Bird’s Nest Coffee",
+   "note": "Coffee, herbal teas, sourdough pastries and breakfast burritos. It began as a van.",
+   "address": "66-532 Kamehameha Hwy, Haleʻiwa, HI 96712",
+   "source": "https://www.hawaiimagazine.com/new-places-on-oahus-north-shore/",
+   "lat": 21.579037,
+   "lon": -158.105347
+  },
+  {
+   "name": "Saylor’s Haleʻiwa",
+   "note": "Locally roasted coffee, matcha and baked goods, next to Haleʻiwa Bowls. No extra charge for plant milk.",
+   "address": "66-030 Kamehameha Hwy, Haleʻiwa, HI 96712",
+   "source": "https://www.hawaiimagazine.com/new-places-on-oahus-north-shore/",
+   "lat": 21.592716,
+   "lon": -158.103268
+  },
+  {
+   "name": "Lucky’s",
+   "note": "Stand across from Sunset Beach with espresso, smoothies and soft serve. Opened in August 2025.",
+   "address": "59-158 Kamehameha Hwy, Haleʻiwa, HI 96712",
+   "source": "https://www.hawaiimagazine.com/new-places-on-oahus-north-shore/",
+   "lat": 21.672202,
+   "lon": -158.042007
+  },
+  {
+   "name": "Island Vintage Coffee Haleʻiwa",
+   "note": "Kona coffee and açaí bowls. Listed hours are 7 a.m. to 5 p.m.",
+   "address": "66-111 Kamehameha Hwy, Ste 503, Haleʻiwa, HI 96712",
+   "source": "https://wanderlustyle.com/best-coffee-shops-oahu-work-chill-grab-go/",
+   "lat": 21.590319,
+   "lon": -158.102841
+  }
+ ],
+ "groceries": [
+  {
+   "name": "Foodland Pūpūkea",
+   "note": "The main supermarket between Haleʻiwa and Kahuku, across from Shark’s Cove, with a popular poke counter.",
+   "address": "59-720 Kamehameha Hwy, Haleʻiwa, HI 96712",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.64819,
+   "lon": -158.062376
+  },
+  {
+   "name": "Mālama Market Haleʻiwa",
+   "note": "Full grocery in Haleʻiwa town.",
+   "address": "66-190 Kamehameha Hwy, Haleʻiwa, HI 96712",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.58827,
+   "lon": -158.102961
+  },
+  {
+   "name": "Foodland Lāʻie",
+   "note": "Supermarket for the Lāʻie and Kahuku end.",
+   "address": "55-510 Kamehameha Hwy, Lāʻie, HI 96762",
+   "source": "https://health.hawaii.gov/wic/files/2026/06/Vendor-List-6_1_2026.pdf",
+   "lat": 21.647015,
+   "lon": -157.921333
+  },
+  {
+   "name": "Tamura’s Market Hauʻula",
+   "note": "Neighborhood market on the windward side.",
+   "address": "54-316 Kamehameha Hwy, Hauʻula, HI 96717",
+   "source": "https://health.hawaii.gov/wic/files/2026/06/Vendor-List-6_1_2026.pdf",
+   "lat": 21.619635,
+   "lon": -157.915241
+  },
+  {
+   "name": "Kahuku Superette",
+   "note": "Small local store in Kahuku.",
+   "address": "56-505 Kamehameha Hwy, Kahuku, HI 96731",
+   "source": "https://health.hawaii.gov/substance-abuse/files/2026/07/2026-05-Tobacco-Compliance-Checks-Honolulu.pdf",
+   "lat": 21.676832,
+   "lon": -157.947323
+  }
+ ],
+ "essentials": [
+  {
+   "name": "Kahuku Medical Center",
+   "kind": "hospital",
+   "note": "24-hour emergency room for the Kahuku and Sunset Beach end.",
+   "address": "56-117 Pualalea St, Kahuku, HI 96731",
+   "source": "https://healthy.kaiserpermanente.org/hawaii/facilities/kahuku-medical-center-300441",
+   "lat": 21.676648,
+   "lon": -157.952341
+  },
+  {
+   "name": "The Queen’s Medical Center – Wahiawā",
+   "kind": "hospital",
+   "note": "24-hour emergency room, the closer choice from Haleʻiwa and Waialua.",
+   "address": "128 Lehua St, Wahiawā, HI 96786",
+   "source": "https://www.queens.org/locations/hospitals/wahiawa/services/emergency-department/",
+   "lat": 21.498311,
+   "lon": -158.027123
+  },
+  {
+   "name": "Longs Drugs Haleʻiwa",
+   "kind": "pharmacy",
+   "note": "Store and pharmacy in town.",
+   "address": "66-197 Kamehameha Hwy, Haleʻiwa, HI 96712",
+   "source": "https://www.cvs.com/store-locator/haleiwa-hi-pharmacies/66-197-kamehameha-hwy-1-haleiwa-hi-96712/storeid=3070",
+   "lat": 21.587889,
+   "lon": -158.103124
+  },
+  {
+   "name": "Waialua Public Library",
+   "kind": "library",
+   "note": "State library branch for the Haleʻiwa side.",
+   "address": "67-068 Kealohanui St, Waialua, HI 96791",
+   "source": "https://geodata.hawaii.gov/arcgis/rest/services/Infrastructure/MapServer/28",
+   "lat": 21.573794,
+   "lon": -158.122561
+  },
+  {
+   "name": "Kahuku Public and School Library",
+   "kind": "library",
+   "note": "Shared public and school branch for the Kahuku side.",
+   "address": "56-490 Kamehameha Hwy, Kahuku, HI 96731",
+   "source": "https://geodata.hawaii.gov/arcgis/rest/services/Infrastructure/MapServer/28",
+   "lat": 21.674188,
+   "lon": -157.943972
+  }
+ ],
+ "transport": {
+  "driving": "From Haleʻiwa you take Kamehameha Highway up to Wahiawā, then the H-2 and H-1 freeways into Honolulu. The H-1 is the slow part in the morning. From Hauʻula, Lāʻie or Kahuku you can go down the windward coast to Kāneʻohe instead and cross on the Likelike or Pali Highway; the Pali comes out at Nuʻuanu. The coast road has one lane each way, so a crash, a closure or turtle traffic at Laniākea can stop it.",
+  "bus": [
+   {
+    "route": "52",
+    "note": "Haleʻiwa to Wahiawā, downtown and Ala Moana. The March 2026 timetable shows roughly 90 minutes from Haleʻiwa to downtown on a weekday morning.",
+    "source": "https://www.thebus.org/Route/Timetables/Rt51-52_new.pdf"
+   },
+   {
+    "route": "60",
+    "note": "Runs the whole coast: Haleʻiwa, Sunset, Kahuku, Lāʻie, Hauʻula, Kāneʻohe and Ala Moana. Useful for getting between beaches.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "88A",
+    "note": "North Shore Express, using Kahekili Highway on the windward side.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "83 and 521",
+    "note": "83 is listed as an afternoon express to Wahiawā and Waialua. 521 is a local bus between Haleʻiwa and Waialua.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   }
+  ],
+  "skyline": "There are no rail stations on the North Shore. The nearest useful ones are Waiawa (Pearl Highlands) and Hālawa (Aloha Stadium), where a free lot has 590 stalls with a 24-hour limit. Trains end at Middle Street in Kalihi, not downtown, so a bus transfer is still needed.",
+  "bike": "The Pūpūkea path (Ke Ala Pūpūkea) runs about 3 miles beside the highway, linking homes, beaches and Foodland. Part of it near Sunset Beach has been lost to erosion. Elsewhere you ride on the highway shoulder.",
+  "parking": "Beach lots are free but fill early on summer weekends and on big-surf days in winter. In Haleʻiwa, most private lots are for customers only and one contractor covers about 90 percent of them; cars are towed to Wahiawā. No official source was found on street-parking rules for residents, so check signs on the street and ask the landlord."
+ },
+ "hazards": [
+  "High surf from about November to February brings dangerous shorebreak and strong currents along the whole coast.",
+  "Tsunami: Haleʻiwa town, parts of Waialua, the Sunset Beach homes, Foodland Pūpūkea, Lāʻie and Hauʻula are in the zone that evacuates for any warning. Pūpūkea Heights is outside it, and Kahuku town is only in the extreme-event zone.",
+  "Flooding: on March 20, 2026, Waialua and Haleʻiwa were ordered to evacuate over heavy rain and water levels at the Wahiawā dam. Recovery was still under way in May.",
+  "Beach erosion: a house fell into the ocean near Sunset Beach in September 2024. Look hard at any oceanfront rental between Shark’s Cove and Sunset Point.",
+  "Wildfire: a 2026 statewide inventory rates Waialua and Kahuku major, Haleʻiwa and lower Pūpūkea moderate, and Lāʻie and Hauʻula minor."
+ ]
+}

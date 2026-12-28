@@ -1,0 +1,461 @@
+{
+ "slug": "hawaii-kai",
+ "name": "Hawaiʻi Kai and ʻĀina Haina",
+ "tagline": "Suburban houses, a marina and big hikes, with one road out",
+ "summary": "East Honolulu is a string of valleys and a marina suburb, with more single-family houses, driveways and quiet streets than town. Hanauma Bay, Koko Crater and Sandy Beach are minutes away, and daily shopping is easy at the Hawaiʻi Kai centers. The trade is the commute: nearly everyone leaves by the same highway in the morning.",
+ "bestFor": [
+  "A house with parking for two cars",
+  "Snorkeling at Hanauma Bay",
+  "Ridge and coastal hikes",
+  "Boating, paddling and fishing on Maunalua Bay"
+ ],
+ "watchOuts": [
+  "Kalanianaʻole Highway is the only direct road to town. A crash, flooding or roadwork can add a lot of time.",
+  "Most of the shoreline in front of the houses is shallow, muddy or rocky. The good snorkeling and the sand are a short drive away.",
+  "Sandy Beach has one of the most dangerous shorebreaks on the island and is known for neck and back injuries.",
+  "Hanauma Bay is closed every Monday and Tuesday, and another temporary closure for sewer work is expected in early 2027. Dates were not set.",
+  "Mariner's Ridge, above Hawaiʻi Kai, is on private land and has been fenced off for years. Older hiking guides still list it. Kamehame Ridge is private too."
+ ],
+ "beaches": [
+  {
+   "name": "Hanauma Bay",
+   "lat": 21.27394,
+   "lon": -157.69457,
+   "summary": "A protected bay in an old crater, and the easiest good snorkeling on Oʻahu. Open Wednesday to Sunday, entry 6:45 a.m. to 1:30 p.m., everyone out by 4 p.m.",
+   "swim": "good",
+   "swimNote": "Calm and shallow inside the reef. Past the reef there are currents, so stay inside unless you are experienced.",
+   "snorkel": "good",
+   "snorkelNote": "Lots of fish close to shore. Go at opening for the clearest water. Do not touch coral, feed fish or take anything.",
+   "surf": "none",
+   "surfNote": "",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "snorkel rental",
+    "food window",
+    "tram"
+   ],
+   "parking": "Lot at the top, cash only: $1 with a Hawaiʻi ID, $3 without. Residents with state photo ID enter free and need no reservation. Non-residents 13 and over pay $25 plus a fee and should book online, which opens at 7 a.m. two days ahead. Your visitors need their own booking or a walk-in ticket.",
+   "source": "https://www.honolulu.gov/dpr/hanauma-bay-nature-preserve/"
+  },
+  {
+   "name": "Sandy Beach Park",
+   "lat": 21.28578,
+   "lon": -157.6739,
+   "summary": "A wide sand beach where waves break hard almost on the shore. Great to watch and to picnic beside. Only experts should go in.",
+   "swim": "poor",
+   "swimNote": "Powerful shorebreak nearly every day. Even strong swimmers should ask the lifeguard first.",
+   "snorkel": "poor",
+   "snorkelNote": "Too rough.",
+   "surf": "expert",
+   "surfNote": "A bodyboarding and bodysurfing beach. Red flags are up on most days.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "grass area"
+   ],
+   "parking": "Two large free lots that fill on good surf days. No shade.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/sandy-beach-park/"
+  },
+  {
+   "name": "Makapuʻu Beach Park",
+   "lat": 21.31391,
+   "lon": -157.66116,
+   "summary": "A scenic cove below the cliffs, just past the lighthouse trail and facing two small islands. Good for bodysurfers and for a beach day on the sand.",
+   "swim": "poor",
+   "swimNote": "Rip currents and strong shorebreak. Winter surf can strip the sand and uncover boulders.",
+   "snorkel": "poor",
+   "snorkelNote": "Usually too much wave action.",
+   "surf": "expert",
+   "surfNote": "Bodyboarding and bodysurfing.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers"
+   ],
+   "parking": "Use the beach park's own lot, not the lookout or lighthouse lots. It fills on weekends.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/makapuu-beach-park/"
+  },
+  {
+   "name": "Kawaikuʻi Beach Park",
+   "lat": 21.2795,
+   "lon": -157.74496,
+   "summary": "A shady roadside park in ʻĀina Haina with a big lawn and reef views. Good for a picnic, fishing or launching a long paddle to the outer surf breaks.",
+   "swim": "poor",
+   "swimNote": "Very shallow, often brown and cloudy near shore.",
+   "snorkel": "poor",
+   "snorkelNote": "Too shallow and murky.",
+   "surf": "intermediate",
+   "surfNote": "Surfers cross the reef flat here to reach Manantan's, Tunas and Turtles, far offshore. The level shown is our estimate.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables"
+   ],
+   "parking": "Small free lot off the highway.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/kawaikui-beach-park/"
+  },
+  {
+   "name": "Maunalua Bay Beach Park",
+   "lat": 21.28371,
+   "lon": -157.71737,
+   "summary": "The boat ramp and canoe park beside the Hawaiʻi Kai marina entrance, at 6505 Kalanianaʻole Highway. It is a launch point, not a swimming beach.",
+   "swim": "poor",
+   "swimNote": "Shallow, rocky bottom with boat traffic.",
+   "snorkel": "poor",
+   "snorkelNote": "Snorkel and dive boats leave from the bay, but the shore is not worth it.",
+   "surf": "none",
+   "surfNote": "The breaks are well offshore and mostly reached by boat or a long paddle.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "boat ramp"
+   ],
+   "parking": "Large free lot. Keep out of the trailer stalls. Busy when canoe clubs practice.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/maunalua-bay-beach-park/"
+  },
+  {
+   "name": "Wailupe Beach Park",
+   "lat": 21.27633,
+   "lon": -157.75991,
+   "summary": "A tiny park at the ʻĀina Haina end of the bay, used for fishing, kayaking and reaching offshore surf.",
+   "swim": "poor",
+   "swimNote": "Shallow over coral. Not a swimming spot.",
+   "snorkel": "poor",
+   "snorkelNote": "Shallow reef flat.",
+   "surf": "intermediate",
+   "surfNote": "Access for several offshore reef breaks. The level shown is our estimate.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables"
+   ],
+   "parking": "A few marked spaces.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/wailupe-beach-park/"
+  }
+ ],
+ "surfSpots": [
+  {
+   "name": "ʻĀina Haina outer reefs (Manantan's, Tunas, Turtles)",
+   "level": "intermediate",
+   "season": "Summer south swells",
+   "note": "Reef breaks a long paddle from Kawaikuʻi Beach Park, with no lifeguard. No source rates them, so treat intermediate as the minimum and go with someone who knows the channel.",
+   "lat": 21.2795,
+   "lon": -157.74496,
+   "source": "https://www.to-hawaii.com/oahu/beaches/kawaikui-beach-park/"
+  },
+  {
+   "name": "China Walls",
+   "level": "expert",
+   "season": "Only works on larger south swells",
+   "note": "A left that runs along a lava ledge in Portlock. The rock is slick and covered in urchins, and people are pulled off it and struggle to get out. The fire department went there 16 times in 2024.",
+   "lat": 21.26383,
+   "lon": -157.71123,
+   "source": "https://dlnr.hawaii.gov/blog/2025/06/03/nr25-84/"
+  },
+  {
+   "name": "Sandy Beach",
+   "level": "expert",
+   "season": "Waves most days of the year",
+   "note": "Bodyboarding and bodysurfing in heavy shorebreak. Lifeguards on duty.",
+   "lat": 21.28578,
+   "lon": -157.6739,
+   "source": "https://www.to-hawaii.com/oahu/beaches/sandy-beach-park/"
+  },
+  {
+   "name": "Makapuʻu",
+   "level": "expert",
+   "season": "Waves most days, biggest in winter",
+   "note": "Bodyboarding and bodysurfing with rip currents. Lifeguards on duty.",
+   "lat": 21.31391,
+   "lon": -157.66116,
+   "source": "https://www.to-hawaii.com/oahu/beaches/makapuu-beach-park/"
+  }
+ ],
+ "fishing": [
+  {
+   "name": "Kawaikuʻi and Wailupe flats",
+   "kind": "shore",
+   "note": "Wade the shallow flats for bonefish (ʻōʻio), best as the tide comes in. All of Maunalua Bay has had its own rules since May 2025: no taking lobster, Kona crab, helmet shell or Triton's trumpet, and no spearfishing at night.",
+   "lat": 21.2795,
+   "lon": -157.74496,
+   "source": "https://www.saltwatersportsman.com/?p=54603"
+  },
+  {
+   "name": "Maunalua Bay boat ramp",
+   "kind": "boat",
+   "note": "State ramp with two launch lanes and a loading dock, the main launch for this side of the island. Improvement work began in July 2025 and we could not confirm it is finished. The bay rules above apply here too.",
+   "lat": 21.28371,
+   "lon": -157.71737,
+   "source": "https://dlnr.hawaii.gov/dobor/maunalua-bay-launch-ramp/"
+  },
+  {
+   "name": "Lānaʻi Lookout ledges",
+   "kind": "shore",
+   "note": "Deep water close to the rocks makes this coast known for ulua. It is also deadly: a memorial nearby honors fishers swept off the ledges. Never go alone, and stay off if the rock is wet. Hanauma Bay, just to the west, is a no-take reserve.",
+   "lat": 21.28242,
+   "lon": -157.67714,
+   "source": "https://www.lonelyplanet.com/points-of-interest/fishing-shrine/1451655"
+  }
+ ],
+ "hikes": [
+  {
+   "name": "Koko Crater Stairs",
+   "miles": 1.6,
+   "gainFt": 1200,
+   "difficulty": "hard",
+   "note": "1,048 old railway ties straight up the crater, with no shade. A bypass avoids the open bridge halfway. Rescues are frequent, and the bunkers at the top are off limits. Free lot at Koko Head District Park, open 4 a.m. to 11 p.m.",
+   "permit": "None",
+   "lat": 21.28085,
+   "lon": -157.69194,
+   "source": "https://hawaii.com/blog/hiking-koko-crater-stairs"
+  },
+  {
+   "name": "Makapuʻu Point Lighthouse Trail",
+   "miles": 2,
+   "gainFt": 500,
+   "difficulty": "moderate",
+   "note": "Paved path to a clifftop view. Humpback whales pass offshore in winter. Hot and windy, with no restrooms. The gate opens at 7 a.m.",
+   "permit": "None. Free parking.",
+   "lat": 21.30583,
+   "lon": -157.6555,
+   "source": "https://dlnr.hawaii.gov/dsp/hiking/oahu/makapuu-point-lighthouse-trail/"
+  },
+  {
+   "name": "Kuliʻouʻou Ridge Trail",
+   "miles": 4.2,
+   "gainFt": 1605,
+   "difficulty": "hard",
+   "note": "Long switchbacks through forest, then plastic steps to a view of the windward coast. Rough and eroded near the top. Leashed dogs are allowed. Park along Kalaʻau Place, not at the end of the cul-de-sac. Difficulty is our estimate from the distance and climb.",
+   "permit": "None",
+   "lat": 21.30597,
+   "lon": -157.72464,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/kuliouou-ridge-trail/205"
+  },
+  {
+   "name": "Kuliʻouʻou Valley Trail",
+   "miles": 3,
+   "gainFt": 300,
+   "difficulty": "easy",
+   "note": "The gentle option from the same start, along the valley floor. Leashed dogs are allowed. Avoid it in heavy rain. Difficulty is our estimate.",
+   "permit": "None",
+   "lat": 21.30334,
+   "lon": -157.72424,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/kuliouou-valley-trail/203"
+  },
+  {
+   "name": "Hawaiʻi Loa Ridge Trail",
+   "miles": null,
+   "gainFt": 1700,
+   "difficulty": "hard",
+   "note": "Climbs from the top of a gated community to the summit ridge. The state lists 3.5 miles without saying if that is one way or round trip. Difficulty is our estimate.",
+   "permit": "Hawaiʻi state ID and a signed waiver at the guard gate. Only 10 parking stalls.",
+   "lat": 21.29716,
+   "lon": -157.7459,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/hawaii-loa-ridge-trail/201"
+  }
+ ],
+ "restaurants": [
+  {
+   "name": "Roy's Hawaiʻi Kai",
+   "kind": "Hawaiʻi fusion",
+   "price": "$$$",
+   "note": "The original Roy's, across from the bay. Added Sunday brunch, 10 a.m. to 1 p.m., in September 2026.",
+   "address": "6600 Kalanianaʻole Hwy #110, Honolulu, HI 96825",
+   "source": "https://alohastatedaily.com/2026/09/10/roys-hawaii-kai-just-launched-sunday-brunch/",
+   "lat": 21.283125,
+   "lon": -157.714568
+  },
+  {
+   "name": "Kona Brewing Hawaiʻi Kai",
+   "kind": "Brewpub",
+   "price": "$$",
+   "note": "Pizza, fish tacos and beer on the marina dock at Koko Marina. Daily 11 a.m. to 8 p.m.",
+   "address": "7192 Kalanianaʻole Hwy, Honolulu, HI 96825",
+   "source": "https://konabrewinghawaii.com/locations/hawaii-kai",
+   "lat": 21.276148,
+   "lon": -157.704922
+  },
+  {
+   "name": "Repetti's Pizza & Provisions",
+   "kind": "Pizza and pasta",
+   "price": "$$",
+   "note": "Family-run, with New Jersey-style pizza, homemade pasta and focaccia.",
+   "address": "377 Keāhole St, Unit C-4, Honolulu, HI 96825",
+   "source": "https://www.staradvertiser.com/2026/07/15/food/island-eats/hawaii-kai-family-legacies-rooted-in-food/",
+   "lat": 21.285451,
+   "lon": -157.708421
+  },
+  {
+   "name": "Ono Seafood Hawaiʻi Kai",
+   "kind": "Poke",
+   "price": "$",
+   "note": "Family branch of the Kapahulu poke counter, in Kalama Valley near Sandy Beach.",
+   "address": "501 Kealahou St, Suite A53, Honolulu, HI 96825",
+   "source": "https://www.staradvertiser.com/2026/07/15/food/island-eats/hawaii-kai-family-legacies-rooted-in-food/",
+   "lat": 21.297975,
+   "lon": -157.673293
+  },
+  {
+   "name": "Zippy's Koko Marina",
+   "kind": "Local diner",
+   "price": "$",
+   "note": "Hawaiʻi's local diner chain: chili, saimin and plate lunches.",
+   "address": "7192 Kalanianaʻole Hwy, Building F, Honolulu, HI 96825",
+   "source": "https://www.zippys.com/locations/koko-marina",
+   "lat": 21.276148,
+   "lon": -157.704922
+  },
+  {
+   "name": "Oakberry ʻĀina Haina",
+   "kind": "Açaí bowls",
+   "price": "$",
+   "note": "Opened June 2026 in the ʻĀina Haina Shopping Center.",
+   "address": "820 W Hind Dr #116, Honolulu, HI 96821",
+   "source": "https://alohastatedaily.com/2026/06/12/oakberry-hawaii-is-opening-its-third-store-in-aina-haina/",
+   "lat": 21.279086,
+   "lon": -157.755399
+  }
+ ],
+ "coffee": [
+  {
+   "name": "Island Brew Coffeehouse",
+   "note": "The main local café, on the marina side of Hawaiʻi Kai Shopping Center. Listed hours are 6 a.m. to 6 p.m.",
+   "address": "377 Keāhole St, Suite C5, Honolulu, HI 96825",
+   "source": "https://www.toasttab.com/local/order/island-brew-coffeehouse-hawaii-kai/r-5a3d6092-cac0-4be7-9d9b-a8c0e404d2b7",
+   "lat": 21.285451,
+   "lon": -157.708421
+  },
+  {
+   "name": "Bakehouse by Island Brew",
+   "note": "Bakery and dessert shop from the same owners, opened in summer 2026. Salt bread, pastries and shaved ice, 8 a.m. to 8 p.m. Mostly takeaway.",
+   "address": "377 Keāhole St, Honolulu, HI 96825",
+   "source": "https://alohastatedaily.com/2026/08/05/bakehouse-by-island-brew-is-open-in-hawaii-kai/",
+   "lat": 21.285451,
+   "lon": -157.708421
+  },
+  {
+   "name": "Kai Coffee, Kalama Valley",
+   "note": "Small branch near Sandy Beach. The latest proof we found was a customer review from October 2025, so check it is open first.",
+   "address": "501 Kealahou St, Honolulu, HI 96825",
+   "source": "https://startpage.mapquest.com/us/hawaii/kai-coffee-659916570",
+   "lat": 21.297975,
+   "lon": -157.673293
+  }
+ ],
+ "groceries": [
+  {
+   "name": "Costco Hawaiʻi Kai",
+   "note": "Warehouse with a pharmacy. The store page lists no gas station.",
+   "address": "333A Keāhole St, Honolulu, HI 96825",
+   "source": "https://costco.com/warehouse-locations/hawaii-kai-honolulu-hi-120.html",
+   "lat": 21.283825,
+   "lon": -157.713255
+  },
+  {
+   "name": "Safeway Hawaiʻi Kai",
+   "note": "Main supermarket, open late or all night most days.",
+   "address": "377 Keāhole St, Honolulu, HI 96825",
+   "source": "https://local.safeway.com/safeway/hi/honolulu/377-keahole-st.html",
+   "lat": 21.285451,
+   "lon": -157.708421
+  },
+  {
+   "name": "Foodland Farms ʻĀina Haina",
+   "note": "The local chain's larger format, and the closest full supermarket for ʻĀina Haina. We could not confirm its current hours.",
+   "address": "820 W Hind Dr, Honolulu, HI 96821",
+   "source": "https://startpage.mapquest.com/us/hawaii/foodland-433646617",
+   "lat": 21.279086,
+   "lon": -157.755399
+  }
+ ],
+ "essentials": [
+  {
+   "name": "Adventist Health Castle Urgent Care",
+   "kind": "hospital",
+   "note": "Walk-in urgent care, opened November 2025. 7 a.m. to 7 p.m. daily. It is not an emergency room; the nearest ones are in town.",
+   "address": "6600 Kalanianaʻole Hwy, Suite 114-A, Honolulu, HI 96825",
+   "source": "https://www.hawaiinewsnow.com/2025/11/18/adventist-health-castle-opens-new-hawaii-kai-urgent-care-clinic/?outputType=amp",
+   "lat": 21.283125,
+   "lon": -157.714568
+  },
+  {
+   "name": "Longs Drugs Hawaiʻi Kai",
+   "kind": "pharmacy",
+   "note": "CVS-owned pharmacy and general store.",
+   "address": "377 Keāhole St, Honolulu, HI 96825",
+   "source": "https://www.cvs.com/store-locator/honolulu-hi-pharmacies/377-keahole-st-honolulu-hi-96825/storeid=9185",
+   "lat": 21.285451,
+   "lon": -157.708421
+  },
+  {
+   "name": "City Mill Hawaiʻi Kai",
+   "kind": "hardware",
+   "note": "Hardware and home goods, open daily from 7 a.m.",
+   "address": "333 Keāhole St, Honolulu, HI 96825",
+   "source": "https://www.citymill.com/locations",
+   "lat": 21.283825,
+   "lon": -157.713255
+  },
+  {
+   "name": "Hawaiʻi Kai Public Library",
+   "kind": "library",
+   "note": "Open Tuesday to Saturday.",
+   "address": "249 Lunalilo Home Rd, Honolulu, HI 96825",
+   "source": "https://www.librarieshawaii.org/branch/hawaii-kai",
+   "lat": 21.277728,
+   "lon": -157.703463
+  },
+  {
+   "name": "ʻĀina Haina Public Library",
+   "kind": "library",
+   "note": "Open Tuesday to Saturday.",
+   "address": "5246 Kalanianaʻole Hwy, Honolulu, HI 96821",
+   "source": "https://www.librarieshawaii.org/branch/aina-haina",
+   "lat": 21.278485,
+   "lon": -157.753148
+  }
+ ],
+ "transport": {
+  "driving": "Kalanianaʻole Highway west, then H-1 to the Pali Highway area just below the office. The highway has traffic lights and is slowest toward town early on weekday mornings. A carpool lane on the opposite side runs weekdays 5 to 8 a.m. for cars with two or more people. If the highway closes, the only other way is the long loop through Waimānalo and over the Pali.",
+  "bus": [
+   {
+    "route": "1L",
+    "note": "Limited-stop bus from Hawaiʻi Kai through ʻĀina Haina, Kāhala Mall and Kaimukī to downtown, about every 30 minutes, 5 a.m. to 7 p.m.",
+    "source": "https://en.wikipedia.org/wiki/List_of_TheBus_routes"
+   },
+   {
+    "route": "80",
+    "note": "Rush-hour express between Hawaiʻi Kai Park & Ride and downtown.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "82",
+    "note": "Rush-hour express between Kalama Valley and downtown.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "23",
+    "note": "Kāhala Mall, Hawaiʻi Kai, Sandy Beach and Sea Life Park.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   }
+  ],
+  "skyline": "No station here and none planned. Rail does not help this commute.",
+  "bike": "Flat around the marina and pleasant for short trips. The ride to town follows a fast highway, so few people do it daily. There is no Biki bikeshare this far out.",
+  "parking": "The easiest of the three areas. Most houses have a driveway or garage, and the shopping centers have free lots. Trailhead streets in Kuliʻouʻou fill on weekends, so expect hikers' cars if you live near one."
+ },
+ "hazards": [
+  "Tsunami: the marina, Portlock and streets near the highway are in the evacuation zone. Check each address on the city map, including the larger extreme zone.",
+  "Flash floods: heavy rain has flooded Kalanianaʻole Highway around ʻĀina Haina, Niu Valley and Kuliʻouʻou and closed lanes. Ask about past flooding for any house near a stream.",
+  "Shorebreak and rip currents at Sandy Beach and Makapuʻu. Lifeguards pulled 23 people from the water in East Oʻahu on one day in February 2026.",
+  "Rock ledges at China Walls, Spitting Cave and Lānaʻi Lookout: waves sweep people off and there is no easy way back up.",
+  "Box jellyfish can reach Hanauma Bay about 8 to 10 days after a full moon."
+ ]
+}

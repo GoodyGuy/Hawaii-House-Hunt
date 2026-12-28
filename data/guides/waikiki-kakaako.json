@@ -1,0 +1,484 @@
+{
+ "slug": "waikiki-kakaako",
+ "name": "Waikīkī, Ala Moana and Kakaʻako",
+ "tagline": "High-rise living with beaches, surf and food on foot",
+ "summary": "This is the most walkable part of Oʻahu: you can swim, surf, shop and eat without starting the car. Homes are nearly all condos and apartments, so a three-bedroom house here is rare. Waikīkī is crowded with visitors day and night, while Ala Moana and Kakaʻako feel more like a normal city by the water.",
+ "bestFor": [
+  "Walking to the beach, coffee and groceries",
+  "Learning to surf",
+  "Calm swimming all year",
+  "Living without driving much"
+ ],
+ "watchOuts": [
+  "Few houses, and three-bedroom condos are scarce. Many buildings limit pets and give one parking stall, so ask before you visit.",
+  "Crowds, traffic, sirens and late-night noise, worst in central Waikīkī.",
+  "Sand is disappearing on parts of Waikīkī Beach, mainly around Fort DeRussy and Halekūlani. Repair work is planned mostly for 2027 and 2028, so expect closed sections.",
+  "Fishing is banned at all times from the Kapahulu groin to the Natatorium. The next stretch, to the Diamond Head Lighthouse, is closed for all of 2027.",
+  "Rail construction is moving into Kakaʻako and will bring years of lane closures. Ward Village also barred dogs from the lawns in its parks in February 2026."
+ ],
+ "beaches": [
+  {
+   "name": "Ala Moana Beach Park",
+   "lat": 21.29088,
+   "lon": -157.85202,
+   "summary": "A long sand beach behind a reef, across from the mall, and the main local swimming beach in town. Good for laps, paddleboarding and barbecues.",
+   "swim": "good",
+   "swimNote": "Flat water most of the year. The Diamond Head end has the best sand bottom. The bottom drops off quickly in the middle, and there are rocks toward the west end.",
+   "snorkel": "fair",
+   "snorkelNote": "Calm but often cloudy, with less to see than Queen's Surf.",
+   "surf": "none",
+   "surfNote": "No waves inside the reef. Several breaks sit just outside it.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "food concession",
+    "tennis courts"
+   ],
+   "parking": "Free lots and roadside spaces inside the park, about 1,000 in all. Busy on weekends. The park is closed 10 p.m. to 4 a.m.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/ala-moana-beach-park/"
+  },
+  {
+   "name": "Magic Island Lagoon",
+   "lat": 21.28716,
+   "lon": -157.84508,
+   "summary": "A man-made lagoon at the tip of the Ala Moana park, sheltered by rock walls. An easy swim when the open coast is rough, and a favorite place for sunset walks.",
+   "swim": "good",
+   "swimNote": "Sand bottom and almost no waves.",
+   "snorkel": "poor",
+   "snorkelNote": "Little reef inside the walls.",
+   "surf": "none",
+   "surfNote": "Ala Moana Bowls breaks just outside, across the channel.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "food concession"
+   ],
+   "parking": "Large free lot next to the lagoon.",
+   "source": "https://www.gohawaii.com/islands/oahu/things-to-do/beaches/magic-island-lagoon"
+  },
+  {
+   "name": "Kūhiō Beach",
+   "lat": 21.27548,
+   "lon": -157.82534,
+   "summary": "The center of Waikīkī, with two walled swimming areas next to the main learn-to-surf break. Busy from morning to sunset.",
+   "swim": "good",
+   "swimNote": "The walls keep the ponds calmer than open water, though waves still wash in. Stay off the slippery walls.",
+   "snorkel": "fair",
+   "snorkelNote": "Possible inside the walls. Queen's Surf, a short walk away, is better.",
+   "surf": "beginner",
+   "surfNote": "Paddle out here for Canoes. Board rentals and lessons are on the sand.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "board rental",
+    "food concession"
+   ],
+   "parking": "Walk or take the bus. The paid zoo lot on Kapahulu Avenue is the usual fallback.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/kuhio-beach-park/"
+  },
+  {
+   "name": "Queen's Surf Beach",
+   "lat": 21.26912,
+   "lon": -157.8193,
+   "summary": "The quieter Diamond Head end of Waikīkī, beside Kapiʻolani Park and the aquarium. It fronts a marine reserve, which makes it the best snorkeling within walking distance.",
+   "swim": "fair",
+   "swimNote": "Rocky reef in places and waves near the groin. Water shoes help.",
+   "snorkel": "good",
+   "snorkelNote": "Best on calm days over the reef in front of the aquarium. Nothing may be fished or taken here.",
+   "surf": "intermediate",
+   "surfNote": "The break by the groin, called Walls, is for bodyboards only.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables"
+   ],
+   "parking": "Metered street spaces, the paid zoo lot, and some free spaces in Kapiʻolani Park.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/queens-surf-beach/"
+  },
+  {
+   "name": "Duke Kahanamoku Beach and Lagoon",
+   "lat": 21.28159,
+   "lon": -157.84052,
+   "summary": "A wide beach and a separate saltwater lagoon in front of the Hilton, at the harbor end of Waikīkī.",
+   "swim": "good",
+   "swimNote": "The lagoon has a sand bottom and no current. It is shallow at the edge and deep in the middle.",
+   "snorkel": "poor",
+   "snorkelNote": "Little to see close to shore.",
+   "surf": "none",
+   "surfNote": "The surf breaks are a long paddle offshore.",
+   "lifeguard": false,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "equipment rental"
+   ],
+   "parking": "Limited public stalls on the harbor side. Some guides mention a lifeguard, but the city's tower list has none here.",
+   "source": "https://www.hawaiianbeachrentals.com/Hawaii/Oahu/Waikiki/beaches/DukeKahanamokuBeachParkandLagoon.htm"
+  }
+ ],
+ "surfSpots": [
+  {
+   "name": "Canoes",
+   "level": "beginner",
+   "season": "Small most of the year, best from about April to October",
+   "note": "Slow, rolling waves with long rides, right off central Waikīkī. The place to learn. Watch for outrigger canoes and other beginners.",
+   "lat": 21.27548,
+   "lon": -157.82534,
+   "source": "https://wanderlustyle.com/south-shore-summer-surf-oahu/"
+  },
+  {
+   "name": "Queens",
+   "level": "intermediate",
+   "season": "Summer south swells",
+   "note": "A famous longboard wave next to Canoes. The regulars are skilled and there is a clear pecking order, so be solid before you paddle over.",
+   "lat": 21.27548,
+   "lon": -157.82534,
+   "source": "https://wanderlustyle.com/south-shore-summer-surf-oahu/"
+  },
+  {
+   "name": "Kewalos",
+   "level": "intermediate",
+   "season": "Summer south swells",
+   "note": "Fast reef break by the harbor in Kakaʻako, mostly shortboards. Straight Outs next door is gentler. Watch for boats and shallow reef. Point Panic, on the other side of the channel, is for bodysurfing only.",
+   "lat": 21.29144,
+   "lon": -157.85771,
+   "source": "https://hawaii.com/blog/surfing-on-oahu"
+  },
+  {
+   "name": "Ala Moana Bowls",
+   "level": "expert",
+   "season": "Summer south swells",
+   "note": "A steep, hollow left beside the harbor channel and the south shore's best-known advanced wave. Very shallow at low tide and always crowded.",
+   "lat": 21.28716,
+   "lon": -157.84508,
+   "source": "https://hawaii.com/blog/surfing-on-oahu"
+  }
+ ],
+ "fishing": [
+  {
+   "name": "Ala Moana Beach Park and Magic Island",
+   "kind": "shore",
+   "note": "Busy in summer, when schools of halalū (young big-eyed scad) and ʻoama (young goatfish) come close to shore, with pāpio following. No special closed area here, but statewide size, season and bag limits apply.",
+   "lat": 21.28716,
+   "lon": -157.84508,
+   "source": "https://www.hawaiinewsnow.com/2026/07/21/early-halalu-oama-season-draws-fishers-oahus-shoreline/?outputType=amp"
+  },
+  {
+   "name": "Kakaʻako Waterfront Park",
+   "kind": "shore",
+   "note": "People cast from the rock and seawall edge. There is no beach and no lifeguard, and waves can wash over the edge, so watch before you set up.",
+   "lat": 21.29401,
+   "lon": -157.86325,
+   "source": "https://www.to-hawaii.com/oahu/beaches/kakaako-waterfront-park/"
+  },
+  {
+   "name": "Ala Wai Canal",
+   "kind": "shore",
+   "note": "State rules allow one line per person with no more than two hooks, plus up to 10 small crab nets. The canal takes city runoff, so we would not eat the catch.",
+   "lat": 21.287143,
+   "lon": -157.831462,
+   "source": "https://dlnr.hawaii.gov/dar/?p=91"
+  }
+ ],
+ "hikes": [
+  {
+   "name": "Diamond Head Summit Trail",
+   "miles": 1.6,
+   "gainFt": 560,
+   "difficulty": "moderate",
+   "note": "The closest hike to Waikīkī. Steep, hot and busy, with stairs at the top. Open 6 a.m. to 6 p.m., last entry 4:30 p.m., closed Christmas and New Year's Day.",
+   "permit": "Hawaiʻi residents: free with state ID, no reservation. Everyone else must reserve ahead: $5 a person, plus $10 a vehicle to park.",
+   "lat": 21.26352,
+   "lon": -157.80607,
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/"
+  },
+  {
+   "name": "Mānoa Falls Trail",
+   "miles": 1.6,
+   "gainFt": 396,
+   "difficulty": "easy",
+   "note": "Short, wet rainforest walk to a tall waterfall. Usually muddy. Do not swim or stand under the falls because of falling rock, and stay away in heavy rain. Leashed dogs are allowed.",
+   "permit": "None for the trail. Paid lot at the trailhead: $7, or $4 for residents.",
+   "lat": 21.33238,
+   "lon": -157.80041,
+   "source": "https://www.hawaii.com/manoa-falls-trail/"
+  },
+  {
+   "name": "Makiki Valley Loop",
+   "miles": 2.5,
+   "gainFt": null,
+   "difficulty": "moderate",
+   "note": "Shaded forest loop on three linked trails, minutes above town. Roots and mud after rain. Leashed dogs are allowed. Free gravel lot off Makiki Heights Drive.",
+   "permit": "None",
+   "lat": 21.31421,
+   "lon": -157.8291,
+   "source": "https://hawaii.com/blog/hiking-makiki-valley-loop-trail"
+  },
+  {
+   "name": "Puʻu ʻŌhiʻa (Tantalus) Trail",
+   "miles": 1.8,
+   "gainFt": 408,
+   "difficulty": "moderate",
+   "note": "Short forest trail near the top of Tantalus. Mānoa Cliff Trail, in the same trail network, is listed as closed. Difficulty is our estimate.",
+   "permit": "None",
+   "lat": 21.33095,
+   "lon": -157.81424,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/puu-ohia-trail/235"
+  }
+ ],
+ "restaurants": [
+  {
+   "name": "Marugame Udon",
+   "kind": "Japanese noodles",
+   "price": "$",
+   "note": "Fresh udon made in front of you. Long line that moves fast.",
+   "address": "2310 Kūhiō Ave #124, Honolulu, HI 96815",
+   "source": "https://waikikitrolley.com/stops/marugame-udon/",
+   "lat": 21.279449,
+   "lon": -157.826035
+  },
+  {
+   "name": "Musubi Cafe Iyasume",
+   "kind": "Musubi and bento",
+   "price": "$",
+   "note": "Dozens of kinds of rice musubi to take to the beach. Go before noon.",
+   "address": "2427 Kūhiō Ave, Honolulu, HI 96815",
+   "source": "https://hawaiitravelwithkids.com/best-restaurants-in-waikiki-for-budget-travelers/",
+   "lat": 21.276816,
+   "lon": -157.823707
+  },
+  {
+   "name": "Liliha Bakery Waikīkī Beach Walk",
+   "kind": "Local diner and bakery",
+   "price": "$$",
+   "note": "Opened July 2026. Coco puffs, pancakes and local plates, 7 a.m. to 10 p.m. daily.",
+   "address": "226 Lewers St, 2nd Floor, Honolulu, HI 96815",
+   "source": "https://alohastatedaily.com/2026/07/15/liliha-bakery-is-opening-its-second-waikiki-restaurant/",
+   "lat": 21.279247,
+   "lon": -157.830973
+  },
+  {
+   "name": "House Without A Key",
+   "kind": "Hawaiʻi, oceanfront",
+   "price": "$$$",
+   "note": "Sunset drinks with live Hawaiian music and hula at Halekūlani. A good first stop with visitors.",
+   "address": "2199 Kālia Rd, Honolulu, HI 96815",
+   "source": "https://www.opentable.com/r/house-without-a-key-honolulu",
+   "lat": 21.278338,
+   "lon": -157.831668
+  },
+  {
+   "name": "Highway Inn Kakaʻako",
+   "kind": "Traditional Hawaiian",
+   "price": "$$",
+   "note": "Family business since 1947. Laulau, kālua pig and beef stew.",
+   "address": "680 Ala Moana Blvd #105, Honolulu, HI 96813",
+   "source": "https://wanderlustyle.com/oahu-family-owned-restaurants/",
+   "lat": 21.29776,
+   "lon": -157.86189
+  },
+  {
+   "name": "Moku Kitchen",
+   "kind": "Pizza, grill and bar",
+   "price": "$$",
+   "note": "Large, easy group place at SALT, with wood-fired pizza and cocktails.",
+   "address": "660 Ala Moana Blvd #145, Honolulu, HI 96813",
+   "source": "https://www.hinowdaily.com/2025/09/09/moku-kitchen-brings-upcountry-flavors-salt-our-kakaako/",
+   "lat": 21.298179,
+   "lon": -157.862278
+  },
+  {
+   "name": "Westman Cafe",
+   "kind": "Japanese-style brunch and dinner",
+   "price": "$$",
+   "note": "Opened in Ward Village in spring 2026. Daytime brunch, plus weekday dinner by reservation.",
+   "address": "1000 Auahi St, Honolulu, HI 96814",
+   "source": "https://alohastatedaily.com/2026/08/10/this-kakaako-brunch-spot-is-now-open-for-dinner/",
+   "lat": 21.29474,
+   "lon": -157.854891
+  },
+  {
+   "name": "Merriman's Honolulu",
+   "kind": "Hawaiʻi regional",
+   "price": "$$$",
+   "note": "Local fish and produce in Ward Village. The daily 3 to 5 p.m. happy hour is the cheaper way in.",
+   "address": "1108 Auahi St, Honolulu, HI 96814",
+   "source": "https://www.merrimanshawaii.com/honolulu",
+   "lat": 21.293568,
+   "lon": -157.852938
+  }
+ ],
+ "coffee": [
+  {
+   "name": "Kona Coffee Purveyors",
+   "note": "Kona coffee and very good pastries at International Market Place. Lines in the morning.",
+   "address": "2330 Kalākaua Ave, Honolulu, HI 96815",
+   "source": "https://wanderlustyle.com/best-coffee-shops-oahu-work-chill-grab-go/",
+   "lat": 21.277616,
+   "lon": -157.827176
+  },
+  {
+   "name": "Hala Tree Café",
+   "note": "Opened June 2026 in the Lilia Waikīkī building. All Kona coffee from the owners' own farms, 6 a.m. to 5 p.m.",
+   "address": "2380 Kūhiō Ave, Honolulu, HI 96815",
+   "source": "https://alohastatedaily.com/2026/06/19/hala-tree-cafe-is-opening-in-waikiki/",
+   "lat": 21.278093,
+   "lon": -157.824606
+  },
+  {
+   "name": "Island Vintage Coffee",
+   "note": "Açaí bowls and Kona coffee at Royal Hawaiian Center, from 6 a.m. Popular with visitors.",
+   "address": "2301 Kalākaua Ave, Honolulu, HI 96815",
+   "source": "https://wanderlustyle.com/best-coffee-shops-oahu-work-chill-grab-go/",
+   "lat": 21.278712,
+   "lon": -157.828608
+  },
+  {
+   "name": "Arvo",
+   "note": "Australian-style café at SALT in Kakaʻako, with outdoor seats and toast.",
+   "address": "691 Auahi St, Honolulu, HI 96813",
+   "source": "https://theoahuist.com/blog/a-kakaako-locals-summer-playbook-new-openings-third-friday-habits-and-waterfront-nights",
+   "lat": 21.29818,
+   "lon": -157.860732
+  },
+  {
+   "name": "VNTG Coffee & Furniture",
+   "note": "Brazilian café inside a vintage furniture warehouse.",
+   "address": "875 Waimanu St #107, Honolulu, HI 96813",
+   "source": "https://hawaii.com/blog/editors-picks-shops-cafes",
+   "lat": 21.299371,
+   "lon": -157.854076
+  }
+ ],
+ "groceries": [
+  {
+   "name": "Waikīkī Market",
+   "note": "Foodland's full supermarket in central Waikīkī. Reopened August 2026, daily 6 a.m. to 10 p.m.",
+   "address": "2380 Kūhiō Ave, Honolulu, HI 96815",
+   "source": "https://alohastatedaily.com/2026/08/24/waikiki-market-and-olili-are-re-opening-this-week/",
+   "lat": 21.278093,
+   "lon": -157.824606
+  },
+  {
+   "name": "Foodland Farms Ala Moana",
+   "note": "Big store at street level in the mall, strong on poke and prepared food.",
+   "address": "1450 Ala Moana Blvd, Honolulu, HI 96814",
+   "source": "https://foodland.com/?p=3407",
+   "lat": 21.289751,
+   "lon": -157.84391
+  },
+  {
+   "name": "Don Quijote",
+   "note": "Open 24 hours. Low prices on groceries, Japanese food and household goods, a few blocks from the mall.",
+   "address": "801 Kaheka St, Honolulu, HI 96814",
+   "source": "https://www.donquijotehawaii.com/store-locations",
+   "lat": 21.293372,
+   "lon": -157.839193
+  },
+  {
+   "name": "Whole Foods Market Queen",
+   "note": "Large flagship store in Ward Village.",
+   "address": "388 Kamakeʻe St, Suite 100, Honolulu, HI 96814",
+   "source": "https://www.wholefoodsmarket.com/stores/queen",
+   "lat": 21.294491,
+   "lon": -157.85201
+  },
+  {
+   "name": "Kakaʻako Farmers Market",
+   "note": "Saturdays 8 a.m. to noon at Ward Village.",
+   "address": "919 Ala Moana Blvd, Honolulu, HI 96814",
+   "source": "https://www.wardvillage.com/explore/activities/farmers-market/",
+   "lat": 21.295383,
+   "lon": -157.858794
+  }
+ ],
+ "essentials": [
+  {
+   "name": "Straub Benioff Medical Center",
+   "kind": "hospital",
+   "note": "24-hour emergency room, enlarged in May 2026. Enter from Hotel Street. The campus is still being rebuilt.",
+   "address": "888 S King St, Honolulu, HI 96813",
+   "source": "https://healthy.kaiserpermanente.org/hawaii/facilities/straub-benioff-medical-center-300446",
+   "lat": 21.302534,
+   "lon": -157.851511
+  },
+  {
+   "name": "The Queen's Medical Center",
+   "kind": "hospital",
+   "note": "24-hour emergency room and the state's only Level 1 trauma center.",
+   "address": "1301 Punchbowl St, Honolulu, HI 96813",
+   "source": "https://www.queens.org/locations/hospitals/qmc/services/emergency/",
+   "lat": 21.30765,
+   "lon": -157.855111
+  },
+  {
+   "name": "Ala Moana Center",
+   "kind": "mall",
+   "note": "The island's main mall and a bus hub. General hours are 10 a.m. to 8 p.m.",
+   "address": "1450 Ala Moana Blvd, Honolulu, HI 96814",
+   "source": "https://www.alamoanacenter.com/en/visit/",
+   "lat": 21.289751,
+   "lon": -157.84391
+  },
+  {
+   "name": "Longs Drugs Waikīkī",
+   "kind": "pharmacy",
+   "note": "CVS-owned pharmacy and general store.",
+   "address": "2155 Kalākaua Ave, Suite 102, Honolulu, HI 96815",
+   "source": "https://www.cvs.com/store-locator/honolulu-hi-pharmacies/2155-kalakaua-ave-suite-102-honolulu-hi-96815/storeid=10621",
+   "lat": 21.280982,
+   "lon": -157.830374
+  },
+  {
+   "name": "Waikīkī-Kapahulu Public Library",
+   "kind": "library",
+   "note": "Open Tuesday to Saturday.",
+   "address": "400 Kapahulu Ave, Honolulu, HI 96815",
+   "source": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library",
+   "lat": 21.274104,
+   "lon": -157.81629
+  }
+ ],
+ "transport": {
+  "driving": "From Waikīkī, cross the Ala Wai Canal at McCully Street or Kalākaua Avenue, then take H-1 west or Beretania Street to Nuʻuanu. The canal bridges and the streets just past them are the slow part, and evenings back into Waikīkī are worse than mornings. From Kakaʻako you can stay on city streets through downtown. Rail construction around Halekauwila Street is the thing to watch there.",
+  "bus": [
+   {
+    "route": "4",
+    "note": "Waikīkī through downtown and along Nuʻuanu Avenue, the office's own street. The most direct bus to work.",
+    "source": "https://en.wikipedia.org/wiki/List_of_TheBus_routes"
+   },
+   {
+    "route": "2 / 2L",
+    "note": "Waikīkī to downtown, frequent and late. The 2L makes fewer stops on weekdays.",
+    "source": "https://en.wikipedia.org/wiki/List_of_TheBus_routes"
+   },
+   {
+    "route": "13",
+    "note": "Links Liliha, downtown, Waikīkī and the university.",
+    "source": "https://en.wikipedia.org/wiki/List_of_TheBus_routes"
+   },
+   {
+    "route": "W Line",
+    "note": "Limited-stop bus from Waikīkī and Ala Moana to downtown, the nearest rail station and the airport. Every 10 minutes on weekdays.",
+    "source": "https://en.wikipedia.org/wiki/List_of_TheBus_routes"
+   }
+  ],
+  "skyline": "No station yet. The extension to Kakaʻako is planned for 2031 and could slip to 2032. For now the W Line bus connects to the end of the line near the airport.",
+  "bike": "Flat, and the best area on the island for short bike trips, with a protected lane on King Street. Biki bikeshare covers Waikīkī and Kakaʻako, but many stations were empty in 2026. The city plans to buy 600 more bikes.",
+  "parking": "Hard. Street spaces are mostly metered and turn over slowly, and hotel garages are expensive for visitors. Ala Moana Beach Park is free but closes overnight. Treat an assigned stall, or two, as a must in the lease."
+ },
+ "hazards": [
+  "Tsunami: the beachfront, Ala Moana Beach Park and much of Waikīkī are in the evacuation zone. City advice is to go to the 4th floor or higher of a concrete building at least 10 stories tall if you cannot get out.",
+  "Flooding: heavy rain and very high tides push water up through storm drains near the Ala Wai Canal, and it can carry sewage. Be careful with ground-floor units and basement parking.",
+  "Box jellyfish show up at Waikīkī and Ala Moana about 8 to 10 days after a full moon. Lifeguards logged 13 cases on one day in January 2026.",
+  "Hurricane surge: waves from Hurricane Lowell closed parts of Ala Moana Beach Park for cleanup in September 2026.",
+  "Shallow reef and sea urchins at Bowls, Kewalos and Queen's Surf, worst at low tide."
+ ]
+}

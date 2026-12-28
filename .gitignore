@@ -1,0 +1,14 @@
+# Personal: saved homes, notes, keys, PDFs and the plan stay on this PC
+data/saved.json
+data/settings.json
+Saved PDFs/
+PLAN.md
+.claude/
+
+# This PC's own listings. The hosted site keeps its copy in site-data/
+data/listings.json
+data/cache.json
+*.tmp
+
+# Made by tools/build-site.mjs
+_site/

@@ -1,0 +1,82 @@
+{
+    "hero":  {
+                 "src":  "photos/hero.jpg",
+                 "title":  "Lanikai beach, Oahu Hawaii",
+                 "by":  "Vlachos",
+                 "license":  "CC BY-SA 3.0",
+                 "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                 "page":  "https://commons.wikimedia.org/wiki/File:Lanikai_beach,_Oahu_Hawaii.JPG"
+             },
+    "kailua":  {
+                   "src":  "photos/kailua.jpg",
+                   "title":  "Lanikai Beach, Hawaii",
+                   "by":  "Cristo Vlahos",
+                   "license":  "CC BY-SA 3.0",
+                   "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                   "page":  "https://commons.wikimedia.org/wiki/File:Lanikai_Beach,_Hawaii.JPG"
+               },
+    "kaneohe":  {
+                    "src":  "photos/kaneohe.jpg",
+                    "title":  "Kaneohe Bay Oahu Hawaii (33939060635)",
+                    "by":  "Anthony Quintano from Honolulu, HI, United States",
+                    "license":  "CC BY 2.0",
+                    "licenseUrl":  "https://creativecommons.org/licenses/by/2.0",
+                    "page":  "https://commons.wikimedia.org/wiki/File:Kaneohe_Bay_Oahu_Hawaii_(33939060635).jpg"
+                },
+    "nuuanu-manoa":  {
+                         "src":  "photos/nuuanu-manoa.jpg",
+                         "title":  "Pali lookout",
+                         "by":  "Flickr user: jdnx  https://www.flickr.com/photos/danramarch/",
+                         "license":  "CC BY 2.0",
+                         "licenseUrl":  "https://creativecommons.org/licenses/by/2.0",
+                         "page":  "https://commons.wikimedia.org/wiki/File:Pali_lookout.jpg"
+                     },
+    "kahala-diamond-head":  {
+                                "src":  "photos/kahala-diamond-head.jpg",
+                                "title":  "Diamond Head crater aerial Jan 2022",
+                                "by":  "RL0919",
+                                "license":  "CC BY-SA 4.0",
+                                "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                "page":  "https://commons.wikimedia.org/wiki/File:Diamond_Head_crater_aerial_Jan_2022.png"
+                            },
+    "hawaii-kai":  {
+                       "src":  "photos/hawaii-kai.jpg",
+                       "title":  "Hanauma Bay 2 Oahu Hawaii Photo Don Ramey Logan",
+                       "by":  "Don Ramey Logan",
+                       "license":  "CC BY-SA 3.0",
+                       "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                       "page":  "https://commons.wikimedia.org/wiki/File:Hanauma_Bay_2_Oahu_Hawaii_Photo_Don_Ramey_Logan.jpg"
+                   },
+    "waikiki-kakaako":  {
+                            "src":  "photos/waikiki-kakaako.jpg",
+                            "title":  "Diamond Head from Waikiki Beach 01",
+                            "by":  "Ossewa",
+                            "license":  "CC BY-SA 4.0",
+                            "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                            "page":  "https://commons.wikimedia.org/wiki/File:Diamond_Head_from_Waikiki_Beach_01.jpg"
+                        },
+    "kapolei-ewa":  {
+                        "src":  "photos/kapolei-ewa.jpg",
+                        "title":  "Ko Olina Lagoon 3",
+                        "by":  "Farragutful",
+                        "license":  "CC BY-SA 4.0",
+                        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                        "page":  "https://commons.wikimedia.org/wiki/File:Ko_Olina_Lagoon_3.jpg"
+                    },
+    "north-shore":  {
+                        "src":  "photos/north-shore.jpg",
+                        "title":  "Sea turtle - North Shore, Oahu (2008) 03",
+                        "by":  "Nandaro",
+                        "license":  "CC BY-SA 3.0",
+                        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                        "page":  "https://commons.wikimedia.org/wiki/File:Sea_turtle_-_North_Shore,_Oahu_(2008)_03.JPG"
+                    },
+    "waianae":  {
+                    "src":  "photos/waianae.jpg",
+                    "title":  "Sunset Waianae coast -southwest Oahu - NOAA",
+                    "by":  "",
+                    "license":  "Public domain",
+                    "licenseUrl":  "",
+                    "page":  "https://commons.wikimedia.org/wiki/File:Sunset_Waianae_coast_-southwest_Oahu_-_NOAA.jpg"
+                }
+}

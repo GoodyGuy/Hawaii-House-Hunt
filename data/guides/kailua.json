@@ -1,0 +1,476 @@
+{
+ "slug": "kailua",
+ "name": "Kailua and Lanikai",
+ "tagline": "Flat beach town with calm water, shops and one main commute",
+ "summary": "Kailua is a flat, low-rise town where you can bike or walk between the beach, cafés and grocery stores. Lanikai is the small residential loop next to it, with a sheltered beach but no shops and one road in. Expect steady trade winds, busy weekends and a drive over the mountains to work.",
+ "bestFor": [
+  "Swimming, kayaking and windsurfing",
+  "Walking or biking to coffee and groceries",
+  "Lots of places to eat for a small town",
+  "Easy, calm-water days with visitors"
+ ],
+ "watchOuts": [
+  "Lanikai parking is being cut back. The City plans no parking at any time on Mokulua Drive, and already bans it 10 a.m. to 3 p.m. on holiday weekends.",
+  "Surf here is usually small and wind-blown. Regular surfers drive to the south or north shore.",
+  "Stay out of the water after heavy rain. Storms in March 2026 brought brown water and sewage spills near Kailua Beach.",
+  "Olomana (Three Peaks) is not a maintained state trail. Falls there have killed hikers, and crews were still making rescues in 2026.",
+  "The Maunawili Falls trailhead at the end of Maunawili Road is closed. The falls can only be reached the long way, from the Pali Highway."
+ ],
+ "beaches": [
+  {
+   "name": "Kailua Beach Park",
+   "lat": 21.39728,
+   "lon": -157.7269,
+   "summary": "About two miles of soft sand with a gentle slope and usually calm water. It is the main spot for kayaks, windsurfing and kitesurfing.",
+   "swim": "good",
+   "swimNote": "Calmest in the morning, before the trade winds pick up.",
+   "snorkel": "fair",
+   "snorkelNote": "Mostly sand near shore. The reef around Popoiʻa (Flat Island) is better if you paddle out.",
+   "surf": "beginner",
+   "surfNote": "Small and often choppy. Long rides are out at Flat Island, not at the beach.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "parking",
+    "kayak rentals nearby"
+   ],
+   "parking": "Free lots off Kawailoa Road that fill on weekends. In late 2025 the City tried closing the park from midnight to 4 a.m., so check the posted hours.",
+   "source": "https://www.hawaiimagazine.com/what-to-do-in-kailua-oahu/"
+  },
+  {
+   "name": "Lanikai Beach",
+   "lat": 21.38961,
+   "lon": -157.71393,
+   "summary": "A narrow strip of fine sand inside a wide reef, facing the Mokulua Islands. You reach it by footpaths between houses.",
+   "swim": "good",
+   "swimNote": "The reef keeps the water calm most days. There is no lifeguard.",
+   "snorkel": "fair",
+   "snorkelNote": "A few coral patches and some fish near the rocks. Watch for kayaks.",
+   "surf": "none",
+   "surfNote": "The reef blocks most waves.",
+   "lifeguard": false,
+   "facilities": [],
+   "parking": "Very little. Park at Kailua Beach Park and walk or bike over.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/lanikai-beach/"
+  },
+  {
+   "name": "Kalama Beach Park",
+   "lat": 21.40415,
+   "lon": -157.74048,
+   "summary": "The quieter north end of Kailua Beach, with a shaded lawn and more of a neighborhood feel.",
+   "swim": "fair",
+   "swimNote": "Bumpier than Kailua Beach Park. Weaker swimmers are better off at the main park.",
+   "snorkel": "poor",
+   "snorkelNote": "Sandy bottom with little to see.",
+   "surf": "beginner",
+   "surfNote": "Used for bodyboarding and small beach-break waves, best in winter.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "lawn",
+    "parking"
+   ],
+   "parking": "One small free lot on North Kalāheo Avenue.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/kalama-beach-park/"
+  },
+  {
+   "name": "Hūnānāniho (Waimānalo Bay Beach Park)",
+   "lat": 21.34337,
+   "lon": -157.70267,
+   "summary": "A long beach behind ironwood trees, south of Kailua. Many people still call it Sherwoods.",
+   "swim": "fair",
+   "swimNote": "Gentle sandy slope, but the shorebreak can knock you over when the wind or an east swell is up.",
+   "snorkel": "poor",
+   "snorkelNote": "Mostly sand, with little to look at.",
+   "surf": "beginner",
+   "surfNote": "A good place to learn bodyboarding on small days.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "camping by permit",
+    "parking"
+   ],
+   "parking": "Free lots that fill on sunny Saturdays. The gate is locked at night. Leave nothing in the car.",
+   "source": "https://wanderlustyle.com/waimanalo-beach/"
+  },
+  {
+   "name": "Waimānalo Beach Park",
+   "lat": 21.33151,
+   "lon": -157.69446,
+   "summary": "A roadside park on the same long bay, with a pavilion, a big lot and moderate waves close to shore.",
+   "swim": "fair",
+   "swimNote": "Fine on calm days near the lifeguard. The shorebreak and currents get strong at times.",
+   "snorkel": "poor",
+   "snorkelNote": "Not known for snorkeling. The bottom is sandy.",
+   "surf": "beginner",
+   "surfNote": "Popular for bodyboarding.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "picnic tables",
+    "pavilion",
+    "camping by permit",
+    "parking"
+   ],
+   "parking": "Large free lot that can fill on weekends and holidays.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/waimanalo-beach-park/"
+  },
+  {
+   "name": "Bellows Field Beach Park",
+   "lat": 21.34672,
+   "lon": -157.71323,
+   "summary": "A quiet beach on military land that opens to the public from Friday noon through Sunday, and on holidays.",
+   "swim": "fair",
+   "swimNote": "Good on small days. Ask the lifeguard about the shorebreak and currents. One visitor reports a serious neck injury from bodysurfing here.",
+   "snorkel": "poor",
+   "snorkelNote": "Sandy, and no source lists it for snorkeling.",
+   "surf": "beginner",
+   "surfNote": "Bodyboarding waves near shore.",
+   "lifeguard": true,
+   "facilities": [
+    "restrooms",
+    "showers",
+    "camping by permit",
+    "parking"
+   ],
+   "parking": "Free lot inside the gate. Lifeguards work only when the park is open to the public. Military training sometimes closes it.",
+   "source": "https://www.to-hawaii.com/oahu/beaches/bellows-beach/"
+  }
+ ],
+ "surfSpots": [
+  {
+   "name": "Flat Island (Popoiʻa)",
+   "level": "beginner",
+   "season": "Year-round, rarely big",
+   "note": "Soft longboard waves over a shallow reef, after a long paddle from Kailua Beach Park. Avoid low tide.",
+   "lat": 21.39551,
+   "lon": -157.72233,
+   "source": "https://www.surfline.com/travel/united-states/hawaii/honolulu-county/o-ahu/kailua-surfing-and-beaches/5847486"
+  },
+  {
+   "name": "Castles",
+   "level": "beginner",
+   "season": "Winter",
+   "note": "A longboard wave off the north end of the beach. Guides disagree on how easy it is, so watch it first.",
+   "lat": null,
+   "lon": null,
+   "source": "https://hawaii.com/blog/surfing-on-oahu"
+  },
+  {
+   "name": "Kalama",
+   "level": "beginner",
+   "season": "Year-round, best in winter",
+   "note": "Beach break in front of the park. Usually small and wind-affected.",
+   "lat": 21.40415,
+   "lon": -157.74048,
+   "source": "https://www.surf-forecast.com/breaks/Kalama"
+  }
+ ],
+ "fishing": [
+  {
+   "name": "Kailua Beach shoreline",
+   "kind": "shore",
+   "note": "Fishing from the sand is common along this coast. Keep lines away from swimmers and kayaks.",
+   "lat": 21.39728,
+   "lon": -157.7269,
+   "source": "https://www.moontravelguides.com/travel/outdoors/fishing-on-windward-oahu"
+  },
+  {
+   "name": "Kailua Bay by kayak",
+   "kind": "boat",
+   "note": "The bay is more sheltered than the open windward coast, so it suits kayak fishing. The boat ramp is at the Lanikai end of the park.",
+   "lat": 21.39551,
+   "lon": -157.72233,
+   "source": "https://www.moontravelguides.com/travel/outdoors/fishing-on-windward-oahu"
+  },
+  {
+   "name": "Kaʻelepulu Stream",
+   "kind": "shore",
+   "note": "Fishing is allowed in the stream, and people throw nets at the mouth when it is open to the sea. The lake upstream is for residents only, and catch and release.",
+   "lat": 21.39618,
+   "lon": -157.72578,
+   "source": "https://kailuawaterways.com/fish-habitat"
+  },
+  {
+   "name": "Waimānalo Beach Park",
+   "kind": "shore",
+   "note": "Beach fishing on a long open bay south of Kailua.",
+   "lat": 21.33151,
+   "lon": -157.69446,
+   "source": "https://www.to-hawaii.com/oahu/beaches/waimanalo-beach-park/"
+  }
+ ],
+ "hikes": [
+  {
+   "name": "Kaʻiwa Ridge (Lanikai Pillbox)",
+   "miles": 1.7,
+   "gainFt": 600,
+   "difficulty": "moderate",
+   "note": "Short, steep and slippery, with views over Lanikai. Open sunrise to sunset. Parking is very limited and illegally parked cars get towed.",
+   "permit": "None",
+   "lat": 21.39019,
+   "lon": -157.71942,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/kaiwa-ridge-lanikai-pill-box/304"
+  },
+  {
+   "name": "Kawainui Marsh levee path",
+   "miles": 2.8,
+   "gainFt": null,
+   "difficulty": "easy",
+   "note": "Flat walking and biking path along the edge of the marsh, with mountain views. Good for an evening walk. Start at Kaha Park.",
+   "permit": "None",
+   "lat": 21.40514,
+   "lon": -157.75547,
+   "source": "https://noahlangphotography.com/blog/kawainui-marsh-trail-oahu-hawaii"
+  },
+  {
+   "name": "Maunawili Trail to Maunawili Falls",
+   "miles": 7,
+   "gainFt": null,
+   "difficulty": "moderate",
+   "note": "Muddy forest walk from the Pali Highway, and the only open way to the falls. HAWAIʻI Magazine puts the round trip at about 7 miles. Parking at the overlook is limited to 2 hours, so get dropped off. The full trail runs 10 miles one way to Waimānalo.",
+   "permit": "None",
+   "lat": 21.36339,
+   "lon": -157.78127,
+   "source": "https://hawaiitrails.ehawaii.gov/trails/#/trail/maunawili-falls-trail/271"
+  },
+  {
+   "name": "Makapuʻu Point Lighthouse Trail",
+   "miles": 2,
+   "gainFt": 500,
+   "difficulty": "moderate",
+   "note": "Paved uphill walk to a lookout at the east tip of the island. No shade. Gates open at 7 a.m.",
+   "permit": "None",
+   "lat": 21.30583,
+   "lon": -157.6555,
+   "source": "https://dlnr.hawaii.gov/dsp/hiking/oahu/makapuu-point-lighthouse-trail/"
+  }
+ ],
+ "restaurants": [
+  {
+   "name": "Faria",
+   "kind": "Portuguese",
+   "price": "$$",
+   "note": "Small dinner spot, open Wednesday to Saturday. Most plates are $15 to $34.",
+   "address": "306 Kuʻulei Rd, Kailua, HI 96734",
+   "source": "https://www.fariahawaii.com/menu",
+   "lat": 21.395994,
+   "lon": -157.741227
+  },
+  {
+   "name": "GOEN Dining + Bar",
+   "kind": "New American",
+   "price": "$$$",
+   "note": "Roy Yamaguchi’s Kailua restaurant. Dinner nightly, lunch Friday to Sunday.",
+   "address": "573 Kailua Rd, Kailua, HI 96734",
+   "source": "https://www.royyamaguchi.com/restaurants/goen-dining-bar",
+   "lat": 21.393639,
+   "lon": -157.741013
+  },
+  {
+   "name": "The Boardroom",
+   "kind": "Shared plates and cocktails",
+   "price": "$$",
+   "note": "Evening spot, open Wednesday to Sunday from 5 p.m.",
+   "address": "44 Kainehe St, Kailua, HI 96734",
+   "source": "https://www.theboardroomkailua.com/menu",
+   "lat": 21.394099,
+   "lon": -157.745566
+  },
+  {
+   "name": "Kamana Kitchen 3",
+   "kind": "Indian",
+   "price": "$$",
+   "note": "Opened in early 2026. Lunch and dinner daily, with mains around $18 to $20.",
+   "address": "600 Kailua Rd, Kailua, HI 96734",
+   "source": "https://alohastatedaily.com/2026/02/24/new-kamana-kitchen-3-opens-in-kailua",
+   "lat": 21.393414,
+   "lon": -157.739861
+  },
+  {
+   "name": "Kalapawai Café & Deli",
+   "kind": "Café, deli and wine bar",
+   "price": null,
+   "note": "Breakfast through dinner every day. A useful all-rounder in the middle of town.",
+   "address": "750 Kailua Rd, Kailua, HI 96734",
+   "source": "https://kalapawaimarket.com/kailua-town/",
+   "lat": 21.3937,
+   "lon": -157.744441
+  },
+  {
+   "name": "Over Easy",
+   "kind": "Brunch",
+   "price": null,
+   "note": "Popular breakfast place. Closed Mondays.",
+   "address": "418 Kuʻulei Rd, Ste 103, Kailua, HI 96734",
+   "source": "https://www.hawaiimagazine.com/what-to-do-in-kailua-oahu/",
+   "lat": 21.395129,
+   "lon": -157.742688
+  },
+  {
+   "name": "Times Coffee Shop",
+   "kind": "Local diner",
+   "price": null,
+   "note": "Old-style diner for a plain local breakfast.",
+   "address": "153 Hāmākua Dr, Ste A, Kailua, HI 96734",
+   "source": "https://www.hawaiimagazine.com/what-to-do-in-kailua-oahu/",
+   "lat": 21.391899,
+   "lon": -157.744005
+  }
+ ],
+ "coffee": [
+  {
+   "name": "Morning Brew",
+   "note": "Open daily 6 a.m. to 4 p.m., with a patio where dogs are welcome.",
+   "address": "600 Kailua Rd, Kailua, HI 96734",
+   "source": "https://www.morningbrewhawaii.com/",
+   "lat": 21.393414,
+   "lon": -157.739861
+  },
+  {
+   "name": "Rise & Grind",
+   "note": "Expanded in 2026. Opens at 7 a.m. every day.",
+   "address": "22 Oneawa St, Kailua, HI 96734",
+   "source": "https://alohastatedaily.com/2026/04/13/rise-and-grind-coffee-bar-expands/",
+   "lat": 21.394929,
+   "lon": -157.74368
+  },
+  {
+   "name": "The Well Kailua",
+   "note": "Coffee and matcha, about $7 to $9. Open daily 7 a.m. to 3 p.m., with a lot behind the shop.",
+   "address": "270 Kuʻulei Rd, Unit 103, Kailua, HI 96734",
+   "source": "https://alohastatedaily.com/2026/06/09/the-well-kailua-just-launched-a-new-summer-menu/",
+   "lat": 21.396397,
+   "lon": -157.740491
+  },
+  {
+   "name": "Tradition Coffee Roasters",
+   "note": "Roastery café using mostly Kaʻū and Kona beans. Roomy seating. It is by the highway, not in the town center.",
+   "address": "905 Kalanianaʻole Hwy, Ste 3201, Kailua, HI 96734",
+   "source": "https://dailycoffeenews.com/2026/12/16/tradition-coffee-roasters-solidified-in-hawaii-with-expanded-roastery/",
+   "lat": 21.397386,
+   "lon": -157.769685
+  },
+  {
+   "name": "Kalapawai Market",
+   "note": "Corner store by Kailua Beach Park with coffee and sandwiches from 6 a.m.",
+   "address": "306 S Kalāheo Ave, Kailua, HI 96734",
+   "source": "https://kalapawaimarket.com/kailua-beach/",
+   "lat": 21.397319,
+   "lon": -157.729937
+  }
+ ],
+ "groceries": [
+  {
+   "name": "Whole Foods Market",
+   "note": "In the town center. Open 7 a.m. to 10 p.m.",
+   "address": "629 Kailua Rd, Kailua, HI 96734",
+   "source": "https://www.wholefoodsmarket.com/stores/kailua",
+   "lat": 21.394129,
+   "lon": -157.742619
+  },
+  {
+   "name": "Safeway",
+   "note": "Full supermarket with the longest hours in town, 5 a.m. to 2 a.m.",
+   "address": "200 Hāmākua Dr, Kailua, HI 96734",
+   "source": "https://local.safeway.com/safeway/hi/kailua/200-hamakua-dr.html",
+   "lat": 21.385555,
+   "lon": -157.737947
+  },
+  {
+   "name": "Down to Earth",
+   "note": "Vegetarian and organic grocery with a deli. Open 7 a.m. to 10 p.m.",
+   "address": "573 Kailua Rd, Kailua, HI 96734",
+   "source": "https://downtoearth.org/node/513",
+   "lat": 21.393639,
+   "lon": -157.741013
+  },
+  {
+   "name": "Kailua Farmers Market",
+   "note": "Thursdays 4 to 7 p.m. in the lot beside Longs Drugs. Produce, baked goods and hot food.",
+   "address": "609 Kailua Rd, Kailua, HI 96734",
+   "source": "https://marketspread.com/market/17591/kailua-farmers-market/?day=80251",
+   "lat": 21.393895,
+   "lon": -157.74187
+  }
+ ],
+ "essentials": [
+  {
+   "name": "Adventist Health Castle",
+   "kind": "hospital",
+   "note": "The main hospital on this side of the island, with a 24-hour emergency room.",
+   "address": "640 ʻUlukahiki St, Kailua, HI 96734",
+   "source": "https://www.adventisthealth.org/castle/services/emergency-care/",
+   "lat": 21.381068,
+   "lon": -157.758336
+  },
+  {
+   "name": "UFC Gym Kailua",
+   "kind": "gym",
+   "note": "Weights, cardio, classes and martial arts. Open 24 hours Tuesday to Thursday.",
+   "address": "573 Kailua Rd, Kailua, HI 96734",
+   "source": "https://www.ufcgym.com/locations/kailua",
+   "lat": 21.393639,
+   "lon": -157.741013
+  },
+  {
+   "name": "Hardware Hawaiʻi",
+   "kind": "hardware",
+   "note": "Local hardware and lumber store in town.",
+   "address": "30 Kihapai St, Kailua, HI 96734",
+   "source": "https://www.hardwarehawaii.com/",
+   "lat": 21.395062,
+   "lon": -157.745759
+  },
+  {
+   "name": "Kailua Public Library",
+   "kind": "library",
+   "note": "Free parking, 28 stalls. Closed Sundays.",
+   "address": "239 Kuʻulei Rd, Kailua, HI 96734",
+   "source": "https://www.librarieshawaii.org/branch/kailua-public-library",
+   "lat": 21.395974,
+   "lon": -157.741031
+  }
+ ],
+ "transport": {
+  "driving": "Pali Highway (61) runs straight from Kailua to Nuʻuanu, about 11 miles. A typical midweek trip takes 20 to 45 minutes leaving at 7 a.m. and about the same coming home. Weekday morning traffic into town, night roadwork in Nuʻuanu and storms slow it down. Fallen trees closed the Pali in both directions in the August 2026 storm. Likelike Highway (63) and H-3 are the other ways over.",
+  "bus": [
+   {
+    "route": "66",
+    "note": "Kailua and Aikahi to downtown Bishop Street.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "67",
+    "note": "Kailua and Waimānalo to downtown and Ala Moana Center.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "87 Express",
+    "note": "Weekdays only: to downtown in the morning, back to Kailua in the afternoon.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   },
+   {
+    "route": "671",
+    "note": "Local loop between Kailua town and Lanikai. Useful because beach parking is so tight.",
+    "source": "https://thebus.org/Route/Routes.asp?l=eng"
+   }
+  ],
+  "skyline": "No Skyline rail station on this side of the island. Skyline runs from East Kapolei to Middle Street in Kalihi.",
+  "bike": "Kailua is flat and one of the easier places on Oʻahu to get around by bike. There are lanes on some main streets and a path along Kawainui Marsh, but gaps remain, such as part of Oneawa Street. Biking to work over the Pali is not practical for most people.",
+  "parking": "Look for a house with its own stalls. Streets near the beach fill on weekends and holidays, and in Lanikai visitors may not be able to park on the loop road at all. Some town lots are free for two hours."
+ },
+ "hazards": [
+  "Tsunami: the beach side of Kailua and lower Lanikai are in the evacuation zone for any tsunami warning. Kailua town, Coconut Grove, Aikahi and Enchanted Lake are in the wider zone for an extreme warning. Look up the exact address before signing a lease.",
+  "Only one road serves Lanikai, so a crash, flood or evacuation can trap traffic there.",
+  "Portuguese man o’ war blow ashore when the trade winds are strong. They sting even when dried out on the sand.",
+  "Flooding and dirty water after heavy rain. In March 2026 a test at Kailua Beach showed bacteria at about 12 times the safe level.",
+  "The Kailua wastewater plant has posted bacteria notices for nearby water, including in December 2026."
+ ]
+}

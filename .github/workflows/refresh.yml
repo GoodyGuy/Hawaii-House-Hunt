@@ -1,0 +1,56 @@
+name: Refresh listings and publish
+# Scans for new listings every morning, and whenever the Refresh button on the site is pressed.
+# A code change only publishes the site again, without a scan.
+on:
+  schedule:
+    - cron: '17 16 * * *' # 6:17 AM in Hawaii
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Getting ready
+        uses: actions/checkout@v7
+      - name: Setting up
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Asking each site for homes
+        if: github.event_name != 'push'
+        run: node tools/refresh.mjs
+        env:
+          OAHU_PUBLIC: '1'
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+      - name: Saving what changed
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site-data
+          git diff --cached --quiet || git commit -m "Refresh listings"
+          git pull --rebase --quiet
+          git push
+      - name: Building the page
+        run: node tools/build-site.mjs
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - name: Publishing the new list
+        id: deploy
+        uses: actions/deploy-pages@v5
