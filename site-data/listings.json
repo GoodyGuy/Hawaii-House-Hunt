@@ -1,5 +1,5 @@
 {
- "refreshedAt": "2026-12-28T19:12:28.129Z",
+ "refreshedAt": "2026-12-28T23:07:53.024Z",
  "sources": [
   {
    "id": "hicentral",
@@ -9,15 +9,15 @@
     "6 furnished homes found, reading each one"
    ],
    "seen": 6,
-   "fits": 4
+   "fits": 2
   },
   {
    "id": "managers",
-   "name": "18 local property managers",
+   "name": "49 local property managers",
    "state": "done",
    "notes": [],
-   "seen": 230,
-   "fits": 4
+   "seen": 420,
+   "fits": 5
   },
   {
    "id": "chbo",
@@ -35,11 +35,12 @@
   }
  ],
  "left": {
-  "short lease only": 2,
-  "size": 127,
-  "elsewhere": 56,
-  "furnishing not stated": 31,
-  "rent": 14,
+  "floor area": 6,
+  "short lease only": 3,
+  "size": 280,
+  "elsewhere": 60,
+  "furnishing not stated": 52,
+  "rent": 20,
   "not fully furnished": 2
  },
  "warning": null,
@@ -204,8 +205,898 @@
     }
    ],
    "firstSeen": "2026-12-28T18:13:24.547Z",
-   "lastSeen": "2026-12-28T19:12:28.129Z",
+   "lastSeen": "2026-12-28T23:07:53.024Z",
    "isNew": false,
+   "back": false,
+   "gone": null,
+   "drop": null
+  },
+  "hicentral:202622527": {
+   "id": "hicentral:202622527",
+   "source": "hicentral",
+   "sourceName": "HiCentral",
+   "url": "https://propertysearch.hicentral.com/HBR/ForRent/?/202622527",
+   "line1": "92-1492 Aliinui Dr #605",
+   "city": "Kapolei",
+   "zip": "96707",
+   "rent": 4700,
+   "beds": 3,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1173,
+   "lotSqft": null,
+   "type": "townhome",
+   "furnished": "yes",
+   "furnishedProof": "MLS record says fully furnished",
+   "pets": {
+    "allowed": false,
+    "note": "No pets, no smoking"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Garage"
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Terms: 1 Year, 6 Months"
+   },
+   "available": "2027-01-11",
+   "listed": "2026-11-25",
+   "built": 2006,
+   "remodeled": null,
+   "renovated": false,
+   "view": "Other",
+   "frontage": "Other",
+   "deposit": 4700,
+   "description": "",
+   "photos": [
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_01.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_02.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_03.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_04.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_05.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_06.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_07.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_08.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_09.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_10.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_11.jpg",
+    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_12.jpg"
+   ],
+   "neighborhood": "KO OLINA",
+   "links": [
+    {
+     "name": "HiCentral",
+     "source": "hicentral",
+     "id": "hicentral:202622527",
+     "url": "https://propertysearch.hicentral.com/HBR/ForRent/?/202622527",
+     "rent": 4700
+    }
+   ],
+   "approx": false,
+   "lat": 21.337593345453,
+   "lon": -158.113197332177,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Shoreline by Ko Olina",
+     "minutes": 18,
+     "miles": 0.88,
+     "lat": 21.33452,
+     "lon": -158.12314,
+     "about": true
+    },
+    "cafe": {
+     "name": "Ulu Cafe",
+     "minutes": 19,
+     "miles": 0.96,
+     "lat": 21.33919,
+     "lon": -158.12459,
+     "about": true
+    },
+    "grocery": {
+     "name": "Down to Earth",
+     "minutes": 41,
+     "miles": 2.04,
+     "lat": 21.32962,
+     "lon": -158.09032,
+     "about": true
+    },
+    "dining": 0
+   },
+   "drive": {
+    "free": {
+     "minutes": 37,
+     "miles": 24.3
+    },
+    "from": "Ko Olina",
+    "morning": [
+     47,
+     77
+    ],
+    "midday": [
+     26,
+     34
+    ],
+    "evening": [
+     39,
+     73
+    ]
+   },
+   "area": "kapolei-ewa",
+   "place": "Kapolei and Ko Olina",
+   "lowPrice": false,
+   "rank": {
+    "score": 31,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 22,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 7,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 7,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 0,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 7,
+      "max": 14
+     },
+     {
+      "label": "West side",
+      "points": -12,
+      "max": 0
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T18:13:24.547Z",
+     "rent": 4700
+    }
+   ],
+   "firstSeen": "2026-12-28T18:13:24.547Z",
+   "lastSeen": "2026-12-28T23:07:53.024Z",
+   "isNew": false,
+   "back": false,
+   "gone": null,
+   "drop": null
+  },
+  "appfolio:bc845062-950a-437d-822b-1f49942da3b3": {
+   "id": "appfolio:bc845062-950a-437d-822b-1f49942da3b3",
+   "source": "managers:hawaiilife",
+   "sourceName": "Hawaiʻi Life",
+   "url": "https://hawaiilife.appfolio.com/listings/detail/bc845062-950a-437d-822b-1f49942da3b3",
+   "line1": "600 Ala Moana Blvd. #3210",
+   "city": "Honolulu",
+   "zip": "96813",
+   "rent": 6500,
+   "beds": 3,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1217,
+   "type": "condo",
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "pets": {
+    "allowed": null,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "available": "2026-12-28",
+   "listed": null,
+   "renovated": false,
+   "description": "",
+   "photos": [
+    "https://images.cdn.appfolio.com/hawaiilife/images/5666da44-593d-43e9-80d3-82a561bd67d0/large.jpeg"
+   ],
+   "agent": "Hawaiʻi Life",
+   "links": [
+    {
+     "name": "Hawaiʻi Life",
+     "source": "managers:hawaiilife",
+     "id": "appfolio:bc845062-950a-437d-822b-1f49942da3b3",
+     "url": "https://hawaiilife.appfolio.com/listings/detail/bc845062-950a-437d-822b-1f49942da3b3",
+     "rent": 6500
+    }
+   ],
+   "approx": false,
+   "lat": 21.299397547729,
+   "lon": -157.86295254296,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Ala Moana Beach",
+     "minutes": 19,
+     "miles": 0.89,
+     "lat": 21.29163,
+     "lon": -157.85537
+    },
+    "cafe": {
+     "name": "Starbucks",
+     "minutes": 4,
+     "miles": 0.18,
+     "lat": 21.29798,
+     "lon": -157.86174
+    },
+    "grocery": {
+     "name": "H Mart",
+     "minutes": 6,
+     "miles": 0.26,
+     "lat": 21.3,
+     "lon": -157.86044
+    },
+    "dining": 13
+   },
+   "drive": {
+    "free": {
+     "minutes": 4,
+     "miles": 1.7
+    },
+    "from": "Waikīkī",
+    "morning": [
+     8,
+     16
+    ],
+    "midday": [
+     8,
+     16
+    ],
+    "evening": [
+     10,
+     21
+    ]
+   },
+   "area": "waikiki-kakaako",
+   "place": "Downtown and Kakaʻako",
+   "lowPrice": false,
+   "rank": {
+    "score": 59,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 21,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 24,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 0,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 0,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 14,
+      "max": 14
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T18:13:24.547Z",
+     "rent": 6500
+    }
+   ],
+   "firstSeen": "2026-12-28T18:13:24.547Z",
+   "lastSeen": "2026-12-28T23:07:53.024Z",
+   "isNew": false,
+   "back": false,
+   "gone": null,
+   "drop": null
+  },
+  "appfolio:5353c277-f3a4-4742-a51c-05f8b2b66429": {
+   "id": "appfolio:5353c277-f3a4-4742-a51c-05f8b2b66429",
+   "source": "managers:hicoastal",
+   "sourceName": "HI Coastal",
+   "url": "https://hicoastal.appfolio.com/listings/detail/5353c277-f3a4-4742-a51c-05f8b2b66429",
+   "line1": "91-3575 Iwikuamoo St #402",
+   "city": "Ewa Beach",
+   "zip": "96706",
+   "rent": 6400,
+   "beds": 3,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 2030,
+   "type": null,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "pets": {
+    "allowed": null,
+    "note": ""
+   },
+   "parking": {
+    "stalls": null,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "available": "2026-12-28",
+   "listed": null,
+   "renovated": false,
+   "description": "",
+   "photos": [
+    "https://images.cdn.appfolio.com/hicoastal/images/7fd1bce3-8871-4857-98fd-fe935ff90744/large.jpg"
+   ],
+   "agent": "HI Coastal",
+   "links": [
+    {
+     "name": "HI Coastal",
+     "source": "managers:hicoastal",
+     "id": "appfolio:5353c277-f3a4-4742-a51c-05f8b2b66429",
+     "url": "https://hicoastal.appfolio.com/listings/detail/5353c277-f3a4-4742-a51c-05f8b2b66429",
+     "rent": 6400
+    }
+   ],
+   "approx": false,
+   "lat": 21.355939284331,
+   "lon": -158.040430022483,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Unnamed beach",
+     "minutes": 114,
+     "miles": 5.31,
+     "lat": 21.30378,
+     "lon": -158.04431
+    },
+    "cafe": {
+     "name": "Local Joe West",
+     "minutes": 18,
+     "miles": 0.85,
+     "lat": 21.35891,
+     "lon": -158.04968
+    },
+    "grocery": {
+     "name": "Seafood City",
+     "minutes": 83,
+     "miles": 3.86,
+     "lat": 21.37813,
+     "lon": -158.02608
+    },
+    "dining": 0
+   },
+   "drive": {
+    "free": {
+     "minutes": 30,
+     "miles": 18.7
+    },
+    "from": "ʻEwa Beach",
+    "morning": [
+     43,
+     86
+    ],
+    "midday": [
+     24,
+     43
+    ],
+    "evening": [
+     39,
+     77
+    ]
+   },
+   "area": "kapolei-ewa",
+   "place": "ʻEwa Beach",
+   "lowPrice": false,
+   "rank": {
+    "score": 1,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 0,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 7,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 0,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 0,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 6,
+      "max": 14
+     },
+     {
+      "label": "West side",
+      "points": -12,
+      "max": 0
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T18:13:24.547Z",
+     "rent": 6400
+    }
+   ],
+   "firstSeen": "2026-12-28T18:13:24.547Z",
+   "lastSeen": "2026-12-28T23:07:53.024Z",
+   "isNew": false,
+   "back": false,
+   "gone": null,
+   "drop": null
+  },
+  "appfolio:8574450e-2d76-4c86-a4b1-f211d461f64b": {
+   "id": "appfolio:8574450e-2d76-4c86-a4b1-f211d461f64b",
+   "source": "managers:beachvillarealty",
+   "sourceName": "Beach Villa Realty",
+   "url": "https://beachvillarealty.appfolio.com/listings/detail/8574450e-2d76-4c86-a4b1-f211d461f64b",
+   "line1": "92-1493 Aliinui Dr #35G",
+   "city": "Kapolei",
+   "zip": "96707",
+   "rent": 4550,
+   "beds": 3,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1261,
+   "type": "townhome",
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "pets": {
+    "allowed": null,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "available": "2027-01-01",
+   "listed": null,
+   "renovated": false,
+   "description": "",
+   "photos": [
+    "https://images.cdn.appfolio.com/beachvillarealty/images/ded44ff1-b2eb-4378-a327-a7482fdc9428/large.jpg"
+   ],
+   "agent": "Beach Villa Realty",
+   "links": [
+    {
+     "name": "Beach Villa Realty",
+     "source": "managers:beachvillarealty",
+     "id": "appfolio:8574450e-2d76-4c86-a4b1-f211d461f64b",
+     "url": "https://beachvillarealty.appfolio.com/listings/detail/8574450e-2d76-4c86-a4b1-f211d461f64b",
+     "rent": 4550
+    }
+   ],
+   "approx": false,
+   "lat": 21.3371581029,
+   "lon": -158.11431236231,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Shoreline by Ko Olina",
+     "minutes": 16,
+     "miles": 0.78,
+     "lat": 21.33452,
+     "lon": -158.12314,
+     "about": true
+    },
+    "cafe": {
+     "name": "Ulu Cafe",
+     "minutes": 18,
+     "miles": 0.88,
+     "lat": 21.33919,
+     "lon": -158.12459,
+     "about": true
+    },
+    "grocery": {
+     "name": "Down to Earth",
+     "minutes": 43,
+     "miles": 2.12,
+     "lat": 21.32962,
+     "lon": -158.09032,
+     "about": true
+    },
+    "dining": 0
+   },
+   "drive": {
+    "free": {
+     "minutes": 37,
+     "miles": 24.3
+    },
+    "from": "Ko Olina",
+    "morning": [
+     47,
+     77
+    ],
+    "midday": [
+     26,
+     34
+    ],
+    "evening": [
+     39,
+     73
+    ]
+   },
+   "area": "kapolei-ewa",
+   "place": "Kapolei and Ko Olina",
+   "lowPrice": false,
+   "rank": {
+    "score": 32,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 23,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 7,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 7,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 0,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 7,
+      "max": 14
+     },
+     {
+      "label": "West side",
+      "points": -12,
+      "max": 0
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T18:13:24.547Z",
+     "rent": 4550
+    }
+   ],
+   "firstSeen": "2026-12-28T18:13:24.547Z",
+   "lastSeen": "2026-12-28T23:07:53.024Z",
+   "isNew": false,
+   "back": false,
+   "gone": null,
+   "drop": null
+  },
+  "appfolio:fc57376f-78e4-43f6-af4b-a6af0f748a29": {
+   "id": "appfolio:fc57376f-78e4-43f6-af4b-a6af0f748a29",
+   "source": "managers:beachvillarealty",
+   "sourceName": "Beach Villa Realty",
+   "url": "https://beachvillarealty.appfolio.com/listings/detail/fc57376f-78e4-43f6-af4b-a6af0f748a29",
+   "line1": "92-1059 Koio Drive #D",
+   "city": "Kapolei",
+   "zip": "96707",
+   "rent": 5350,
+   "beds": 3,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 1625,
+   "type": null,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "pets": {
+    "allowed": null,
+    "note": ""
+   },
+   "parking": {
+    "stalls": null,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "available": "2026-12-28",
+   "listed": null,
+   "renovated": false,
+   "description": "",
+   "photos": [
+    "https://images.cdn.appfolio.com/beachvillarealty/images/c9387b4a-5e62-4586-a539-d6bd8f722ab8/large.jpg"
+   ],
+   "agent": "Beach Villa Realty",
+   "links": [
+    {
+     "name": "Beach Villa Realty",
+     "source": "managers:beachvillarealty",
+     "id": "appfolio:fc57376f-78e4-43f6-af4b-a6af0f748a29",
+     "url": "https://beachvillarealty.appfolio.com/listings/detail/fc57376f-78e4-43f6-af4b-a6af0f748a29",
+     "rent": 5350
+    }
+   ],
+   "approx": false,
+   "lat": 21.340687955547,
+   "lon": -158.119774181976,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Shoreline by Ko Olina",
+     "minutes": 10,
+     "miles": 0.49,
+     "lat": 21.33752,
+     "lon": -158.12458,
+     "about": true
+    },
+    "cafe": {
+     "name": "Ulu Cafe",
+     "minutes": 9,
+     "miles": 0.43,
+     "lat": 21.33919,
+     "lon": -158.12459,
+     "about": true
+    },
+    "grocery": {
+     "name": "Down to Earth",
+     "minutes": 53,
+     "miles": 2.66,
+     "lat": 21.32962,
+     "lon": -158.09032,
+     "about": true
+    },
+    "dining": 8
+   },
+   "drive": {
+    "free": {
+     "minutes": 39,
+     "miles": 24.8
+    },
+    "from": "Ko Olina",
+    "morning": [
+     50,
+     82
+    ],
+    "midday": [
+     27,
+     36
+    ],
+    "evening": [
+     41,
+     77
+    ]
+   },
+   "area": "kapolei-ewa",
+   "place": "Kapolei and Ko Olina",
+   "lowPrice": false,
+   "rank": {
+    "score": 42,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 36,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 12,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 0,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 0,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 6,
+      "max": 14
+     },
+     {
+      "label": "West side",
+      "points": -12,
+      "max": 0
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T18:13:24.547Z",
+     "rent": 5350
+    }
+   ],
+   "firstSeen": "2026-12-28T18:13:24.547Z",
+   "lastSeen": "2026-12-28T23:07:53.024Z",
+   "isNew": false,
+   "back": false,
+   "gone": null,
+   "drop": null
+  },
+  "buildium:windwardproperties/54260": {
+   "id": "buildium:windwardproperties/54260",
+   "source": "managers:windwardproperties",
+   "sourceName": "Windward Properties",
+   "url": "https://windwardproperties.managebuilding.com/Resident/public/rentals/54260",
+   "line1": "575 Keolu Drive #B",
+   "city": "Kailua",
+   "zip": "96734",
+   "rent": 4200,
+   "beds": 3,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1600,
+   "type": "townhome",
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "90-day minimum, ask about 2 years"
+   },
+   "available": "2026-12-30",
+   "listed": null,
+   "renovated": false,
+   "description": "",
+   "photos": [
+    "https://windwardproperties.managebuilding.com/Resident/api/public/files/download?fileName=36bdd81ceea647cbaebfaf869cfa3bb8.jpg",
+    "https://windwardproperties.managebuilding.com/Resident/api/public/files/download?fileName=d9b89462ad184d478a1ad005ea8a808b.jpg",
+    "https://windwardproperties.managebuilding.com/Resident/api/public/files/download?fileName=6b5d048973134844bc0903fdcc497700.jpg",
+    "https://windwardproperties.managebuilding.com/Resident/api/public/files/download?fileName=af805fee865a434388390758223953aa.jpg",
+    "https://windwardproperties.managebuilding.com/Resident/api/public/files/download?fileName=25ded8a0a74e420891a2918e420277df.jpg",
+    "https://windwardproperties.managebuilding.com/Resident/api/public/files/download?fileName=be5cdbec66104e5e9a9f0a58a3badf5d.jpg",
+    "https://windwardproperties.managebuilding.com/Resident/api/public/files/download?fileName=1daef5d0e9ff4e8c8986acaf1165bc7b.jpg",
+    "https://windwardproperties.managebuilding.com/Resident/api/public/files/download?fileName=11e459aabbae440cb5202c897bf30514.jpg",
+    "https://windwardproperties.managebuilding.com/Resident/api/public/files/download?fileName=9a5c924973d64986a6564445e2fcd86a.jpg",
+    "https://windwardproperties.managebuilding.com/Resident/api/public/files/download?fileName=d63217a6d9ad426d88e6d1bc61f3159f.jpg"
+   ],
+   "agent": "Windward Properties",
+   "built": 1973,
+   "links": [
+    {
+     "name": "Windward Properties",
+     "source": "managers:windwardproperties",
+     "id": "buildium:windwardproperties/54260",
+     "url": "https://windwardproperties.managebuilding.com/Resident/public/rentals/54260",
+     "rent": 4200
+    }
+   ],
+   "approx": false,
+   "lat": 21.3842167,
+   "lon": -157.7388332,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Kailua Beach",
+     "minutes": 30,
+     "miles": 1.41,
+     "lat": 21.39896,
+     "lon": -157.72899
+    },
+    "cafe": {
+     "name": "Starbucks",
+     "minutes": 16,
+     "miles": 0.72,
+     "lat": 21.39162,
+     "lon": -157.73985
+    },
+    "grocery": {
+     "name": "Safeway",
+     "minutes": 17,
+     "miles": 0.8,
+     "lat": 21.39054,
+     "lon": -157.73972
+    },
+    "dining": 1
+   },
+   "drive": {
+    "free": {
+     "minutes": 23,
+     "miles": 11
+    },
+    "from": "Kailua",
+    "morning": [
+     20,
+     45
+    ],
+    "midday": [
+     20,
+     35
+    ],
+    "evening": [
+     22,
+     45
+    ]
+   },
+   "area": "kailua",
+   "place": "Kailua",
+   "lowPrice": false,
+   "rank": {
+    "score": 49,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 12,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 16,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 7,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 0,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 14,
+      "max": 14
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T23:07:53.024Z",
+     "rent": 4200
+    }
+   ],
+   "firstSeen": "2026-12-28T23:07:53.024Z",
+   "lastSeen": "2026-12-28T23:07:53.024Z",
+   "isNew": true,
    "back": false,
    "gone": null,
    "drop": null
@@ -389,171 +1280,8 @@
    "isNew": false,
    "back": false,
    "gone": null,
-   "drop": null
-  },
-  "hicentral:202622527": {
-   "id": "hicentral:202622527",
-   "source": "hicentral",
-   "sourceName": "HiCentral",
-   "url": "https://propertysearch.hicentral.com/HBR/ForRent/?/202622527",
-   "line1": "92-1492 Aliinui Dr #605",
-   "city": "Kapolei",
-   "zip": "96707",
-   "rent": 4700,
-   "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 1,
-   "sqft": 1173,
-   "lotSqft": null,
-   "type": "townhome",
-   "furnished": "yes",
-   "furnishedProof": "MLS record says fully furnished",
-   "pets": {
-    "allowed": false,
-    "note": "No pets, no smoking"
-   },
-   "parking": {
-    "stalls": 1,
-    "note": "Garage"
-   },
-   "lease": {
-    "months": null,
-    "short": false,
-    "note": "Terms: 1 Year, 6 Months"
-   },
-   "available": "2027-01-11",
-   "listed": "2026-11-25",
-   "built": 2006,
-   "remodeled": null,
-   "renovated": false,
-   "view": "Other",
-   "frontage": "Other",
-   "deposit": 4700,
-   "description": "",
-   "photos": [
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_01.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_02.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_03.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_04.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_05.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_06.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_07.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_08.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_09.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_10.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_11.jpg",
-    "https://s3.amazonaws.com/photos.re.parallel21.com/27/202622527_12.jpg"
-   ],
-   "neighborhood": "KO OLINA",
-   "links": [
-    {
-     "name": "HiCentral",
-     "source": "hicentral",
-     "id": "hicentral:202622527",
-     "url": "https://propertysearch.hicentral.com/HBR/ForRent/?/202622527",
-     "rent": 4700
-    }
-   ],
-   "approx": false,
-   "lat": 21.337593345453,
-   "lon": -158.113197332177,
-   "walk": {
-    "measured": true,
-    "beach": {
-     "name": "Shoreline by Ko Olina",
-     "minutes": 18,
-     "miles": 0.88,
-     "lat": 21.33452,
-     "lon": -158.12314,
-     "about": true
-    },
-    "cafe": {
-     "name": "Ulu Cafe",
-     "minutes": 19,
-     "miles": 0.96,
-     "lat": 21.33919,
-     "lon": -158.12459,
-     "about": true
-    },
-    "grocery": {
-     "name": "Down to Earth",
-     "minutes": 41,
-     "miles": 2.04,
-     "lat": 21.32962,
-     "lon": -158.09032,
-     "about": true
-    },
-    "dining": 0
-   },
-   "drive": {
-    "free": {
-     "minutes": 37,
-     "miles": 24.3
-    },
-    "from": "Ko Olina",
-    "morning": [
-     47,
-     77
-    ],
-    "midday": [
-     26,
-     34
-    ],
-    "evening": [
-     39,
-     73
-    ]
-   },
-   "area": "kapolei-ewa",
-   "place": "Kapolei and Ko Olina",
-   "lowPrice": false,
-   "rank": {
-    "score": 31,
-    "parts": [
-     {
-      "label": "Beach on foot",
-      "points": 22,
-      "max": 40
-     },
-     {
-      "label": "Coffee and groceries on foot",
-      "points": 7,
-      "max": 24
-     },
-     {
-      "label": "House or townhome",
-      "points": 7,
-      "max": 14
-     },
-     {
-      "label": "Renovated",
-      "points": 0,
-      "max": 8
-     },
-     {
-      "label": "Rush-hour drive",
-      "points": 7,
-      "max": 14
-     },
-     {
-      "label": "West side",
-      "points": -12,
-      "max": 0
-     }
-    ]
-   },
-   "history": [
-    {
-     "at": "2026-12-28T18:13:24.547Z",
-     "rent": 4700
-    }
-   ],
-   "firstSeen": "2026-12-28T18:13:24.547Z",
-   "lastSeen": "2026-12-28T19:12:28.129Z",
-   "isNew": false,
-   "back": false,
-   "gone": null,
-   "drop": null
+   "drop": null,
+   "unchecked": true
   },
   "hicentral:202614138": {
    "id": "hicentral:202614138",
@@ -724,585 +1452,9 @@
    "lastSeen": "2026-12-28T19:12:28.129Z",
    "isNew": false,
    "back": false,
-   "gone": null,
-   "drop": null
-  },
-  "appfolio:bc845062-950a-437d-822b-1f49942da3b3": {
-   "id": "appfolio:bc845062-950a-437d-822b-1f49942da3b3",
-   "source": "managers:hawaiilife",
-   "sourceName": "Hawaiʻi Life",
-   "url": "https://hawaiilife.appfolio.com/listings/detail/bc845062-950a-437d-822b-1f49942da3b3",
-   "line1": "600 Ala Moana Blvd. #3210",
-   "city": "Honolulu",
-   "zip": "96813",
-   "rent": 6500,
-   "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
-   "sqft": 1217,
-   "type": "condo",
-   "furnished": "yes",
-   "furnishedProof": "Description says furnished",
-   "pets": {
-    "allowed": null,
-    "note": ""
-   },
-   "parking": {
-    "stalls": 2,
-    "note": ""
-   },
-   "lease": {
-    "months": null,
-    "short": false,
-    "note": "Length not stated, ask about 2 years"
-   },
-   "available": "2026-12-28",
-   "listed": null,
-   "renovated": false,
-   "description": "",
-   "photos": [
-    "https://images.cdn.appfolio.com/hawaiilife/images/5666da44-593d-43e9-80d3-82a561bd67d0/large.jpeg"
-   ],
-   "agent": "Hawaiʻi Life",
-   "links": [
-    {
-     "name": "Hawaiʻi Life",
-     "source": "managers:hawaiilife",
-     "id": "appfolio:bc845062-950a-437d-822b-1f49942da3b3",
-     "url": "https://hawaiilife.appfolio.com/listings/detail/bc845062-950a-437d-822b-1f49942da3b3",
-     "rent": 6500
-    }
-   ],
-   "approx": false,
-   "lat": 21.299397547729,
-   "lon": -157.86295254296,
-   "walk": {
-    "measured": true,
-    "beach": {
-     "name": "Ala Moana Beach",
-     "minutes": 19,
-     "miles": 0.89,
-     "lat": 21.29163,
-     "lon": -157.85537
-    },
-    "cafe": {
-     "name": "Starbucks",
-     "minutes": 4,
-     "miles": 0.18,
-     "lat": 21.29798,
-     "lon": -157.86174
-    },
-    "grocery": {
-     "name": "H Mart",
-     "minutes": 6,
-     "miles": 0.26,
-     "lat": 21.3,
-     "lon": -157.86044
-    },
-    "dining": 13
-   },
-   "drive": {
-    "free": {
-     "minutes": 4,
-     "miles": 1.7
-    },
-    "from": "Waikīkī",
-    "morning": [
-     8,
-     16
-    ],
-    "midday": [
-     8,
-     16
-    ],
-    "evening": [
-     10,
-     21
-    ]
-   },
-   "area": "waikiki-kakaako",
-   "place": "Downtown and Kakaʻako",
-   "lowPrice": false,
-   "rank": {
-    "score": 59,
-    "parts": [
-     {
-      "label": "Beach on foot",
-      "points": 21,
-      "max": 40
-     },
-     {
-      "label": "Coffee and groceries on foot",
-      "points": 24,
-      "max": 24
-     },
-     {
-      "label": "House or townhome",
-      "points": 0,
-      "max": 14
-     },
-     {
-      "label": "Renovated",
-      "points": 0,
-      "max": 8
-     },
-     {
-      "label": "Rush-hour drive",
-      "points": 14,
-      "max": 14
-     }
-    ]
-   },
-   "history": [
-    {
-     "at": "2026-12-28T18:13:24.547Z",
-     "rent": 6500
-    }
-   ],
-   "firstSeen": "2026-12-28T18:13:24.547Z",
-   "lastSeen": "2026-12-28T19:12:28.129Z",
-   "isNew": false,
-   "back": false,
-   "gone": null,
-   "drop": null
-  },
-  "appfolio:5353c277-f3a4-4742-a51c-05f8b2b66429": {
-   "id": "appfolio:5353c277-f3a4-4742-a51c-05f8b2b66429",
-   "source": "managers:hicoastal",
-   "sourceName": "HI Coastal",
-   "url": "https://hicoastal.appfolio.com/listings/detail/5353c277-f3a4-4742-a51c-05f8b2b66429",
-   "line1": "91-3575 Iwikuamoo St #402",
-   "city": "Ewa Beach",
-   "zip": "96706",
-   "rent": 6400,
-   "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
-   "sqft": 2030,
-   "type": null,
-   "furnished": "yes",
-   "furnishedProof": "Description says furnished",
-   "pets": {
-    "allowed": null,
-    "note": ""
-   },
-   "parking": {
-    "stalls": null,
-    "note": ""
-   },
-   "lease": {
-    "months": null,
-    "short": false,
-    "note": "Length not stated, ask about 2 years"
-   },
-   "available": "2026-12-28",
-   "listed": null,
-   "renovated": false,
-   "description": "",
-   "photos": [
-    "https://images.cdn.appfolio.com/hicoastal/images/7fd1bce3-8871-4857-98fd-fe935ff90744/large.jpg"
-   ],
-   "agent": "HI Coastal",
-   "links": [
-    {
-     "name": "HI Coastal",
-     "source": "managers:hicoastal",
-     "id": "appfolio:5353c277-f3a4-4742-a51c-05f8b2b66429",
-     "url": "https://hicoastal.appfolio.com/listings/detail/5353c277-f3a4-4742-a51c-05f8b2b66429",
-     "rent": 6400
-    }
-   ],
-   "approx": false,
-   "lat": 21.355939284331,
-   "lon": -158.040430022483,
-   "walk": {
-    "measured": true,
-    "beach": {
-     "name": "Unnamed beach",
-     "minutes": 114,
-     "miles": 5.31,
-     "lat": 21.30378,
-     "lon": -158.04431
-    },
-    "cafe": {
-     "name": "Local Joe West",
-     "minutes": 18,
-     "miles": 0.85,
-     "lat": 21.35891,
-     "lon": -158.04968
-    },
-    "grocery": {
-     "name": "Seafood City",
-     "minutes": 83,
-     "miles": 3.86,
-     "lat": 21.37813,
-     "lon": -158.02608
-    },
-    "dining": 0
-   },
-   "drive": {
-    "free": {
-     "minutes": 30,
-     "miles": 18.7
-    },
-    "from": "ʻEwa Beach",
-    "morning": [
-     43,
-     86
-    ],
-    "midday": [
-     24,
-     43
-    ],
-    "evening": [
-     39,
-     77
-    ]
-   },
-   "area": "kapolei-ewa",
-   "place": "ʻEwa Beach",
-   "lowPrice": false,
-   "rank": {
-    "score": 1,
-    "parts": [
-     {
-      "label": "Beach on foot",
-      "points": 0,
-      "max": 40
-     },
-     {
-      "label": "Coffee and groceries on foot",
-      "points": 7,
-      "max": 24
-     },
-     {
-      "label": "House or townhome",
-      "points": 0,
-      "max": 14
-     },
-     {
-      "label": "Renovated",
-      "points": 0,
-      "max": 8
-     },
-     {
-      "label": "Rush-hour drive",
-      "points": 6,
-      "max": 14
-     },
-     {
-      "label": "West side",
-      "points": -12,
-      "max": 0
-     }
-    ]
-   },
-   "history": [
-    {
-     "at": "2026-12-28T18:13:24.547Z",
-     "rent": 6400
-    }
-   ],
-   "firstSeen": "2026-12-28T18:13:24.547Z",
-   "lastSeen": "2026-12-28T19:12:28.129Z",
-   "isNew": false,
-   "back": false,
-   "gone": null,
-   "drop": null
-  },
-  "appfolio:8574450e-2d76-4c86-a4b1-f211d461f64b": {
-   "id": "appfolio:8574450e-2d76-4c86-a4b1-f211d461f64b",
-   "source": "managers:beachvillarealty",
-   "sourceName": "Beach Villa Realty",
-   "url": "https://beachvillarealty.appfolio.com/listings/detail/8574450e-2d76-4c86-a4b1-f211d461f64b",
-   "line1": "92-1493 Aliinui Dr #35G",
-   "city": "Kapolei",
-   "zip": "96707",
-   "rent": 4550,
-   "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 1,
-   "sqft": 1261,
-   "type": "townhome",
-   "furnished": "yes",
-   "furnishedProof": "Description says furnished",
-   "pets": {
-    "allowed": null,
-    "note": ""
-   },
-   "parking": {
-    "stalls": 1,
-    "note": "Parking mentioned, number not stated"
-   },
-   "lease": {
-    "months": null,
-    "short": false,
-    "note": "Length not stated, ask about 2 years"
-   },
-   "available": "2027-01-01",
-   "listed": null,
-   "renovated": false,
-   "description": "",
-   "photos": [
-    "https://images.cdn.appfolio.com/beachvillarealty/images/ded44ff1-b2eb-4378-a327-a7482fdc9428/large.jpg"
-   ],
-   "agent": "Beach Villa Realty",
-   "links": [
-    {
-     "name": "Beach Villa Realty",
-     "source": "managers:beachvillarealty",
-     "id": "appfolio:8574450e-2d76-4c86-a4b1-f211d461f64b",
-     "url": "https://beachvillarealty.appfolio.com/listings/detail/8574450e-2d76-4c86-a4b1-f211d461f64b",
-     "rent": 4550
-    }
-   ],
-   "approx": false,
-   "lat": 21.3371581029,
-   "lon": -158.11431236231,
-   "walk": {
-    "measured": true,
-    "beach": {
-     "name": "Shoreline by Ko Olina",
-     "minutes": 16,
-     "miles": 0.78,
-     "lat": 21.33452,
-     "lon": -158.12314,
-     "about": true
-    },
-    "cafe": {
-     "name": "Ulu Cafe",
-     "minutes": 18,
-     "miles": 0.88,
-     "lat": 21.33919,
-     "lon": -158.12459,
-     "about": true
-    },
-    "grocery": {
-     "name": "Down to Earth",
-     "minutes": 43,
-     "miles": 2.12,
-     "lat": 21.32962,
-     "lon": -158.09032,
-     "about": true
-    },
-    "dining": 0
-   },
-   "drive": {
-    "free": {
-     "minutes": 37,
-     "miles": 24.3
-    },
-    "from": "Ko Olina",
-    "morning": [
-     47,
-     77
-    ],
-    "midday": [
-     26,
-     34
-    ],
-    "evening": [
-     39,
-     73
-    ]
-   },
-   "area": "kapolei-ewa",
-   "place": "Kapolei and Ko Olina",
-   "lowPrice": false,
-   "rank": {
-    "score": 32,
-    "parts": [
-     {
-      "label": "Beach on foot",
-      "points": 23,
-      "max": 40
-     },
-     {
-      "label": "Coffee and groceries on foot",
-      "points": 7,
-      "max": 24
-     },
-     {
-      "label": "House or townhome",
-      "points": 7,
-      "max": 14
-     },
-     {
-      "label": "Renovated",
-      "points": 0,
-      "max": 8
-     },
-     {
-      "label": "Rush-hour drive",
-      "points": 7,
-      "max": 14
-     },
-     {
-      "label": "West side",
-      "points": -12,
-      "max": 0
-     }
-    ]
-   },
-   "history": [
-    {
-     "at": "2026-12-28T18:13:24.547Z",
-     "rent": 4550
-    }
-   ],
-   "firstSeen": "2026-12-28T18:13:24.547Z",
-   "lastSeen": "2026-12-28T19:12:28.129Z",
-   "isNew": false,
-   "back": false,
-   "gone": null,
-   "drop": null
-  },
-  "appfolio:fc57376f-78e4-43f6-af4b-a6af0f748a29": {
-   "id": "appfolio:fc57376f-78e4-43f6-af4b-a6af0f748a29",
-   "source": "managers:beachvillarealty",
-   "sourceName": "Beach Villa Realty",
-   "url": "https://beachvillarealty.appfolio.com/listings/detail/fc57376f-78e4-43f6-af4b-a6af0f748a29",
-   "line1": "92-1059 Koio Drive #D",
-   "city": "Kapolei",
-   "zip": "96707",
-   "rent": 5350,
-   "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
-   "sqft": 1625,
-   "type": null,
-   "furnished": "yes",
-   "furnishedProof": "Description says furnished",
-   "pets": {
-    "allowed": null,
-    "note": ""
-   },
-   "parking": {
-    "stalls": null,
-    "note": ""
-   },
-   "lease": {
-    "months": null,
-    "short": false,
-    "note": "Length not stated, ask about 2 years"
-   },
-   "available": "2026-12-28",
-   "listed": null,
-   "renovated": false,
-   "description": "",
-   "photos": [
-    "https://images.cdn.appfolio.com/beachvillarealty/images/c9387b4a-5e62-4586-a539-d6bd8f722ab8/large.jpg"
-   ],
-   "agent": "Beach Villa Realty",
-   "links": [
-    {
-     "name": "Beach Villa Realty",
-     "source": "managers:beachvillarealty",
-     "id": "appfolio:fc57376f-78e4-43f6-af4b-a6af0f748a29",
-     "url": "https://beachvillarealty.appfolio.com/listings/detail/fc57376f-78e4-43f6-af4b-a6af0f748a29",
-     "rent": 5350
-    }
-   ],
-   "approx": false,
-   "lat": 21.340687955547,
-   "lon": -158.119774181976,
-   "walk": {
-    "measured": true,
-    "beach": {
-     "name": "Shoreline by Ko Olina",
-     "minutes": 10,
-     "miles": 0.49,
-     "lat": 21.33752,
-     "lon": -158.12458,
-     "about": true
-    },
-    "cafe": {
-     "name": "Ulu Cafe",
-     "minutes": 9,
-     "miles": 0.43,
-     "lat": 21.33919,
-     "lon": -158.12459,
-     "about": true
-    },
-    "grocery": {
-     "name": "Down to Earth",
-     "minutes": 53,
-     "miles": 2.66,
-     "lat": 21.32962,
-     "lon": -158.09032,
-     "about": true
-    },
-    "dining": 8
-   },
-   "drive": {
-    "free": {
-     "minutes": 39,
-     "miles": 24.8
-    },
-    "from": "Ko Olina",
-    "morning": [
-     50,
-     82
-    ],
-    "midday": [
-     27,
-     36
-    ],
-    "evening": [
-     41,
-     77
-    ]
-   },
-   "area": "kapolei-ewa",
-   "place": "Kapolei and Ko Olina",
-   "lowPrice": false,
-   "rank": {
-    "score": 42,
-    "parts": [
-     {
-      "label": "Beach on foot",
-      "points": 36,
-      "max": 40
-     },
-     {
-      "label": "Coffee and groceries on foot",
-      "points": 12,
-      "max": 24
-     },
-     {
-      "label": "House or townhome",
-      "points": 0,
-      "max": 14
-     },
-     {
-      "label": "Renovated",
-      "points": 0,
-      "max": 8
-     },
-     {
-      "label": "Rush-hour drive",
-      "points": 6,
-      "max": 14
-     },
-     {
-      "label": "West side",
-      "points": -12,
-      "max": 0
-     }
-    ]
-   },
-   "history": [
-    {
-     "at": "2026-12-28T18:13:24.547Z",
-     "rent": 5350
-    }
-   ],
-   "firstSeen": "2026-12-28T18:13:24.547Z",
-   "lastSeen": "2026-12-28T19:12:28.129Z",
-   "isNew": false,
-   "back": false,
-   "gone": null,
-   "drop": null
+   "gone": "2026-12-28T23:07:53.024Z",
+   "drop": null,
+   "unchecked": false
   },
   "zillow:613366": {
    "id": "zillow:613366",
@@ -1637,28 +1789,28 @@
    "lon": -157.81584,
    "rent": 7000,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 2000,
    "type": "house",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-14",
    "listed": "2026-12-03",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/17aded8058ec68a67c9a495bd0b08710-p_e.jpg",
@@ -1741,7 +1893,7 @@
    "place": "Diamond Head",
    "lowPrice": false,
    "rank": {
-    "score": 80,
+    "score": 88,
     "parts": [
      {
       "label": "Beach on foot",
@@ -1760,7 +1912,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -1782,7 +1934,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 7000
   },
   "zillow:466897544": {
    "id": "zillow:466897544",
@@ -2272,19 +2428,19 @@
    "sqft": 2466,
    "type": "house",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Zillow says 6 months, ask about 2 years"
    },
    "available": "2026-12-04",
    "listed": "2026-11-24",
@@ -2404,7 +2560,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "Ocean View, Waikiki View",
+   "deposit": 6280
   },
   "zillow:592507": {
    "id": "zillow:592507",
@@ -2423,19 +2583,19 @@
    "sqft": 1948,
    "type": "house",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Zillow says month to month, ask about 2 years"
    },
    "available": "2027-01-01",
    "listed": "2026-11-21",
@@ -2536,7 +2696,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 6500
   },
   "zillow:466342601": {
    "id": "zillow:466342601",
@@ -2555,23 +2719,23 @@
    "sqft": null,
    "type": "apartment",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-10-31",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/adfa28e2aab36b283ba431958de51ea5-p_e.jpg",
@@ -2654,7 +2818,7 @@
    "place": "Hauʻula",
    "lowPrice": false,
    "rank": {
-    "score": 47,
+    "score": 55,
     "parts": [
      {
       "label": "Beach on foot",
@@ -2673,7 +2837,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -2695,7 +2859,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4500
   },
   "zillow:606176": {
    "id": "zillow:606176",
@@ -2714,19 +2882,19 @@
    "sqft": null,
    "type": "house",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Zillow says month to month, ask about 2 years"
    },
    "available": "2027-01-19",
    "listed": "2026-10-29",
@@ -2833,7 +3001,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5800
   },
   "zillow:123871816": {
    "id": "zillow:123871816",
@@ -2985,20 +3157,20 @@
    "halfBaths": 0,
    "sqft": 1800,
    "type": "house",
-   "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnished": "partly",
+   "furnishedProof": "Partly, ask what stays",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-09-30",
@@ -3118,7 +3290,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000
   },
   "zillow:465540108": {
    "id": "zillow:465540108",
@@ -3272,23 +3448,23 @@
    "sqft": 1136,
    "type": "house",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Offered fully furnished, ask what stays",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-11",
    "listed": "2026-09-17",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/9f06e6cede77654a50d4aec8bbe7d570-p_e.jpg",
@@ -3395,7 +3571,7 @@
    "place": "Kāneʻohe",
    "lowPrice": false,
    "rank": {
-    "score": 52,
+    "score": 60,
     "parts": [
      {
       "label": "Beach on foot",
@@ -3414,7 +3590,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -3436,7 +3612,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5625
   },
   "zillow:2064768046": {
    "id": "zillow:2064768046",
@@ -3771,24 +3951,24 @@
    "lon": -158.10883,
    "rent": 6295,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1350,
    "type": "apartment",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Zillow says month to month, ask about 2 years"
    },
    "available": null,
    "listed": "2025-08-08",
@@ -3929,7 +4109,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000
   },
   "zillow:2067396009": {
    "id": "zillow:2067396009",
@@ -3943,24 +4127,24 @@
    "lon": -158.10963,
    "rent": 6000,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1173,
    "type": "house",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 1,
     "note": ""
    },
    "lease": {
-    "months": null,
-    "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "months": 6,
+    "short": true,
+    "note": "Stays of up to 6 months only"
    },
    "available": null,
    "listed": "2024-03-21",
@@ -4108,7 +4292,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": null
   },
   "zillow:634792": {
    "id": "zillow:634792",
@@ -4127,19 +4315,19 @@
    "sqft": 2024,
    "type": "house",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "90-day minimum, ask about 2 years"
    },
    "available": null,
    "listed": "2026-09-04",
@@ -4283,7 +4471,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5995
   },
   "zillow:2083617851": {
    "id": "zillow:2083617851",
@@ -4452,23 +4644,23 @@
    "sqft": 1427,
    "type": "townhome",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "30-day minimum, ask about 2 years"
    },
    "available": null,
    "listed": "2026-07-20",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/3cfd0da490be7e1c25fc1c0b5e70ea8f-p_e.jpg",
@@ -4540,7 +4732,7 @@
    "place": "Kapolei and Ko Olina",
    "lowPrice": false,
    "rank": {
-    "score": 5,
+    "score": 13,
     "parts": [
      {
       "label": "Beach on foot",
@@ -4559,7 +4751,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -4586,7 +4778,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 2500
   },
   "zillow:2059471164": {
    "id": "zillow:2059471164",
@@ -4789,28 +4985,28 @@
    "lon": -158.12291,
    "rent": 6500,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1548,
    "type": "apartment",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Zillow says month to month, ask about 2 years"
    },
    "available": null,
    "listed": "2026-07-20",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/8b05a8477d62ebaf161af63732bb36bc-p_e.jpg",
@@ -4925,7 +5121,7 @@
    "place": "Kapolei and Ko Olina",
    "lowPrice": false,
    "rank": {
-    "score": 47,
+    "score": 55,
     "parts": [
      {
       "label": "Beach on foot",
@@ -4944,7 +5140,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -4971,7 +5167,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 1500
   },
   "zillow:429323326": {
    "id": "zillow:429323326",
@@ -5352,24 +5552,24 @@
    "lon": -158.12396,
    "rent": 5695,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1500,
    "type": "apartment",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Zillow says month to month, ask about 2 years"
    },
    "available": null,
    "listed": "2026-06-16",
@@ -5512,7 +5712,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 2500
   },
   "zillow:92358356": {
    "id": "zillow:92358356",
@@ -5685,28 +5889,28 @@
    "lon": -158.11064,
    "rent": 5300,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1223,
    "type": "apartment",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "30-day minimum, ask about 2 years"
    },
    "available": null,
    "listed": "2026-04-15",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/7e7e4785a1dffa32b63cded70ea2cf35-p_e.jpg",
@@ -5796,7 +6000,7 @@
    "place": "Kapolei and Ko Olina",
    "lowPrice": false,
    "rank": {
-    "score": 19,
+    "score": 27,
     "parts": [
      {
       "label": "Beach on foot",
@@ -5815,7 +6019,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -5842,7 +6046,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": 1995,
+   "view": "",
+   "deposit": 5300
   },
   "zillow:444392131": {
    "id": "zillow:444392131",
@@ -5861,19 +6069,19 @@
    "sqft": null,
    "type": "apartment",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
-    "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "months": 6,
+    "short": true,
+    "note": "6-month lease"
    },
    "available": "2027-02-01",
    "listed": "2026-12-27",
@@ -6005,7 +6213,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4750
   },
   "zillow:352022286": {
    "id": "zillow:352022286",
@@ -6153,23 +6365,23 @@
    "sqft": 1006,
    "type": "townhome",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 1,
     "note": ""
    },
    "lease": {
-    "months": null,
-    "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "months": 9,
+    "short": true,
+    "note": "Stays of up to 9 months only"
    },
    "available": "2027-02-03",
    "listed": "2026-12-22",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/2b71189569662c597eff6e6759868572-p_e.jpg",
@@ -6260,7 +6472,7 @@
    "place": "Hawaiʻi Kai",
    "lowPrice": false,
    "rank": {
-    "score": 54,
+    "score": 62,
     "parts": [
      {
       "label": "Beach on foot",
@@ -6279,7 +6491,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -6301,7 +6513,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "View",
+   "deposit": 5995
   },
   "zillow:441897499": {
    "id": "zillow:441897499",
@@ -6320,19 +6536,19 @@
    "sqft": 1550,
    "type": "house",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-02-01",
    "listed": "2026-12-21",
@@ -6444,7 +6660,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5700
   },
   "zillow:714433": {
    "id": "zillow:714433",
@@ -6606,19 +6826,19 @@
    "sqft": 1474,
    "type": "house",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Zillow says 6 months, ask about 2 years"
    },
    "available": "2027-01-02",
    "listed": "2026-12-18",
@@ -6753,7 +6973,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 6250
   },
   "zillow:664297": {
    "id": "zillow:664297",
@@ -7079,19 +7303,19 @@
    "sqft": 2300,
    "type": "house",
    "furnished": "yes",
-   "furnishedProof": "Matches Zillow's furnished filter",
+   "furnishedProof": "Description says furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-08-01",
    "listed": "2026-12-17",
@@ -7224,7 +7448,11 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "rentNote": "The listing adds $2,000 a month for all utilities, internet, EV car, plus charging car, yard/pest care",
+   "built": null,
+   "view": "Fenced In Yard, Free Range Chickens, Fruit Trees, Views, BBQ Area, Lava Rock Patio In Backyard",
+   "deposit": 5800
   },
   "zillow:674292": {
    "id": "zillow:674292",
@@ -8006,12 +8234,1484 @@
    "gone": null,
    "drop": null,
    "unchecked": true
+  },
+  "zillow:82446387": {
+   "id": "zillow:82446387",
+   "source": "zillow",
+   "sourceName": "Zillow",
+   "url": "https://www.zillow.com/homedetails/322-Aoloa-St-APT-1312-Kailua-HI-96734/82446387_zpid/",
+   "line1": "322 Aoloa St APT 1312",
+   "city": "Kailua",
+   "zip": "96734",
+   "lat": 21.391619,
+   "lon": -157.73761,
+   "rent": 4700,
+   "rentNote": "",
+   "beds": 3,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1244,
+   "type": "apartment",
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "available": "2027-01-01",
+   "listed": "2026-11-30",
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4700,
+   "photos": [
+    "https://photos.zillowstatic.com/fp/753a02b3ced6db34b342694d57f22d52-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/53e51f7916f5c6c7bb332e08aec50b4b-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/6d863e3c55c764c495bf0d7bee958d05-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/2fe4cbf388643cce2655860495cbb456-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/23e692c0618d79eede7957f5b0928a0b-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/9321e35ffabddc38a1b2ff42a837c2f5-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/8020c15d6bd98efcff9b36444590af93-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/f98b1347af21fca03ec290fe43b657e4-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/f24f6ebcc205352e409eeef4d44ca453-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/ecf49d469236ca3dc92a9f6017c481e2-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/b303c6bf2f39e556846463ea5b9a0e59-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/e4b8cbb7c48f7c90080acd59bdb00d15-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/d929159969c755194decddccb8b42b6c-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/69102ba6f9f5d43be7bc4dd780e4c941-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/266b8145c3a9173bfe59421227393bea-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a3aa2e9153e3d2be5cb10fdd65323a8b-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/d057833e0bdda9897b37e1b4086ca911-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/058839f80fa12c6e633a14012a8e57ab-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/125c8a53d7cec9fa5b3c7df4e911a3a3-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/4856e95af166de093026226749959f56-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/326a08cb9b757a8d63c161d23e8f295d-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a91f2d0475ff041fe2ee004b8b4b7756-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/367d969b1b45025787502b4ee7f3d605-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a8bf4f085d4f015026ea7b20d7150467-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/4e681fa95d443bdf18d8a1095c7fd4dd-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/944fb7f3e99ee9679d67f20119752aee-uncropped_scaled_within_1536_1152.jpg"
+   ],
+   "byHand": true,
+   "links": [
+    {
+     "name": "Zillow",
+     "source": "zillow",
+     "id": "zillow:82446387",
+     "url": "https://www.zillow.com/homedetails/322-Aoloa-St-APT-1312-Kailua-HI-96734/82446387_zpid/",
+     "rent": 4700
+    }
+   ],
+   "approx": false,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Kailua Beach",
+     "minutes": 18,
+     "miles": 0.84,
+     "lat": 21.39896,
+     "lon": -157.72899
+    },
+    "cafe": {
+     "name": "Starbucks",
+     "minutes": 8,
+     "miles": 0.36,
+     "lat": 21.39345,
+     "lon": -157.74073
+    },
+    "grocery": {
+     "name": "Times Supermarkets",
+     "minutes": 8,
+     "miles": 0.37,
+     "lat": 21.39395,
+     "lon": -157.74012
+    },
+    "dining": 19
+   },
+   "drive": {
+    "free": {
+     "minutes": 22,
+     "miles": 10.8
+    },
+    "from": "Kailua",
+    "morning": [
+     19,
+     43
+    ],
+    "midday": [
+     19,
+     33
+    ],
+    "evening": [
+     21,
+     43
+    ]
+   },
+   "area": "kailua",
+   "place": "Kailua",
+   "lowPrice": false,
+   "rank": {
+    "score": 68,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 22,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 24,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 0,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 8,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 14,
+      "max": 14
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T23:08:13.048Z",
+     "rent": 4700
+    }
+   ],
+   "firstSeen": "2026-12-28T23:08:13.048Z",
+   "lastSeen": "2026-12-28T23:08:13.048Z",
+   "isNew": true,
+   "back": false,
+   "gone": null,
+   "drop": null
+  },
+  "zillow:82460675": {
+   "id": "zillow:82460675",
+   "source": "zillow",
+   "sourceName": "Zillow",
+   "url": "https://www.zillow.com/homedetails/6223-Kawaihae-Pl-B106-Honolulu-HI-96825/82460675_zpid/",
+   "line1": "6223 Kawaihae Pl #B106",
+   "city": "Honolulu",
+   "zip": "96825",
+   "lat": 21.288275,
+   "lon": -157.71843,
+   "rent": 5400,
+   "rentNote": "",
+   "beds": 3,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1452,
+   "type": "townhome",
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "available": "2026-12-19",
+   "listed": "2026-10-31",
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5400,
+   "photos": [
+    "https://photos.zillowstatic.com/fp/94ebbed4f8cc16928ba52e9ec3d310bb-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/9c3a893bace2614a25068a09a26d1455-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/356a2114d617ce887495b8b3a28bfa0f-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/13dcb21e5cf3d8b23245faaea3417717-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/c502f943d7a872163d1b57c69bf757e0-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/6226a2903b100af00883801757dce85c-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/0544ca7b34758c75ec824aa47b918d6a-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/52503224ca09b4ad836bf86be58cf237-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/2fd3cad885b10ed8b675e6dc153860c1-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/7cdc4c623d23b6657660abf4bd6bcfe1-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/344025dc694ad1f30a0900f2eea8fc67-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/1beae33a96628f8aa63cbf96f8290280-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/25805394521b41cc8856f810433bb212-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/6b4544a9a36a87be5ca362de45cca0d0-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/bdeff0a4aa5a6ed48518ab8256faa38d-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/4d9521cddefd24e7288c800a61dd3b2a-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/9866e74a5dc2f253a0166a0112af0a89-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/14c61288c05138c609fdb20635acdfc4-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/927e37a3589fb45f504b5c03414c54ae-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/d399246f21be305415eaa1bdc4f0fc93-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/037c0ecf7cc196f8beaa15181d8cf05a-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/ae72196e6c496321800fd695b7935e5d-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/22a76aa88cf55417cc19d1375ac783c8-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/96449a6f43d92631d8676d19d4009a8d-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/c2279c4dd716cb38c5fccd287fdad8d5-uncropped_scaled_within_1536_1152.jpg"
+   ],
+   "byHand": true,
+   "links": [
+    {
+     "name": "Zillow",
+     "source": "zillow",
+     "id": "zillow:82460675",
+     "url": "https://www.zillow.com/homedetails/6223-Kawaihae-Pl-B106-Honolulu-HI-96825/82460675_zpid/",
+     "rent": 5400
+    }
+   ],
+   "approx": false,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Unnamed beach",
+     "minutes": 17,
+     "miles": 0.8,
+     "lat": 21.28184,
+     "lon": -157.71383
+    },
+    "cafe": {
+     "name": "Starbucks",
+     "minutes": 20,
+     "miles": 0.96,
+     "lat": 21.28315,
+     "lon": -157.71096
+    },
+    "grocery": {
+     "name": "Safeway",
+     "minutes": 27,
+     "miles": 1.27,
+     "lat": 21.28521,
+     "lon": -157.70685
+    },
+    "dining": 3
+   },
+   "drive": {
+    "free": {
+     "minutes": 21,
+     "miles": 10.5
+    },
+    "from": "Hawaiʻi Kai",
+    "morning": [
+     24,
+     50
+    ],
+    "midday": [
+     15,
+     25
+    ],
+    "evening": [
+     18,
+     34
+    ]
+   },
+   "area": "hawaii-kai",
+   "place": "Hawaiʻi Kai",
+   "lowPrice": false,
+   "rank": {
+    "score": 53,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 22,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 11,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 7,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 0,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 13,
+      "max": 14
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T23:08:13.048Z",
+     "rent": 5400
+    }
+   ],
+   "firstSeen": "2026-12-28T23:08:13.048Z",
+   "lastSeen": "2026-12-28T23:08:13.048Z",
+   "isNew": true,
+   "back": false,
+   "gone": null,
+   "drop": null
+  },
+  "zillow:72189580": {
+   "id": "zillow:72189580",
+   "source": "zillow",
+   "sourceName": "Zillow",
+   "url": "https://www.zillow.com/homedetails/92-1041-Koio-Dr-M3-3-Kapolei-HI-96707/72189580_zpid/",
+   "line1": "92-1041 Koio Dr #M3-3",
+   "city": "Kapolei",
+   "zip": "96707",
+   "lat": 21.341696,
+   "lon": -158.1188,
+   "rent": 5490,
+   "rentNote": "",
+   "beds": 3,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 1625,
+   "type": "townhome",
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "pets": {
+    "allowed": true,
+    "note": "Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "available": null,
+   "listed": "2025-08-28",
+   "renovated": false,
+   "description": "",
+   "built": 2005,
+   "view": "",
+   "deposit": 5490,
+   "photos": [
+    "https://photos.zillowstatic.com/fp/51d6b0c9f2bbed0777680d0c9ddfefb3-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/2f17d3e4957ff5d55558fc72ba4add59-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/240fe4e81c674c7dd3abb76c4022799b-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a83a7ef72faaaf84d6ac8741c8303ade-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/1603637034009c20183094af005d67a8-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/1192ef621f7eb005855a54ea36486630-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/7e1111bb5a3186f492c93c4cc6ba87be-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/65ae623439540f5236461b5074ad53c2-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/b8d54fb1da42984844698f1d271d622b-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/f265d81874ef6b5e2aa031c82d523f3f-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/391bd02161d853b922b30c9dbe58cb57-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/e580a3f307ba9a3f26f498b995e10527-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/8c5261eeaad173ca8e2b4a4c6709b85f-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/4f06f837c071cf400adb7736a1b1c1ee-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/40a47576618a488fd19e3e2645ffef32-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/c630715807407013c633e3cd0bce07e2-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/cbada90d90c30d15847ec43b27caea66-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/684369940b203359f077ab5f8be9ecee-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/8c7c1212f82ca52df7fefa912675ed7b-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/df9753328088eb1b51705ee81290ed48-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/0ef9363f25f8a835139869dc80fc4e8d-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/b1f78a97651150f682305abaf38133bb-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/c5617305bd25742fcb169359ad039ce9-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/54a5664164907721288cfb6f89ee339e-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/2dc106177d2376f800f98db4c94aafa4-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/35afa26e4e2339b202706b2e06df5d8c-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/b73daa9f3f6e07fd3228ea7382ee2d90-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/44b16d27bb8ac0dfb2197725512e0c4e-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/98cac3ac670b2b9a6a6c7ec4946829e2-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/0aaeae4d565ab808d0f18dc5f9ed69ea-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/6643d50a8936dcd882524b6b9145aa76-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/2dbfab739885b7bf5c6e950196b0c857-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/bc5c8d0a345a67539f9d21fa872ce09f-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/bd1bc973f5fd4db20bb80c01dde42e2f-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/46f65bf744b3def4069b615e272e5d9a-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/d94d32675860077395bc404bbeac775c-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/fe48d18af1869b1d846650123f41e0e4-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/e85c464d02a43dcb9f44fbffb6119f88-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/44d10783f3361f7d106fe751c16c7ca0-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a37abeb55005335c350dc6aa14156cdb-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/956b0dab874ad2468eb611677948dee0-uncropped_scaled_within_1536_1152.jpg"
+   ],
+   "byHand": true,
+   "links": [
+    {
+     "name": "Zillow",
+     "source": "zillow",
+     "id": "zillow:72189580",
+     "url": "https://www.zillow.com/homedetails/92-1041-Koio-Dr-M3-3-Kapolei-HI-96707/72189580_zpid/",
+     "rent": 5490
+    }
+   ],
+   "approx": false,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Shoreline by Ko Olina",
+     "minutes": 12,
+     "miles": 0.61,
+     "lat": 21.33752,
+     "lon": -158.12458,
+     "about": true
+    },
+    "cafe": {
+     "name": "Ulu Cafe",
+     "minutes": 11,
+     "miles": 0.53,
+     "lat": 21.33919,
+     "lon": -158.12459,
+     "about": true
+    },
+    "grocery": {
+     "name": "Down to Earth",
+     "minutes": 53,
+     "miles": 2.62,
+     "lat": 21.32962,
+     "lon": -158.09032,
+     "about": true
+    },
+    "dining": 8
+   },
+   "drive": {
+    "free": {
+     "minutes": 39,
+     "miles": 24.7
+    },
+    "from": "Ko Olina",
+    "morning": [
+     50,
+     82
+    ],
+    "midday": [
+     27,
+     36
+    ],
+    "evening": [
+     41,
+     77
+    ]
+   },
+   "area": "kapolei-ewa",
+   "place": "Kapolei and Ko Olina",
+   "lowPrice": false,
+   "rank": {
+    "score": 46,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 34,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 11,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 7,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 0,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 6,
+      "max": 14
+     },
+     {
+      "label": "West side",
+      "points": -12,
+      "max": 0
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T23:08:13.048Z",
+     "rent": 5490
+    }
+   ],
+   "firstSeen": "2026-12-28T23:08:13.048Z",
+   "lastSeen": "2026-12-28T23:08:13.048Z",
+   "isNew": true,
+   "back": false,
+   "gone": null,
+   "drop": null
+  },
+  "zillow:2082357965": {
+   "id": "zillow:2082357965",
+   "source": "zillow",
+   "sourceName": "Zillow",
+   "url": "https://www.zillow.com/homedetails/92-1027-Koio-Dr-APT-C-Kapolei-HI-96707/2082357965_zpid/",
+   "line1": "92-1027 Koio Dr APT C",
+   "city": "Kapolei",
+   "zip": "96707",
+   "lat": 21.341696,
+   "lon": -158.1188,
+   "rent": 6500,
+   "rentNote": "",
+   "beds": 3,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1625,
+   "type": "townhome",
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "30-day minimum, ask about 2 years"
+   },
+   "available": null,
+   "listed": "2026-07-20",
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500,
+   "photos": [
+    "https://photos.zillowstatic.com/fp/09d4f973c51c02d884ccd96a11802237-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/0005b272d79211f23ebcc35e4c44241a-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/866074c77f12f12a2bbd79e3f8b4352f-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/536fe40b12de104a7a854073d1c7d591-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/23087ea3eb8b3647fe5b54e1415941ed-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/78159113699a9cc04cdd27599f280b02-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/abd24ab7264dd00a0e24e06676bf4bd5-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/239ead84e713ed355efa9c84221c7b53-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/e94c04c74d08c603cc82303f95f8cc8d-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a3e0b2f577386a92ecdb3308ec920f81-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/3ecdc1e9e15508fcfddd061bcd42e3c3-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/4528dd18fc804e7469f35d20e0889cf6-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/88f7c927828efc3fd0a78847759ff9d4-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/23cc78439336fc49410ad8c08556a6e8-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/d4546f6a6164a99b38afee4fe72320e6-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/9d07b6e7c834ea65bda0d6402b14b1e3-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/f8494b78b4374d0c3af5e016981ea4b7-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5a3ec40664399b9fab9ac6eb3bee07b1-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/242a9ce207a532a98fa043db0d148ddf-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/9b6d9a5fad9a48dd504522280fb03cfb-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/2612f5c36fc0ccb6e56cdc60fbcc1709-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/14b03ccd003db01b905d61d8eb3b6e0c-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/7a791bfc341c2ffa1676c8bb41b9b033-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/7074a0224a0526e479f33989be4d3dba-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5b12063d8fe3624a97828643e77ece6c-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/e30e411b81fbcb1e23f2901b230df75d-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5155da0470035881ced21c80e38fd19a-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5bf11654dc453759c2567054fa64a89b-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/9809adf329ef70aa0f65d0205797d02e-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/46e11d2b8b5286388c31aaec2681d9b3-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/b78919faa43c6fedb38548642d700aca-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/249fb56c5e6e145b7e7013ddc3edb223-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/b1f97f5c5078eb9dd838ccbc59c897d5-uncropped_scaled_within_1536_1152.jpg"
+   ],
+   "byHand": true,
+   "links": [
+    {
+     "name": "Zillow",
+     "source": "zillow",
+     "id": "zillow:2082357965",
+     "url": "https://www.zillow.com/homedetails/92-1027-Koio-Dr-APT-C-Kapolei-HI-96707/2082357965_zpid/",
+     "rent": 6500
+    }
+   ],
+   "approx": false,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Shoreline by Ko Olina",
+     "minutes": 12,
+     "miles": 0.61,
+     "lat": 21.33752,
+     "lon": -158.12458,
+     "about": true
+    },
+    "cafe": {
+     "name": "Ulu Cafe",
+     "minutes": 11,
+     "miles": 0.53,
+     "lat": 21.33919,
+     "lon": -158.12459,
+     "about": true
+    },
+    "grocery": {
+     "name": "Down to Earth",
+     "minutes": 53,
+     "miles": 2.62,
+     "lat": 21.32962,
+     "lon": -158.09032,
+     "about": true
+    },
+    "dining": 8
+   },
+   "drive": {
+    "free": {
+     "minutes": 39,
+     "miles": 24.7
+    },
+    "from": "Ko Olina",
+    "morning": [
+     50,
+     82
+    ],
+    "midday": [
+     27,
+     36
+    ],
+    "evening": [
+     41,
+     77
+    ]
+   },
+   "area": "kapolei-ewa",
+   "place": "Kapolei and Ko Olina",
+   "lowPrice": false,
+   "rank": {
+    "score": 46,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 34,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 11,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 7,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 0,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 6,
+      "max": 14
+     },
+     {
+      "label": "West side",
+      "points": -12,
+      "max": 0
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T23:08:13.048Z",
+     "rent": 6500
+    }
+   ],
+   "firstSeen": "2026-12-28T23:08:13.048Z",
+   "lastSeen": "2026-12-28T23:08:13.048Z",
+   "isNew": true,
+   "back": false,
+   "gone": null,
+   "drop": null
+  },
+  "zillow:348514250": {
+   "id": "zillow:348514250",
+   "source": "zillow",
+   "sourceName": "Zillow",
+   "url": "https://www.zillow.com/homedetails/92-1031-Koio-Dr-Kapolei-HI-96707/348514250_zpid/",
+   "line1": "92-1031 Koio Dr #B",
+   "city": "Kapolei",
+   "zip": "96707",
+   "lat": 21.341696,
+   "lon": -158.1188,
+   "rent": 6500,
+   "rentNote": "The listing text says $4,750 a month plus tax for 6 months or longer",
+   "beds": 3,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1534,
+   "type": "townhome",
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "available": null,
+   "listed": "2026-07-20",
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500,
+   "photos": [
+    "https://photos.zillowstatic.com/fp/dc889cde5160dd584674705bae6e2752-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/4b7ddefc442a8f8e6168e754da8f1ba4-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/fe17c4236d482ee595cb4e1d42aab4bc-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a89c3212aaa66ac8a1936304994b7e0c-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/e06fdf0fd4e06a252eaf3498ecbc25fa-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/1f48482d51487cc20e7613e37965e351-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/99e3299be04b9dbaf0281e0bd7cde1ec-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/cd3f7f54ac3c5ec30e45bedb3e96d125-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/451fb0edabe0f447943dc8fb56808899-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/9ffc7536afb4ee7415f1d27d5a94a572-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/e87051a23962547fe3e8c5704ec7d715-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/3ce0ce74b783e9e758a8583bb46f9304-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/6a81710ad7f43fc9854466acf4f88b0b-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/edceddcc95b04127a31ade301f22ac50-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/8a9e6a9208db6e53e1a5cf0f579c8163-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/20f24136033b19ab52036fb8779b4cdc-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/d3bb5abf45e45bf7fbf133ecd49888fc-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/f537e42b454632a76fe78c9025272d46-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/784eef312de7beec8416c8c06bc612e8-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/39a79abb491707edb643b62b59dea94e-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a5427504b354b239840364a61f5b431b-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/8c9d90314a4a8f119f495d0827d50322-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/8485fe837b749475cb1e192a7ea68470-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/55cf5329ac627e0599170e385640950d-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/ea8394b35d3f18a449c25d0c30f33c4a-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/1410ba98dfd36b54ac84584958cdf8b1-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/c1a2f4ea9d623040875ac4339b86bbe6-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/70f4f86ac31729da849cb2b4ca6f8213-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/eea2b4513abfb8a384edf5bd923de8f4-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/81bfa14330f7fa6a6326cafc07afb1ce-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/f2af92a5ff097e38c72ae0ed0a901c59-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/fd81811b6748d77bc5e54ac3960bdf8a-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/6c50c3ba44ea975171c11dc599a308f8-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/ed91ccaf7fe1f6fd03a8687fb7071cfb-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/4b6e2017c6995f40de7402bdf74e2916-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/852f5090c834c426f9a053d42419502e-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/4e6d015e97cc20bdc4609427329c772b-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/b4535bf501d0bf9f1cf739e259116466-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/1c0c2849547d7b2edd3ec6238040184e-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/77d1c51719076c67e0e561a06ed38612-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/3d90668fc76bec99d401eb6fcc3d0fd9-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5cd58a285cbb1389aaf7f16f2cdec323-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/bfb7d2ee3b778cbbf57998c86efde52f-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/6977d61926834117699685942e2a80db-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5cb5965670eef6093d3eb25ba852e093-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/2bd51e1e5a28825da0fd2895badc4828-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/15fafa0b3e783c5a92d5dc6172ba2de4-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a5220dadb33aef52aec6bdfc155f9385-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/8d06fefbcfc4593339308516f62452ec-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/419d632369db3cd45579e024850541ef-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5a8ea2624d5570b08ec2cfc5e6c72b0f-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a9cf3b786414ff456da4bda7444057e7-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/20a750c8211740308799a9a7ee5079b6-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/e8766a03e58fa2e72d4de3ab95e20071-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/dffc95fb1331044744685e25f346d380-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/90f180b1a054043777404e63c0fd885a-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/d43b53b674ee3784788ef3d27387b03c-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/b56c60fd67f2a5f341273704aa11b271-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/6f844ac3c58324b3ef7973478bb1f9a2-uncropped_scaled_within_1536_1152.jpg",
+    "https://photos.zillowstatic.com/fp/3c3024f18119f5899c390e58917397f7-uncropped_scaled_within_1536_1152.jpg"
+   ],
+   "byHand": true,
+   "links": [
+    {
+     "name": "Zillow",
+     "source": "zillow",
+     "id": "zillow:348514250",
+     "url": "https://www.zillow.com/homedetails/92-1031-Koio-Dr-Kapolei-HI-96707/348514250_zpid/",
+     "rent": 6500
+    }
+   ],
+   "approx": false,
+   "walk": {
+    "measured": true,
+    "beach": {
+     "name": "Shoreline by Ko Olina",
+     "minutes": 12,
+     "miles": 0.61,
+     "lat": 21.33752,
+     "lon": -158.12458,
+     "about": true
+    },
+    "cafe": {
+     "name": "Ulu Cafe",
+     "minutes": 11,
+     "miles": 0.53,
+     "lat": 21.33919,
+     "lon": -158.12459,
+     "about": true
+    },
+    "grocery": {
+     "name": "Down to Earth",
+     "minutes": 53,
+     "miles": 2.62,
+     "lat": 21.32962,
+     "lon": -158.09032,
+     "about": true
+    },
+    "dining": 8
+   },
+   "drive": {
+    "free": {
+     "minutes": 39,
+     "miles": 24.7
+    },
+    "from": "Ko Olina",
+    "morning": [
+     50,
+     82
+    ],
+    "midday": [
+     27,
+     36
+    ],
+    "evening": [
+     41,
+     77
+    ]
+   },
+   "area": "kapolei-ewa",
+   "place": "Kapolei and Ko Olina",
+   "lowPrice": false,
+   "rank": {
+    "score": 46,
+    "parts": [
+     {
+      "label": "Beach on foot",
+      "points": 34,
+      "max": 40
+     },
+     {
+      "label": "Coffee and groceries on foot",
+      "points": 11,
+      "max": 24
+     },
+     {
+      "label": "House or townhome",
+      "points": 7,
+      "max": 14
+     },
+     {
+      "label": "Renovated",
+      "points": 0,
+      "max": 8
+     },
+     {
+      "label": "Rush-hour drive",
+      "points": 6,
+      "max": 14
+     },
+     {
+      "label": "West side",
+      "points": -12,
+      "max": 0
+     }
+    ]
+   },
+   "history": [
+    {
+     "at": "2026-12-28T23:08:13.048Z",
+     "rent": 6500
+    }
+   ],
+   "firstSeen": "2026-12-28T23:08:13.048Z",
+   "lastSeen": "2026-12-28T23:08:13.048Z",
+   "isNew": true,
+   "back": false,
+   "gone": null,
+   "drop": null
   }
  },
  "summary": {
   "shown": 50,
-  "new": 0,
+  "new": 1,
   "drops": 0,
-  "gone": 0
+  "gone": 1
+ },
+ "pages": {
+  "zillow:601070": {
+   "rent": 7000,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 7000,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 2000,
+   "type": "house",
+   "available": "2026-12-14"
+  },
+  "zillow:82509204": {
+   "rent": 5995,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": ""
+   },
+   "lease": {
+    "months": 9,
+    "short": true,
+    "note": "Stays of up to 9 months only"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "View",
+   "deposit": 5995,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1006,
+   "type": "condo",
+   "available": "2027-02-03"
+  },
+  "zillow:2078350853": {
+   "rent": 5625,
+   "furnished": "yes",
+   "furnishedProof": "Offered fully furnished, ask what stays",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5625,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1136,
+   "type": "house",
+   "available": "2026-12-11"
+  },
+  "zillow:306384768": {
+   "rent": 5695,
+   "furnished": "yes",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Zillow says month to month, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 2500,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1500,
+   "type": "apartment",
+   "available": null
+  },
+  "zillow:466342601": {
+   "rent": 4500,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4500,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": null,
+   "type": "apartment",
+   "available": null
+  },
+  "zillow:460337716": {
+   "rent": 6500,
+   "furnished": "yes",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Zillow says month to month, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 1500,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1548,
+   "type": "condo",
+   "available": null
+  },
+  "zillow:2053051445": {
+   "rent": 6250,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Zillow says 6 months, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 6250,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1474,
+   "type": "house",
+   "available": "2027-01-02"
+  },
+  "zillow:2066685375": {
+   "rent": 5200,
+   "furnished": "partly",
+   "furnishedProof": "Partly, ask what stays",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1800,
+   "type": "house",
+   "available": null
+  },
+  "zillow:2067396009": {
+   "rent": 6000,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": ""
+   },
+   "lease": {
+    "months": 6,
+    "short": true,
+    "note": "Stays of up to 6 months only"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": null,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1173,
+   "type": "house",
+   "available": null
+  },
+  "zillow:591296": {
+   "rent": 6280,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Zillow says 6 months, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "Ocean View, Waikiki View",
+   "deposit": 6280,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 2466,
+   "type": "house",
+   "available": "2026-12-04"
+  },
+  "zillow:592507": {
+   "rent": 6500,
+   "furnished": "yes",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Zillow says month to month, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 6500,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1948,
+   "type": "house",
+   "available": "2027-01-01"
+  },
+  "zillow:606176": {
+   "rent": 5800,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Zillow says month to month, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5800,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": null,
+   "type": "house",
+   "available": "2027-01-19"
+  },
+  "zillow:444392131": {
+   "rent": 4750,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 6,
+    "short": true,
+    "note": "6-month lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4750,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": null,
+   "type": "apartment",
+   "available": "2027-02-01"
+  },
+  "zillow:616022": {
+   "rent": 5800,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "The listing adds $2,000 a month for all utilities, internet, EV car, plus charging car, yard/pest care",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "Fenced In Yard, Free Range Chickens, Fruit Trees, Views, BBQ Area, Lava Rock Patio In Backyard",
+   "deposit": 5800,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 2300,
+   "type": "house",
+   "available": "2027-08-01"
+  },
+  "zillow:72212531": {
+   "rent": 5300,
+   "furnished": "yes",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "30-day minimum, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": 1995,
+   "view": "",
+   "deposit": 5300,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1223,
+   "type": "townhome",
+   "available": null
+  },
+  "zillow:441897499": {
+   "rent": 5700,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5700,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1550,
+   "type": "house",
+   "available": "2027-02-01"
+  },
+  "zillow:72199729": {
+   "rent": 6295,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Zillow says month to month, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1350,
+   "type": "townhome",
+   "available": null
+  },
+  "zillow:2080211629": {
+   "rent": 5500,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "30-day minimum, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 2500,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1427,
+   "type": "townhome",
+   "available": null
+  },
+  "zillow:634792": {
+   "rent": 5995,
+   "furnished": "yes",
+   "furnishedProof": "Description says furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "90-day minimum, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5995,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 2024,
+   "type": "house",
+   "available": null
+  }
  }
 }

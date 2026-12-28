@@ -11,9 +11,6 @@ const POLICY = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-
 await rm(OUT, { recursive: true, force: true });
 await cp(path.join(ROOT, 'public'), OUT, { recursive: true });
 const data = { ...(await state()), saved: {}, running: false };
-// A scan runs every day, so a home stays marked as new for a week instead of only until the next scan.
-const began = Math.min(...data.homes.map((h) => Date.parse(h.firstSeen)));
-for (const h of data.homes) h.isNew = !h.gone && Date.parse(h.firstSeen) > began && Date.now() - Date.parse(h.firstSeen) < 7 * 864e5;
 if (!data.homes.length) throw new Error('There are no homes to publish');
 await writeFile(path.join(OUT, 'state.json'), JSON.stringify(data));
 const page = path.join(OUT, 'index.html'), html = await readFile(page, 'utf8'), mark = '<meta charset="utf-8">';

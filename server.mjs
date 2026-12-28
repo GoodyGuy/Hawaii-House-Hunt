@@ -8,13 +8,13 @@ import { ROOT, read, write } from './lib/store.mjs';
 import { refresh, status } from './lib/refresh.mjs';
 import { state } from './lib/state.mjs';
 import { savePdf, FOLDER } from './lib/pdf.mjs';
+import { markOf, applyMark } from './public/js/marks.js';
 
 const PORT = +process.env.PORT || 4096, HOST = '127.0.0.1';
 const PUBLIC = path.join(ROOT, 'public');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2', '.pdf': 'application/pdf' };
 // The page may run only its own scripts. Listing photos and map tiles come from other sites, so images are open.
 const POLICY = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' http: https: data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'";
-const STAGES = ['', 'contacted', 'viewing', 'applied', 'passed'];
 
 const send = (res, code, body, headers = {}) => { res.writeHead(code, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers }); res.end(typeof body === 'string' || Buffer.isBuffer(body) ? body : JSON.stringify(body)); };
 async function body(req) {
@@ -25,7 +25,7 @@ async function body(req) {
 const routes = {
   'GET /api/state': async () => {
     const s = await state();
-    return { ...s, homes: s.homes.filter((h) => !h.gone || s.saved[h.id]?.favorite) }; // a home that was taken down stays only when it was saved
+    return { ...s, homes: s.homes.filter((h) => !h.gone || markOf(s, h.id).favorite) }; // a home that was taken down stays only when it is a favorite
   },
   'GET /api/refresh': async () => status,
   'POST /api/refresh': async () => { if (!status.running) refresh(); return status; },
@@ -33,15 +33,9 @@ const routes = {
     const b = await body(req), saved = await read('saved', {});
     const known = (await read('listings', { homes: {} })).homes;
     if (typeof b.id !== 'string' || !(Object.hasOwn(known, b.id) || Object.hasOwn(saved, b.id))) throw Object.assign(new Error('That home is no longer in the list'), { code: 404 });
-    const now = { ...saved[b.id] };
-    if ('favorite' in b) now.favorite = !!b.favorite;
-    if ('hidden' in b) now.hidden = !!b.hidden;
-    if ('notes' in b) now.notes = String(b.notes).slice(0, 5000);
-    if ('stage' in b) now.stage = STAGES.includes(b.stage) ? b.stage : '';
-    now.updated = new Date().toISOString();
-    if (now.favorite || now.hidden || now.notes || now.stage) saved[b.id] = now; else delete saved[b.id];
+    const kept = applyMark(await read('picks', { favorites: [], passed: [] }), saved, b);
     await write('saved', saved);
-    return saved[b.id] || {};
+    return kept;
   },
   'POST /api/settings': async (req) => {
     const { firecrawlKey } = await body(req), key = String(firecrawlKey ?? '').trim();

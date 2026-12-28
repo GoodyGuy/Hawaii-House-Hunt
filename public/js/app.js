@@ -3,10 +3,12 @@ import { $, $$, api, toast, esc } from './util.js';
 import { homesPage, openHome, compareTray } from './homes.js';
 import { areasPage, areaPage, officePage, livingPage } from './guides.js';
 import { savedPage } from './saved.js';
+import { markOf } from './marks.js';
 
 export const S = { data: null, compare: new Set() };
 export const homeById = (id) => S.data.homes.find((h) => h.id === id);
-export const mark = (id) => S.data.saved[id] || {};
+export const mark = (id) => markOf(S.data, id);
+export const visible = (h) => !h.gone && !mark(h.id).hidden;
 
 export async function saveMark(id, change) {
   const kept = await api('saved', { id, ...change });

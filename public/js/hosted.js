@@ -1,9 +1,9 @@
 // The GitHub copy of the site has no program behind it, so this file stands in for one.
 // Listings come from state.json, saved homes stay in this browser, and Refresh starts a job on GitHub.
 import { $, link, recall, remember, repo } from './util.js';
+import { markOf, applyMark } from './marks.js';
 
 const API = `https://api.github.com/repos/${repo}`, FLOW = `${API}/actions/workflows/refresh.yml`;
-const STAGES = ['', 'contacted', 'viewing', 'applied', 'passed'];
 const rest = (ms) => new Promise((r) => setTimeout(r, ms));
 export const token = () => recall('github-token', '');
 export const setToken = (t) => (t ? remember('github-token', t) : localStorage.removeItem('github-token'));
@@ -22,7 +22,7 @@ async function github(url, body) {
   return res.json().catch(() => ({}));
 }
 
-let shownAt = null, run = null;
+let shownAt = null, run = null, picks = null;
 const newest = async () => (await github(`${FLOW}/runs?event=workflow_dispatch&per_page=1`)).workflow_runs?.[0]?.id || 0;
 async function start() {
   const before = await newest(), made = await github(`${FLOW}/dispatches`, { ref: 'main' });
@@ -47,14 +47,10 @@ async function progress() {
   return { running: true, step: 'Publishing the new list', sources: [] };
 }
 
-function save({ id, ...change }) {
-  const all = recall('saved', {}), now = { ...all[id] };
-  for (const k of ['favorite', 'hidden']) if (k in change) now[k] = !!change[k];
-  if ('notes' in change) now.notes = String(change.notes).slice(0, 5000);
-  if ('stage' in change) now.stage = STAGES.includes(change.stage) ? change.stage : '';
-  if (now.favorite || now.hidden || now.notes || now.stage) all[id] = now; else delete all[id];
+function save(change) {
+  const all = recall('saved', {}), kept = applyMark(picks, all, change);
   try { localStorage.setItem('saved', JSON.stringify(all)); } catch { throw new Error('This browser is not letting the site save. Private windows often block it.'); }
-  return all[id] || {};
+  return kept;
 }
 
 export async function hosted(path, body) {
@@ -62,8 +58,8 @@ export async function hosted(path, body) {
   if (path === 'refresh') return body ? start() : progress();
   if (path !== 'state') throw new Error('That only works on the PC version.');
   const s = await latest(), saved = recall('saved', {});
-  shownAt = s.refreshedAt;
-  return { ...s, saved, homes: s.homes.filter((h) => !h.gone || saved[h.id]?.favorite) };
+  shownAt = s.refreshedAt; picks = s.picks;
+  return { ...s, saved, homes: s.homes.filter((h) => !h.gone || markOf({ picks, saved }, h.id).favorite) };
 }
 
 // Asked once in each browser, the first time Refresh is pressed.

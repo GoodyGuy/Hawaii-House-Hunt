@@ -1,6 +1,6 @@
 // Area guides, the office and commute page, and island-wide living information.
 import { $, esc, link, cap, span, placeLinks, streetView, mapFor, route, credit } from './util.js';
-import { S } from './app.js';
+import { S, mark, visible } from './app.js';
 import { card, cardClick, OFFICE } from './homes.js';
 import { baseMap, officePin, homePins, placePins, fit } from './map.js';
 
@@ -8,7 +8,7 @@ const ORDER = ['kailua', 'kaneohe', 'kahala-diamond-head', 'hawaii-kai', 'waikik
 const banner = (key, alt, h1, text, extra = '') => `<section class="hero low"><img src="${esc(S.data.photos[key]?.src || 'photos/hero.jpg')}" alt="${esc(alt)}"><div class="sign"><h1>${h1}</h1><p>${text}</p>${extra}</div>${credit(S.data.photos[key])}</section>`;
 const list = (a) => `<ul class="plain-list">${(a || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
 const anchors = (slug) => S.data.commute.anchors.filter((a) => a.area === slug);
-const homesIn = (slug) => S.data.homes.filter((h) => h.area === slug && !h.gone).sort((a, b) => b.rank.score - a.rank.score);
+const homesIn = (slug) => S.data.homes.filter((h) => h.area === slug && visible(h)).sort((a, b) => b.rank.score - a.rank.score);
 
 export function areasPage(main) {
   main.onclick = null;
@@ -56,7 +56,7 @@ export function areaPage(main, slug) {
   $('.jump', main).onclick = (e) => { const k = e.target.dataset.to; if (k) document.getElementById(k)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
   const map = baseMap($('#map')), sea = [...g.beaches || [], ...g.surfSpots || [], ...g.fishing || []], food = [...g.restaurants || [], ...g.coffee || [], ...g.groceries || [], ...g.essentials || []];
   placePins(map, sea, 'k-sea'); placePins(map, g.hikes || [], 'k-land'); placePins(map, food, 'k-food');
-  homePins(map, homes, (id) => { location.hash = `home/${encodeURIComponent(id)}`; });
+  homePins(map, homes, (id) => { location.hash = `home/${encodeURIComponent(id)}`; }, (h) => mark(h.id).favorite);
   fit(map, [...sea, ...food], 20);
 }
 

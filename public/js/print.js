@@ -1,7 +1,7 @@
 // The page that becomes the PDF: a summary table, then one home per sheet.
 import { esc, link, money, day, span, walk, streetView, repo } from './util.js';
 import { S, homeById, mark } from './app.js';
-import { title, size, kind, moveIn, parkingText, petText, STAGE } from './homes.js';
+import { title, size, kind, moveIn, parkingText, petText, concerns, STAGE } from './homes.js';
 
 export async function printPage() {
   const q = new URLSearchParams(location.search), notes = q.get('notes') === '1', homes = JSON.parse(q.get('ids') || '[]').map(homeById).filter(Boolean);
@@ -11,6 +11,7 @@ export async function printPage() {
     ${homes.map((h) => { const m = mark(h.id), row = (k, v) => (v ? `<div><dt>${k}</dt><dd>${v}</dd></div>` : ''); return `<section class="sheet"><div class="shots-${Math.min(4, Math.max(1, h.photos.length))}">${h.photos.slice(0, 4).map((p) => `<img src="${esc(p)}" alt="" referrerpolicy="no-referrer">`).join('')}</div>
       <div class="head"><div><h2>${esc(title(h))}</h2><p>${esc(h.place)}, HI ${esc(h.zip)}</p></div><p class="price">${money(h.rent)} <span>a month</span></p></div>
       <p>${kind(h)}, ${size(h)}${h.renovated ? ', renovated' : ''}</p>${h.gone ? `<p class="alert">Taken down around ${day(h.gone)}.</p>` : ''}
+      ${concerns(h).map(([, x]) => `<p class="alert">${esc(x)}</p>`).join('')}
       <dl class="table">${row('Beach', h.approx ? 'Address hidden' : `${walk(h.walk?.beach)}, ${esc(h.walk?.beach?.name || '')}`)}${h.approx ? '' : row('Coffee', walk(h.walk?.cafe))}${h.approx ? '' : row('Groceries', walk(h.walk?.grocery))}${row('To the office, 7 AM', span(h.drive?.morning))}${row('Home, 4:45 PM', span(h.drive?.evening))}${row('Move-in', moveIn(h))}${row('Lease', esc(h.lease.note))}${row('Parking', parkingText(h))}${row('Pets', esc(petText(h)))}</dl>
       <p class="links">${h.links.map((l) => link(l.url, `See the listing on ${esc(l.name)}`)).join('')}${h.approx ? '' : link(streetView(h.lat, h.lon), 'Open in Street View')}</p>
       ${notes && (m.notes || m.stage) ? `<div class="note"><b>${STAGE[m.stage || '']}</b><br>${esc(m.notes || '')}</div>` : ''}

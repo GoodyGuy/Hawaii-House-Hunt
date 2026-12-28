@@ -10,9 +10,19 @@ To scan right away, press **Refresh listings** on the site. The first time, it a
 
 You can also open **Actions**, choose **Refresh listings and publish** and press **Run workflow**.
 
+## What it reads
+
+HiCentral (Honolulu Board of REALTORS), 49 local property managers, Corporate Housing by Owner and, with a key, Zillow. Sites that do not allow programs are linked at the bottom of the Homes page instead.
+
+A home is added when it has 3 or more bedrooms, 2 or more full baths, more than 1,000 sq ft, a rent up to $7,000, furniture included, parking, and a lease that is not short stays only. The rules are at the top of `lib/refresh.mjs`.
+
+## Favorites
+
+`data/picks.json` holds the homes chosen as favorites and the ones passed on. They are the starting point on every device. Pressing a heart or passing on a home changes it in that browser only. Favorites stay on the site even when their ad breaks a rule, with a red label that says why.
+
 ## Keep Zillow up to date
 
-Add a repository secret named `FIRECRAWL_API_KEY` under **Settings, Secrets and variables, Actions**. Each scan then uses about 10 Firecrawl credits, so the daily scan uses about 300 a month. Without it, the Zillow homes stay as they were last read.
+Add a repository secret named `FIRECRAWL_API_KEY` under **Settings, Secrets and variables, Actions**. Each scan then uses about 10 Firecrawl credits, plus 5 for each new home and about 25 once a week for homes found by keyword. That comes to roughly 400 to 500 a month. Without it, the Zillow homes stay as they were last read.
 
 ## Run it on your own PC
 

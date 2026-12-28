@@ -2,20 +2,22 @@
 import { esc, money, calm } from './util.js';
 const { L } = window;
 const pin = (html, cls) => L.divIcon({ html, className: `pin ${cls}`, iconSize: null });
-const WIDE = 62, TALL = 30, SPLIT_ZOOM = 15; // a price label is about this many pixels, and labels stop grouping from this zoom
+const WIDE = 70, TALL = 30, SPLIT_ZOOM = 15; // a price label is about this many pixels, and labels stop grouping from this zoom
 
 export function baseMap(el, view = [21.44, -157.98], zoom = 10) {
   const map = L.map(el, { scrollWheelZoom: true, zoomControl: true, zoomSnap: 0.5 }).setView(view, zoom);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
   return map;
 }
+// Leaflet finishes a zoom on a timer, which fails if the map is gone by then.
+export function endMap(map) { if (map) { map._animatingZoom = false; map.remove(); } }
 export function officePin(map, office) {
   return L.marker([office.lat, office.lon], { icon: pin('Office', 'pin-office'), zIndexOffset: 900, keyboard: false }).bindTooltip('1755 Nuʻuanu Avenue').addTo(map);
 }
 // Prices that would cover each other become one "5 homes" pin. Clicking it zooms in.
 // Homes whose address is hidden share a ZIP code centre, so they are fanned out a little to stay clickable.
-// The home in focus always keeps its own gold pin, whatever the zoom.
-export function homePins(map, homes, onOpen, focus = null) {
+// The home in focus always keeps its own gold pin, whatever the zoom. Favorites carry a heart.
+export function homePins(map, homes, onOpen, liked, focus = null) {
   const layer = L.layerGroup().addTo(map), marks = new Map(), seen = {};
   const spots = homes.filter((h) => h.lat).map((h) => {
     const k = `${h.lat.toFixed(4)},${h.lon.toFixed(4)}`, n = (seen[k] = (seen[k] || 0) + 1) - 1, a = n * 2.4, r = n ? 0.0016 * Math.sqrt(n) : 0;
@@ -32,7 +34,7 @@ export function homePins(map, homes, onOpen, focus = null) {
       const { h, at } = list[0], many = list.length > 1;
       const m = many
         ? L.marker(at, { icon: pin(`${list.length} homes`, 'pin-home pin-many'), alt: `${list.length} homes, zoom in` })
-        : L.marker(at, { icon: pin(money(h.rent), `pin-home${h.approx ? ' pin-rough' : ''}${solo ? ' lit here' : ''}`), zIndexOffset: solo ? 1000 : 0, title: `${h.line1 || 'Address on request'}, ${h.place}`, alt: `${money(h.rent)} home` });
+        : L.marker(at, { icon: pin(money(h.rent), `pin-home${h.approx ? ' pin-rough' : ''}${liked(h) ? ' pin-fav' : ''}${solo ? ' lit here' : ''}`), zIndexOffset: solo ? 1000 : 0, title: `${h.line1 || 'Address on request'}, ${h.place}`, alt: `${money(h.rent)} home${liked(h) ? ', a favorite' : ''}` });
       m.on('click', () => { if (many) map.fitBounds(list.map((s) => s.at), { padding: [50, 50], maxZoom: 16 }); else onOpen(h.id); }).addTo(layer);
       for (const s of list) marks.set(s.h.id, m);
     }
