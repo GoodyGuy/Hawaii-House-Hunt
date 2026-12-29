@@ -1,0 +1,108 @@
+{
+  "about": "What it costs to furnish a home on Oahu. public/js/cost.js turns these into the monthly figures on the site. Shop prices were read on December 28, 2026. 'guess' marks a price nobody published.",
+  "checked": "2026-12-28",
+  "months": 24,
+  "tax": 0.04712,
+  "resale": 0.2,
+  "midPriced": 2,
+  "partly": 0.5,
+  "rent": {
+    "living": { "low": 205, "high": 500 },
+    "bedroom": { "low": 150, "high": 500 },
+    "kitchen": 65,
+    "bath": 35,
+    "bed": 100,
+    "waresOnce": 800,
+    "deliveryOnce": 285
+  },
+  "buy": {
+    "living": [
+      { "name": "Sofa", "price": 1589.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/frankie-sofa/1178313023" },
+      { "name": "Accent chair", "price": 394, "at": "HomeWorld", "url": "https://www.homeworld.com/item/dolce-accent-chair/1091221502" },
+      { "name": "Coffee table", "price": 379.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/urban-icon-round-castered-cocktail-table/443742133" },
+      { "name": "End table", "price": 199.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/noraluna-round-end-table/1801692831" },
+      { "name": "TV stand", "price": 379.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/essence-two-drawer-tv-console/440421218" },
+      { "name": "50-inch TV", "price": 178, "at": "Walmart", "url": "https://walmart.com/shop/savings/electronics/tvs" },
+      { "name": "Rug, 5 by 7 feet", "price": 179.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/brentward-5-x-7-medium-rug/284696418" },
+      { "name": "Floor lamp", "price": 159.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/haigwood-metal-floor-lamp/173206563" },
+      { "name": "Dining table and 4 chairs", "price": 599.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/fraddoni-5-piece-dining-set/1329770219", "most": 3 },
+      { "name": "Dining table, 4 chairs and a bench", "price": 839.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/gesthaven-6-piece-dining-set/499486804", "least": 4 }
+    ],
+    "main": [
+      { "name": "Queen bedroom set, 4 pieces", "price": 1099.99, "at": "Honolulu Discount Furniture", "url": "https://honoluludiscountfurniture.com/products/queen-bedroom-4pc-set-1" },
+      { "name": "Queen mattress, 12-inch firm", "price": 599.99, "at": "Honolulu Discount Furniture", "url": "https://honoluludiscountfurniture.com/products/12-mattress-firm" },
+      { "name": "Second nightstand", "price": 149.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/socalle-nightstand/597058600" },
+      { "name": "Two table lamps", "price": 159.98, "at": "HomeWorld", "url": "https://www.homeworld.com/item/haigwood-metal-table-lamp/1078208121" }
+    ],
+    "others": [
+      { "name": "Queen bed", "price": 659.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/holloway-queen-panel-bed/1115950026" },
+      { "name": "Queen mattress, 12-inch firm", "price": 599.99, "at": "Honolulu Discount Furniture", "url": "https://honoluludiscountfurniture.com/products/12-mattress-firm" },
+      { "name": "Four-drawer chest", "price": 299.99, "at": "Honolulu Discount Furniture", "url": "https://honoluludiscountfurniture.com/products/natural-and-white-4-drawer-chest" },
+      { "name": "Nightstand", "price": 149.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/socalle-nightstand/597058600" },
+      { "name": "Table lamp", "price": 79.99, "at": "HomeWorld", "url": "https://www.homeworld.com/item/haigwood-metal-table-lamp/1078208121" }
+    ],
+    "delivery": 169
+  },
+  "wares": [
+    { "id": "kitchen", "title": "Kitchen and table", "per": "home", "items": [
+      { "name": "Plates, bowls and mugs for 8", "price": 60, "at": "Walmart", "url": "https://www.walmart.com/ip/820580706" },
+      { "name": "Glasses, 16 pieces", "price": 25, "at": "Walmart" },
+      { "name": "Forks, knives and spoons for 8", "price": 27, "at": "Walmart" },
+      { "name": "Pots, pans and utensils, 52 pieces", "price": 54, "at": "Walmart" },
+      { "name": "Kitchen knives, cutting boards, baking trays, mixing bowls and food containers", "price": 70, "guess": true },
+      { "name": "Coffee maker, toaster and kettle", "price": 115, "guess": true }
+    ] },
+    { "id": "bed", "title": "Bedding", "per": "bed", "items": [
+      { "name": "Queen sheet set", "price": 20, "at": "Target", "url": "https://www.target.com/p/room-essentials-microfiber-sheet-set/-/A-13575318" },
+      { "name": "Queen comforter set", "price": 50, "at": "Target", "url": "https://www.target.com/p/-/A-89195883" },
+      { "name": "Four pillows and a mattress protector", "price": 65, "guess": true }
+    ] },
+    { "id": "bath", "title": "Bathroom", "per": "bath", "items": [
+      { "name": "Two sets of towels, a bath mat, a shower curtain and a bin", "price": 80, "guess": true }
+    ] },
+    { "id": "home", "title": "Cleaning and laundry", "per": "home", "items": [
+      { "name": "Vacuum, broom, mop and bucket", "price": 150, "guess": true },
+      { "name": "Iron and board, laundry baskets, hangers, trash cans and light bulbs", "price": 100, "guess": true }
+    ] }
+  ],
+  "rentals": [
+    { "name": "Jack Tyrrell & Company", "address": "410 Atkinson Drive, Suite 1F6, Honolulu, HI 96814", "phone": "(808) 532-3330", "lat": 21.29045, "lon": -157.83951, "tag": "Publishes its prices",
+      "text": "Rents whole-home furniture on Oʻahu. It quotes $1,000 a month for a 1-bedroom and $1,500 for a 2-bedroom, with a 6-month minimum. Kitchen basics, bedding and bath items are one payment of $800. It has no price for 3 bedrooms or more, so ask for a 24-month quote.", "source": "https://www.wardvillagerentalshawaii.com/services/furniture-rental", "asOf": "Read December 28, 2026" },
+    { "name": "Rent-A-Center", "tag": "Rent to own",
+      "text": "Rents by the piece, with delivery and set-up included. It has several stores on the island. Prices are not online. Rent to own costs more than the shop price if you keep a piece to the end, so it suits one or two items.", "source": "https://locations.rentacenter.com/hawaii/honolulu/furniture/", "asOf": "Read December 28, 2026" },
+    { "name": "Oasis Staging + Design", "phone": "(808) 638-2489", "tag": "For a gap of a month or two",
+      "text": "Furnishes empty homes that are for sale. It starts at $2,450 plus tax for two months, about $1,225 a month, so it is a fallback while you wait for furniture. Ask if they will do it for someone living there.", "source": "https://www.oasisstaginghawaii.com/vacant-staging", "asOf": "Read December 28, 2026" }
+  ],
+  "packages": [
+    { "name": "Wabi Sabi Hawaii", "address": "Ala Moana Center, 1450 Ala Moana Boulevard, Honolulu, HI 96814", "phone": "(808) 475-5195", "lat": 21.29147, "lon": -157.84378, "tag": "Everything in one order",
+      "text": "Sells whole-home packages with delivery and set-up. Examples run from $10,000 for a 1-bedroom and $15,000 for a 2-bedroom up to $32,000. A turnkey version adds bedding, plates and glasses. Some take 3 to 4 months, so an April move means ordering by early January.", "source": "https://www.wabisabi-hawaii.com/pages/furniture-packages", "asOf": "Read December 28, 2026" },
+    { "name": "INspiration Interiors", "address": "1250 Kapiʻolani Boulevard, Honolulu, HI 96814", "phone": "(808) 956-1250", "lat": 21.29518, "lon": -157.84698, "tag": "Everything in one order",
+      "text": "Sells furniture packages for whole homes, with a second store in Kapolei. It does not publish package prices, so ask for a quote for your number of bedrooms.", "source": "https://www.inspirationinteriors.com/furniture-packages", "asOf": "Read December 28, 2026" }
+  ],
+  "stores": [
+    { "name": "apt. by HomeWorld", "address": "455 Ward Avenue, Honolulu, HI 96814", "phone": "(808) 791-3300", "lat": 21.29728, "lon": -157.8545, "tag": "Most prices here come from it",
+      "text": "HomeWorld's budget line. Other stores are on Beretania Street, in Salt Lake, Pearlridge and Kapolei. Home delivery on Oʻahu is a flat $169, with assembly and the packaging taken away. Items in stock usually arrive in 3 to 7 days.", "source": "https://www.homeworld.com/apt", "asOf": "Read December 28, 2026, during a sale" },
+    { "name": "HomeWorld Outlet", "address": "98-107 Kamehameha Highway, Aiea, HI 96701", "phone": "(808) 488-1065", "lat": 21.37874, "lon": -157.93652, "tag": "Clearance pieces",
+      "text": "Shares its address with the Pearlridge store. Look here first for a sofa or a dining set.", "source": "https://www.homeworld.com/locations/", "asOf": "Read December 28, 2026" },
+    { "name": "Honolulu Discount Furniture", "tag": "Lowest bedroom prices",
+      "text": "Four-piece queen bedroom sets from $1,099.99 and queen mattresses from $599.99. Delivers on Oʻahu to the door, or inside with set-up.", "source": "https://honoluludiscountfurniture.com", "asOf": "Read December 28, 2026" },
+    { "name": "Valyou Hawaii", "address": "Ka Makana Aliʻi, 91-5431 Kapolei Parkway, Kapolei, HI 96707", "lat": 21.33353, "lon": -158.05209, "tag": "Good on the west side",
+      "text": "Sofas from $999, sectionals from $979 and nightstands from $199. Delivery to the curb anywhere on Oʻahu is $49.95.", "source": "https://valyouhawaii.com", "asOf": "Read December 28, 2026" },
+    { "name": "Costco", "address": "525 Alakawa Street, Honolulu, HI 96817", "lat": 21.31863, "lon": -157.87124, "tag": "Members only",
+      "text": "Large furniture ordered online comes by ship from California in about 2 weeks, then you book the delivery. Other warehouses are in Hawaiʻi Kai, Waipahu and Kapolei.", "source": "https://customerservice.costco.com/app/answers/answer_view/a_id/1013337/", "asOf": "Read December 28, 2026" },
+    { "name": "Walmart and Target", "address": "Walmart, 700 Keeaumoku Street, Honolulu, HI 96814", "lat": 21.29485, "lon": -157.8432, "tag": "Plates, pots and linens",
+      "text": "The cheapest places for everything in the plates and linens list. Target is a short walk away in Ala Moana Center.", "source": "https://www.walmart.com/store/3478-honolulu-hi/furniture", "asOf": "Read December 28, 2026" }
+  ],
+  "used": [
+    { "name": "Facebook Marketplace, Honolulu", "text": "People leave the island all the time and sell whole rooms. A full bed frame with drawers was listed at $180 and a TV stand at $475. See a piece before you pay for it.", "source": "https://www.facebook.com/marketplace/honolulu/furniture/", "asOf": "Seen December 28, 2026" },
+    { "name": "Goodwill, Beretania", "address": "1075 South Beretania Street, Honolulu, HI 96814", "lat": 21.30212, "lon": -157.84605, "text": "Tables, chairs, lamps, plates and pots. There are more stores around the island." },
+    { "name": "Savers, South King Street", "address": "2220 South King Street, Honolulu, HI 96826", "lat": 21.29432, "lon": -157.82688, "text": "Mostly kitchen items, linens and small furniture." }
+  ],
+  "sources": [
+    { "title": "Oʻahu furniture rental prices, Jack Tyrrell & Company", "url": "https://www.wardvillagerentalshawaii.com/services/furniture-rental" },
+    { "title": "Mainland rental price sheet, CORT, 2022", "url": "https://irp.cdn-website.com/16b9e2ca/files/uploaded/Cort%20Furniture%20-%20Pricing%20Packages.pdf" },
+    { "title": "HomeWorld delivery prices", "url": "https://www.homeworld.com/delivery/" },
+    { "title": "Tax that shops may add on Oʻahu, 4.712%", "url": "https://files.hawaii.gov/tax/news/announce/ann23-05.pdf" },
+    { "title": "What IKEA delivers to Hawaiʻi", "url": "https://www.ikea.com/us/en/customer-service/services/delivery/" }
+  ]
+}

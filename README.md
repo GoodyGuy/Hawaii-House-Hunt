@@ -1,6 +1,6 @@
 # Oʻahu house hunt
 
-Homes for rent on Oʻahu that come furnished or may do, with a map, drive times, area guides, beaches, hikes and Street View links.
+Homes for rent on Oʻahu, furnished or not, each with one monthly price that includes an estimate for furniture. There is also a furniture guide, a map, drive times, area guides, beaches, hikes and Street View links.
 
 ## Refresh the listings
 
@@ -14,14 +14,21 @@ HiCentral (Honolulu Board of REALTORS), 49 local property managers, Corporate Ho
 
 A home is added when it has 3 or more bedrooms, 2 or more full baths, more than 1,000 sq ft, a rent up to $7,000, parking, and a lease that is not short stays only. The rules are at the top of `lib/refresh.mjs`.
 
-Homes listed as unfurnished stay out. Many ads do not say either way, so those are added and marked:
+## Furniture in the price
 
-- **Furnished**: the ad says so.
-- **Looks furnished**: the ad does not say, and its photos show furnished rooms.
-- **Some furniture**: the photos show a few pieces.
-- **Ask if furnished**: neither the ad nor the photos settle it. New homes start here.
+Every price is the rent plus what furniture is likely to cost a month:
 
-A program cannot judge photos, so the answers are kept by hand in `data/looks.json`. Adding a home's number to `empty` there takes it off the site.
+| Label | What it means | What is added |
+|---|---|---|
+| Furnished | The ad says so | Nothing |
+| Looks furnished | The ad does not say, and its photos show furnished rooms | Nothing |
+| Some furniture | The photos show a few pieces | Half the estimate |
+| Unfurnished | The ad says so, or its photos show empty rooms | The full estimate |
+| Ask if furnished | Neither settles it. New homes start here | The full estimate |
+
+The estimate depends on the number of bedrooms and on the plan picked on the Furniture page: rent everything, buy everything, or a mix chosen room by room. Plates, pots, bedding, towels, delivery and tax are counted. Prices, shops and rental companies are in `data/furniture.json`, and the sums are in `public/js/cost.js`. They are estimates, so get a quote before you decide.
+
+A program cannot judge photos, so those answers are kept by hand in `data/looks.json`. Adding a home's number to `out` there, with a reason, takes it off the site.
 
 ## Favorites
 
@@ -29,7 +36,7 @@ A program cannot judge photos, so the answers are kept by hand in `data/looks.js
 
 ## Keep Zillow up to date
 
-Add a repository secret named `FIRECRAWL_API_KEY` under **Settings, Secrets and variables, Actions**. Each scan then uses about 10 Firecrawl credits, plus 5 for each new home and about 120 every two weeks for the homes found by hand. Without it, the Zillow homes stay as they were last read.
+Add a repository secret named `FIRECRAWL_API_KEY` under **Settings, Secrets and variables, Actions**. Each scan then uses about 50 Firecrawl credits, plus 5 for each new home it opens, up to 12 homes at a time. Homes it has not opened yet show only what the search results say, and their details say so. Without it, the Zillow homes stay as they were last read.
 
 ## Run it on your own PC
 
@@ -41,7 +48,7 @@ Install [Node.js](https://nodejs.org) 24 or newer and double-click `Start.bat`. 
 |---|---|
 | `public` | The page |
 | `lib` | Reads the listing sites, ranks homes and works out walks and drives |
-| `data` | Area guides, places and drive times |
+| `data` | Area guides, places, drive times and furniture prices |
 | `site-data` | Listings shown on the hosted site |
 | `tools` | The refresh and build steps GitHub runs |
 

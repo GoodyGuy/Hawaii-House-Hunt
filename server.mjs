@@ -47,7 +47,7 @@ const routes = {
     const b = await body(req);
     const ids = (Array.isArray(b.ids) ? b.ids : []).filter((x) => typeof x === 'string').slice(0, 40);
     if (!ids.length) throw Object.assign(new Error('Choose at least one home first'), { code: 400 });
-    const q = new URLSearchParams({ print: '1', notes: b.notes ? '1' : '0', ids: JSON.stringify(ids) });
+    const q = new URLSearchParams({ print: '1', notes: b.notes ? '1' : '0', ids: JSON.stringify(ids), plan: JSON.stringify(b.plan ?? null).slice(0, 200) });
     const file = await savePdf(`http://${HOST}:${PORT}/?${q}`, `Oahu homes ${new Date().toLocaleDateString('en-CA')}`);
     return { name: path.basename(file), url: `/pdf/${encodeURIComponent(path.basename(file))}`, folder: FOLDER };
   },

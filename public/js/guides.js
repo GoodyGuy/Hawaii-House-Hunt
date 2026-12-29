@@ -5,7 +5,7 @@ import { card, cardClick, OFFICE } from './homes.js';
 import { baseMap, officePin, homePins, placePins, fit } from './map.js';
 
 const ORDER = ['kailua', 'kaneohe', 'kahala-diamond-head', 'hawaii-kai', 'waikiki-kakaako', 'nuuanu-manoa', 'kapolei-ewa', 'north-shore', 'waianae'];
-const banner = (key, alt, h1, text, extra = '') => `<section class="hero low"><img src="${esc(S.data.photos[key]?.src || 'photos/hero.jpg')}" alt="${esc(alt)}"><div class="sign"><h1>${h1}</h1><p>${text}</p>${extra}</div>${credit(S.data.photos[key])}</section>`;
+export const banner = (key, alt, h1, text, extra = '') => `<section class="hero low"><img src="${esc(S.data.photos[key]?.src || 'photos/hero.jpg')}" alt="${esc(alt)}"><div class="sign"><h1>${h1}</h1><p>${text}</p>${extra}</div>${credit(S.data.photos[key])}</section>`;
 const list = (a) => `<ul class="plain-list">${(a || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
 const anchors = (slug) => S.data.commute.anchors.filter((a) => a.area === slug);
 const homesIn = (slug) => S.data.homes.filter((h) => h.area === slug && visible(h)).sort((a, b) => b.rank.score - a.rank.score);

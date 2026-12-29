@@ -1,5 +1,6 @@
 // Leaflet maps. Pins are plain HTML so prices stay readable at any zoom.
 import { esc, money, calm } from './util.js';
+import { cost } from './price.js';
 const { L } = window;
 const pin = (html, cls) => L.divIcon({ html, className: `pin ${cls}`, iconSize: null });
 const WIDE = 70, TALL = 30, SPLIT_ZOOM = 15; // a price label is about this many pixels, and labels stop grouping from this zoom
@@ -23,6 +24,7 @@ export function homePins(map, homes, onOpen, liked, focus = null) {
     const k = `${h.lat.toFixed(4)},${h.lon.toFixed(4)}`, n = (seen[k] = (seen[k] || 0) + 1) - 1, a = n * 2.4, r = n ? 0.0016 * Math.sqrt(n) : 0;
     return { h, at: [h.lat + r * Math.sin(a), h.lon + r * Math.cos(a)] };
   });
+  const price = (h) => money(cost(h).total); // rent plus furniture
   const draw = () => {
     layer.clearLayers(); marks.clear();
     const groups = [];
@@ -34,7 +36,7 @@ export function homePins(map, homes, onOpen, liked, focus = null) {
       const { h, at } = list[0], many = list.length > 1;
       const m = many
         ? L.marker(at, { icon: pin(`${list.length} homes`, 'pin-home pin-many'), alt: `${list.length} homes, zoom in` })
-        : L.marker(at, { icon: pin(money(h.rent), `pin-home${h.approx ? ' pin-rough' : ''}${liked(h) ? ' pin-fav' : ''}${solo ? ' lit here' : ''}`), zIndexOffset: solo ? 1000 : 0, title: `${h.line1 || 'Address on request'}, ${h.place}`, alt: `${money(h.rent)} home${liked(h) ? ', a favorite' : ''}` });
+        : L.marker(at, { icon: pin(price(h), `pin-home${h.approx ? ' pin-rough' : ''}${liked(h) ? ' pin-fav' : ''}${solo ? ' lit here' : ''}`), zIndexOffset: solo ? 1000 : 0, title: `${h.line1 || 'Address on request'}, ${h.place}`, alt: `${price(h)} home${liked(h) ? ', a favorite' : ''}` });
       m.on('click', () => { if (many) map.fitBounds(list.map((s) => s.at), { padding: [50, 50], maxZoom: 16 }); else onOpen(h.id); }).addTo(layer);
       for (const s of list) marks.set(s.h.id, m);
     }
@@ -42,6 +44,7 @@ export function homePins(map, homes, onOpen, liked, focus = null) {
   map.on('zoomend', draw);
   draw();
   return {
+    redraw: draw,
     clear: () => { map.off('zoomend', draw); map.removeLayer(layer); },
     focus: (id) => { focus = id; draw(); return spots.find((s) => s.h.id === id)?.at; },
     light: (id, on) => { if (id === focus) return; const m = marks.get(id); m?.getElement()?.classList.toggle('lit', on); m?.setZIndexOffset(on ? 1000 : 0); },

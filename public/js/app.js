@@ -2,6 +2,7 @@
 import { $, $$, api, toast, esc } from './util.js';
 import { homesPage, openHome, compareTray } from './homes.js';
 import { areasPage, areaPage, officePage, livingPage } from './guides.js';
+import { furniturePage } from './furniture.js';
 import { savedPage } from './saved.js';
 import { markOf } from './marks.js';
 
@@ -34,7 +35,7 @@ export function show(keep) {
   const same = current === hash; current = hash;
   const main = $('#main'), y = scrollY;
   setTab(page === 'area' ? 'areas' : page);
-  ({ homes: homesPage, areas: areasPage, area: areaPage, office: officePage, living: livingPage, saved: savedPage }[page] || homesPage)(main, arg);
+  ({ homes: homesPage, areas: areasPage, area: areaPage, office: officePage, living: livingPage, furniture: furniturePage, saved: savedPage }[page] || homesPage)(main, arg);
   if (keep || same) scrollTo(0, y); else scrollTo(0, 0);
   compareTray();
 }
