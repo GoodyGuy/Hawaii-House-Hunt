@@ -1,9 +1,7 @@
 name: Refresh listings and publish
-# Scans for new listings every morning, and whenever the Refresh button on the site is pressed.
+# Scans for new listings only when the Refresh button on the site or Run workflow is pressed. Nothing runs on a schedule.
 # A code change only publishes the site again, without a scan.
 on:
-  schedule:
-    - cron: '17 16 * * *' # 6:17 AM in Hawaii
   workflow_dispatch:
   push:
     branches: [main]

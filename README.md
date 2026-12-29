@@ -4,9 +4,7 @@ Homes for rent on Oʻahu that come furnished or may do, with a map, drive times,
 
 ## Refresh the listings
 
-The site scans for new homes by itself every morning at about 6:15 in Hawaiʻi and adds each one with its price, size, photos, map position, walks and drive times. New homes keep a **New** badge for a week.
-
-To scan right away, press **Refresh listings** on the site. The first time, it asks for a GitHub token so it knows you own this repository. The scan runs on GitHub and takes about a minute.
+Nothing runs on a schedule. To scan for new homes, press **Refresh listings** on the site. Each one is added with its price, size, photos, map position, walks and drive times, and keeps a **New** badge for a week. The first time, it asks for a GitHub token so it knows you own this repository. The scan runs on GitHub and takes about a minute.
 
 You can also open **Actions**, choose **Refresh listings and publish** and press **Run workflow**.
 
@@ -31,7 +29,7 @@ A program cannot judge photos, so the answers are kept by hand in `data/looks.js
 
 ## Keep Zillow up to date
 
-Add a repository secret named `FIRECRAWL_API_KEY` under **Settings, Secrets and variables, Actions**. Each scan then uses about 10 Firecrawl credits, plus 5 for each new home and about 120 every two weeks for the homes found by hand. That comes to roughly 600 a month. Without it, the Zillow homes stay as they were last read.
+Add a repository secret named `FIRECRAWL_API_KEY` under **Settings, Secrets and variables, Actions**. Each scan then uses about 10 Firecrawl credits, plus 5 for each new home and about 120 every two weeks for the homes found by hand. Without it, the Zillow homes stay as they were last read.
 
 ## Run it on your own PC
 
