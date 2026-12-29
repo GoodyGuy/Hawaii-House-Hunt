@@ -7,7 +7,7 @@ import { baseMap, endMap, officePin, homePins, goTo, mapButton, fit } from './ma
 const APRIL = ['2027-03-01', '2027-05-01'], TYPE = { house: 'House', townhome: 'Townhome', condo: 'Condo', apartment: 'Apartment' };
 export const OFFICE = '1755 Nuuanu Ave, Honolulu, HI 96817';
 // Every filter and its starting value. A number here means the control gives a number.
-const START = { q: '', fav: false, area: '', rent: 7000, size: 1000, beds: 3, low: 0, baths: 2, type: '', parking: 0, renovated: false, pets: false,
+const START = { q: '', fav: false, area: '', furniture: '', rent: 7000, size: 1000, beds: 3, low: 0, baths: 2, type: '', parking: 0, renovated: false, pets: false,
   beach: 0, cafe: 0, grocery: 0, drive: 0, move: '', from: '', long: false, fresh: false, located: false, hidden: false, sort: 'fav' };
 const MORE = ['low', 'baths', 'type', 'parking', 'renovated', 'pets', 'beach', 'cafe', 'grocery', 'drive', 'move', 'from', 'long', 'fresh', 'located', 'hidden'];
 const F = { ...START, ...recall('filters-2', {}) };
@@ -29,10 +29,22 @@ const arrows = (h, tab) => (h.photos.length > 1 ? arrow(-1, tab) + arrow(1, tab)
 const large = (u) => u.replace(/-p_e\.jpg$/, '-uncropped_scaled_within_1536_1152.jpg'); // Zillow lists a small cropped copy, this is the whole photo
 export const look = (h) => (h.approx ? link(mapFor(`${h.place}, Oahu, HI ${h.zip}`), 'Map of the area') : link(streetView(h.lat, h.lon), 'Street View'));
 
-// What a listing says that does not suit a 2-year furnished stay from April.
+// How sure it is that the furniture stays. For ads that do not say, someone looked at the photos (data/looks.json).
+export function furniture(h) {
+  if (h.furnished === 'yes') return { level: 'stated', tag: ['', 'Furnished'], row: h.furnishedProof };
+  if (h.furnished === 'no') return { level: 'ask', tag: ['warn', 'Unfurnished'], row: 'No', text: 'The listing says it comes without furniture.' };
+  const partly = h.furnished === 'partly', says = partly ? 'The listing says partly furnished, which can mean only a fridge and stove.' : 'The ad does not say if it comes furnished.', row = partly ? 'Listed as partly furnished' : 'Not stated';
+  if (h.look === 'full') return { level: 'seen', tag: ['seen', 'Looks furnished'], row: `${row}. The photos show furnished rooms`, text: `${says} The photos show furnished rooms, but the furniture may belong to the people living there now or be there only for the photos. Ask what stays.` };
+  if (h.look === 'some') return { level: 'ask', tag: ['ask', 'Some furniture'], row: `${row}. The photos show a few pieces`, text: `${says} The photos show a few pieces of furniture and some empty rooms. Ask what stays.` };
+  if (partly) return { level: 'ask', tag: ['warn', 'Partly furnished'], row, text: 'The listing says it is only partly furnished. Ask what stays.' };
+  return { level: 'ask', tag: ['ask', 'Ask if furnished'], row: 'Not stated, ask', text: `${says} ${h.look === 'outside' ? 'It has no photos of the rooms either.' : 'Look through the photos.'} Ask before you count on it.` };
+}
+const FURNITURE = { stated: ['Ad says furnished', ['stated']], seen: ['Ad or photos show it', ['stated', 'seen']], ask: ['Not confirmed yet', ['seen', 'ask']] };
+export const notes = (h) => { const f = furniture(h); return [f.text, h.note].filter(Boolean).map((x) => `<p class="${f.tag[0] === 'warn' && x === f.text ? 'alert' : 'note'}">${esc(x)}</p>`).join(''); };
+
+// What else a listing says that does not suit a 2-year stay from April.
 export const concerns = (h) => [
   h.lease.short && ['Short stays only', `${h.lease.note}. Ask if they would sign for 2 years before you count on it.`],
-  h.furnished === 'partly' && ['Partly furnished', 'The listing says it is only partly furnished. Ask what stays.'],
   h.parking.stalls === 0 && ['No parking', 'The listing says it has no parking.'],
   h.available > APRIL[1] && [`Free from ${day(h.available, { month: 'short', day: 'numeric' })}`, `It is not available until ${day(h.available)}, so you would need somewhere else from April.`],
 ].filter(Boolean);
@@ -44,6 +56,7 @@ function tags(h) {
   if (h.back) t.push(['new', 'Back on the market']);
   if (h.drop) t.push(['drop', `Down ${money(h.drop.from - h.rent)}`]);
   if (h.unchecked && !h.gone && Date.now() - new Date(h.lastSeen) > 3 * 864e5) t.push(['', `Last checked ${day(h.lastSeen, { month: 'short', day: 'numeric' })}`]);
+  t.push(furniture(h).tag);
   for (const [x] of concerns(h)) t.push(['warn', x]);
   if (inApril(h)) t.push(['fit', 'Fits April']);
   if (!h.sqft) t.push(['', 'Ask for the floor area']);
@@ -107,7 +120,7 @@ const onFoot = (h, to, most) => !most || (!h.approx && h.walk?.[to]?.minutes <= 
 const MOVE = { april: ['Fits April 2027', inApril], now: ['Available now', (h) => h.available && h.available <= today()], ask: ['Date not stated', (h) => !h.available] };
 function matches(h) {
   const m = mark(h.id);
-  return !h.gone && (F.hidden || !m.hidden) && (!F.fav || m.favorite) && found(h) && (!F.area || h.area === F.area)
+  return !h.gone && (F.hidden || !m.hidden) && (!F.fav || m.favorite) && found(h) && (!F.area || h.area === F.area) && (!F.furniture || FURNITURE[F.furniture][1].includes(furniture(h).level))
     && h.rent <= F.rent && h.rent >= F.low && (F.size <= START.size || h.sqft >= F.size) && h.beds >= F.beds && h.fullBaths + (h.halfBaths ? 0.5 : 0) >= F.baths
     && (!F.type || h.type === F.type) && h.parking.stalls >= F.parking && (!F.renovated || h.renovated) && (!F.pets || h.pets.allowed)
     && onFoot(h, 'beach', F.beach) && onFoot(h, 'cafe', F.cafe) && onFoot(h, 'grocery', F.grocery) && (!F.drive || h.drive?.morning?.[1] <= F.drive)
@@ -130,15 +143,15 @@ const STATE = { reading: 'Reading', done: 'Checked', partial: 'Partly checked', 
 const sourceRows = (list) => list.map((s) => `<li class="src-${s.state}"><span>${esc(s.name)}</span><b>${s.state === 'done' || s.state === 'partial' ? `${s.fits} ${s.fits === 1 ? 'fits' : 'fit'}, ${s.seen} read` : STATE[s.state]}</b>${s.message ? `<small>${esc(s.message)}</small>` : ''}${s.state === 'partial' ? `<small>${esc(s.notes.join('; '))}</small>` : ''}</li>`).join('');
 
 // On the GitHub copy the key lives in the repository's secrets, never in the page.
-const hostedZillow = (d) => `${d.hasKey ? '<p>The Firecrawl key is stored as a secret on GitHub, so Zillow is checked on every refresh. Each refresh uses about 10 credits, 5 for each new home, and about 25 more once a week.</p>' : `<p>Zillow blocks programs like this one, so it is read through a paid data service called Firecrawl. The Zillow homes here were read once, on December 28, 2026. To keep Zillow up to date, the owner of this site can:</p>
+const hostedZillow = (d) => `${d.hasKey ? '<p>The Firecrawl key is stored as a secret on GitHub, so Zillow is checked on every refresh. Each refresh uses about 10 credits, 5 for each new home, and about 120 more every two weeks for the homes found by hand.</p>' : `<p>Zillow blocks programs like this one, so it is read through a paid data service called Firecrawl. The Zillow homes here were read once, on December 28, 2026. To keep Zillow up to date, the owner of this site can:</p>
   <ol><li>Sign in at ${link('https://www.firecrawl.dev/app/api-keys', 'firecrawl.dev')} and copy the key.</li><li>Add it on ${link(`https://github.com/${repo}/settings/secrets/actions/new`, 'this GitHub page')}. Name it FIRECRAWL_API_KEY and paste the key as the secret.</li><li>Press Refresh listings.</li></ol>`}${token() ? '<p><button type="button" class="plain" data-untoken>Remove the GitHub token from this browser</button></p>' : ''}`;
 function sources(d) {
-  const left = Object.entries(d.left).filter(([k]) => k !== 'elsewhere').map(([k, n]) => `${n} ${({ size: 'are too small', rent: 'cost more than $7,000', 'furnishing not stated': 'do not say if they are furnished', 'floor area': 'are 1,000 sq ft or smaller', 'floor area not stated': 'do not give their floor area', 'not fully furnished': 'are only partly furnished', 'short lease only': 'are short leases only', 'no parking': 'have no parking' })[k] || k}`);
+  const left = Object.entries(d.left).filter(([k]) => k !== 'elsewhere').map(([k, n]) => `${n} ${({ size: 'are too small', rent: 'cost more than $7,000', unfurnished: 'are unfurnished', 'looks empty': 'show empty rooms in their photos', 'floor area': 'are 1,000 sq ft or smaller', 'floor area not stated': 'do not give their floor area', 'not fully furnished': 'are listed as only partly furnished', 'short lease only': 'are short leases only', 'no parking': 'have no parking' })[k] || k}`);
   return `<section class="sources page" id="sources"><h2>Where these homes come from</h2>
-    <div class="two"><div><p>Each refresh reads these sites directly and keeps homes over 1,000 sq ft with 3 or more bedrooms, 2 or more full baths, rent up to $7,000 and furniture included.${repo ? ' The site also does this by itself every morning at about 6:15 in Hawaiʻi. Homes it finds are marked New for a week.' : ''}</p>
+    <div class="two"><div><p>Each refresh reads these sites directly and keeps homes over 1,000 sq ft with 3 or more bedrooms, 2 or more full baths, and rent up to $7,000. Homes listed as unfurnished stay out. When an ad does not say, the home is added and marked, and it comes off once its photos show empty rooms.${repo ? ' The site also does this by itself every morning at about 6:15 in Hawaiʻi. Homes it finds are marked New for a week.' : ''}</p>
       <ul class="src">${sourceRows(d.sources)}</ul>
       ${left.length ? `<p class="soft">Left out last time: ${left.join(', ')}.</p>` : ''}${d.warning ? `<p class="soft">${esc(d.warning)}.</p>` : ''}</div>
-    <div><h3>Zillow</h3>${repo ? hostedZillow(d) : d.hasKey ? '<p>Your Firecrawl key is saved on this PC, so Zillow is checked on every refresh. Each refresh uses about 10 credits, 5 for each new home, and about 25 more once a week.</p>' : `<p>Zillow blocks programs like this one, so it is read through a paid data service called Firecrawl. ${d.homes.some((h) => h.links.some((l) => l.source === 'zillow')) ? 'The Zillow homes here were read once, on December 28, 2026. ' : ''}To keep Zillow up to date:</p>
+    <div><h3>Zillow</h3>${repo ? hostedZillow(d) : d.hasKey ? '<p>Your Firecrawl key is saved on this PC, so Zillow is checked on every refresh. Each refresh uses about 10 credits, 5 for each new home, and about 120 more every two weeks for the homes found by hand.</p>' : `<p>Zillow blocks programs like this one, so it is read through a paid data service called Firecrawl. ${d.homes.some((h) => h.links.some((l) => l.source === 'zillow')) ? 'The Zillow homes here were read once, on December 28, 2026. ' : ''}To keep Zillow up to date:</p>
       <ol><li>Sign in at ${link('https://www.firecrawl.dev/app/api-keys', 'firecrawl.dev')} and copy your key.</li><li>Paste it here. It stays in a file on this PC.</li></ol>`}
       ${repo ? '' : `<form class="key" data-key><label for="fc">Firecrawl key</label><input id="fc" type="password" autocomplete="off" spellcheck="false" placeholder="${d.hasKey ? 'Paste a new key to replace it' : 'fc-'}"><button class="btn">Save key</button>${d.hasKey ? '<button type="button" class="plain" data-forget>Remove key</button>' : ''}</form>`}
       <h3>Sites to check by hand</h3><p>Programs may not read these sites, or cannot. Most links open their Oʻahu rentals. A few open on the front page, so search for Oʻahu there. Some rent by the month only, so ask about a 2-year lease.</p><p class="links wrap">${LINK_ONLY.map(([n, u]) => link(u, n)).join('')}</p></div></div></section>`;
@@ -150,16 +163,17 @@ const WALKS = [[0, 'Any'], ...[5, 10, 15, 30].map((n) => [n, `Up to ${n} min`])]
 let map, pins, all, near; // near is the map inside the details panel
 const openPin = (id) => { location.hash = `home/${encodeURIComponent(id)}`; };
 export function homesPage(main) {
-  const d = S.data, live = d.homes.filter(visible), hearts = live.filter(liked).length, fresh = live.filter((h) => h.isNew).length, old = live.filter((h) => h.unchecked && h.source === 'zillow'), areas = [...new Set(live.map((h) => h.area))].sort((a, b) => areaName(a).localeCompare(areaName(b))), sites = [...new Set(live.flatMap((h) => h.links.map((l) => l.name)))].sort();
+  const d = S.data, live = d.homes.filter(visible), hearts = live.filter(liked).length, fresh = live.filter((h) => h.isNew).length, level = (k) => live.filter((h) => furniture(h).level === k).length, old = live.filter((h) => h.unchecked && h.source === 'zillow'), areas = [...new Set(live.map((h) => h.area))].sort((a, b) => areaName(a).localeCompare(areaName(b))), sites = [...new Set(live.flatMap((h) => h.links.map((l) => l.name)))].sort();
   main.innerHTML = `<section class="hero"><img src="photos/hero.jpg" alt="Lanikai Beach with the Mokulua islands on the horizon">
-      <div class="sign"><h1>${live.length ? `${live.length} furnished homes for rent on Oʻahu` : 'Find a furnished home on Oʻahu'}</h1>
-        <p>${hearts ? `${hearts} ${hearts === 1 ? 'is a favorite' : 'are your favorites'}${fresh ? ` and ${fresh} ${fresh === 1 ? 'is' : 'are'} new` : ''}. ` : ''}${d.refreshedAt ? `Checked ${when(d.refreshedAt)}.` : 'Press Refresh to look for homes.'} Every one links to its real listing.${old.length ? ` ${old.length} from Zillow were last checked on ${day(old.map((h) => h.lastSeen).sort()[0], { month: 'long', day: 'numeric' })}. <a href="#sources" data-jump>Keep Zillow up to date</a>` : ''}</p>
+      <div class="sign"><h1>${live.length ? `${live.length} homes for rent on Oʻahu` : 'Find a furnished home on Oʻahu'}</h1>
+        <p>${hearts ? `${hearts} ${hearts === 1 ? 'is a favorite' : 'are your favorites'}${fresh ? ` and ${fresh} ${fresh === 1 ? 'is' : 'are'} new` : ''}. ` : ''}${live.length ? `${level('stated')} say they are furnished, ${level('seen')} look furnished in their photos and ${level('ask')} need asking. ` : ''}${d.refreshedAt ? `Checked ${when(d.refreshedAt)}.` : 'Press Refresh to look for homes.'} Every one links to its real listing.${old.length ? ` ${old.length} from Zillow were last checked on ${day(old.map((h) => h.lastSeen).sort()[0], { month: 'long', day: 'numeric' })}. <a href="#sources" data-jump>Keep Zillow up to date</a>` : ''}</p>
         <div class="act"><button class="btn big" data-refresh>Refresh listings</button><a href="#sources" data-jump>Where they come from</a></div>
         <div id="progress" aria-live="polite"></div></div>${credit(d.photos.hero)}</section>
     <form class="filters" id="filters" aria-label="Filter homes"><div class="bar">
       <input type="search" name="q" placeholder="Street, area or ZIP code" aria-label="Search homes" autocomplete="off">
       <label class="tick only"><input type="checkbox" name="fav"> Favorites only</label>
       <select name="area" aria-label="Area"><option value="">All of Oʻahu</option>${areas.map((a) => `<option value="${esc(a)}">${esc(areaName(a))}</option>`).join('')}</select>
+      <select name="furniture" aria-label="Furniture"><option value="">Furnished or ask</option>${Object.entries(FURNITURE).map(([k, [v]]) => `<option value="${k}">${v}</option>`).join('')}</select>
       <label class="slide"><output name="rentText"></output><input type="range" name="rent" min="3000" max="7000" step="250" aria-label="Highest rent"></label>
       <label class="slide"><output name="sizeText"></output><input type="range" name="size" min="1000" max="2600" step="100" aria-label="Smallest floor area"></label>
       ${pick('beds', 'Bedrooms', [[3, '3+ bedrooms'], [4, '4+ bedrooms']], true)}
@@ -294,7 +308,7 @@ export function openHome(id) {
     <div class="detail first"><ul class="tags">${tags(h)}</ul>
       <h2>${esc(title(h))}</h2><p class="facts">${esc(h.place)}, HI ${esc(h.zip)}</p>
       <p class="price">${money(h.rent)} <span>a month</span></p><p>${kind(h)}, ${size(h)}</p>${h.rentNote ? `<p class="soft">${esc(h.rentNote)}. Ask what a 2-year lease costs.</p>` : ''}
-      ${concerns(h).map(([, x]) => `<p class="alert">${esc(x)}</p>`).join('')}${h.lowPrice ? '<p class="alert">This rent is far below others like it. Do not send money until you or someone you trust has seen the home and met the owner or agent.</p>' : ''}
+      ${notes(h)}${concerns(h).map(([, x]) => `<p class="alert">${esc(x)}</p>`).join('')}${h.lowPrice ? '<p class="alert">This rent is far below others like it. Do not send money until you or someone you trust has seen the home and met the owner or agent.</p>' : ''}
       ${h.gone ? `<p class="alert">This listing was taken down around ${day(h.gone)}.</p>` : h.unchecked ? `<p class="soft">Not checked again since ${day(h.lastSeen)}, because its site was not read in the last refresh.</p>` : ''}
       <p class="cta">${h.links.map((l, i) => link(l.url, `${i ? 'Also on' : 'See the listing on'} ${esc(l.name)}${h.links.length > 1 && l.rent !== h.rent ? ` (${money(l.rent)})` : ''}`, i ? 'btn quiet' : 'btn')).join('')}${h.approx ? '' : link(streetView(h.lat, h.lon), 'Look around in Street View', 'btn quiet')}</p>
       ${h.approx ? `<p class="soft">The listing hides the exact address, so Street View and walking times are not possible yet. ${look(h)}</p>` : ''}</div>
@@ -303,7 +317,7 @@ export function openHome(id) {
         ${row('Leave home at 7 AM', span(h.drive?.morning))}${row('Leave home at 11 AM', span(h.drive?.midday))}${row('Leave the office at 4:45 PM', span(h.drive?.evening))}${row('With no traffic', h.drive?.free && `${h.drive.free.minutes} min, ${h.drive.free.miles} miles`)}</dl>
       <p class="soft">Estimated from Google's typical traffic for ${esc(h.drive?.from || 'the area')}. ${link(route(from(h), OFFICE), 'Check live traffic')} ${link(route(from(h), OFFICE, 'transit'), 'Check the bus')}</p>
       ${h.walk ? `<h3>On foot</h3><ul class="spots">${spot('Beach', h.walk.beach, h)}${spot('Coffee', h.walk.cafe, h)}${spot('Groceries', h.walk.grocery, h)}</ul><p class="soft">${h.walk.dining} ${h.walk.dining === 1 ? 'restaurant' : 'restaurants'} within about a 10 minute walk. Check that a beach has a public path before you rely on it.</p>` : ''}
-      <h3>The details</h3><dl class="table">${row('Furnished', esc(h.furnishedProof))}${row('Lease', esc(h.lease.note))}${row('Move-in', moveIn(h))}${row('Parking', parkingText(h))}${row('Pets', esc(petText(h)))}${row('Rent per sq ft', perFoot(h))}${row('Built', h.built && `${h.built}${h.remodeled ? `, remodeled ${h.remodeled}` : ''}`)}${row('View', esc(h.view || ''))}${row('Deposit', h.deposit && money(h.deposit))}${row('Listed', h.listed && day(h.listed))}${row('Rent history', h.history.length > 1 && h.history.map((x) => `${money(x.rent)} on ${day(x.at)}`).join(', '))}</dl>
+      <h3>The details</h3><dl class="table">${row('Furnished', esc(furniture(h).row))}${row('Lease', esc(h.lease.note))}${row('Move-in', moveIn(h))}${row('Parking', parkingText(h))}${row('Pets', esc(petText(h)))}${row('Rent per sq ft', perFoot(h))}${row('Built', h.built && `${h.built}${h.remodeled ? `, remodeled ${h.remodeled}` : ''}`)}${row('View', esc(h.view || ''))}${row('Deposit', h.deposit && money(h.deposit))}${row('Listed', h.listed && day(h.listed))}${row('Rent history', h.history.length > 1 && h.history.map((x) => `${money(x.rent)} on ${day(x.at)}`).join(', '))}</dl>
       ${extra ? `<p class="soft">Utilities are extra. ${esc(extra.text.split('. ')[0])}. <a href="#living">See the monthly costs</a></p>` : ''}
       ${h.description ? `<h3>What the listing says</h3><p class="desc">${esc(h.description)}</p>` : '<p class="soft">Open the listing to read its full description.</p>'}
       <h3>Why it ranks here</h3><ul class="points">${h.rank.parts.map((p) => `<li><span>${esc(p.label)}</span><b>${p.max ? `${p.points} of ${p.max}` : p.points}</b></li>`).join('')}<li class="sum"><span>Total</span><b>${h.rank.score}</b></li></ul>
@@ -342,7 +356,7 @@ function openCompare(list) {
   const box = $('#compare'), low = Math.min(...list.map((h) => h.rent)), r = (label, fn) => `<tr><th scope="row">${label}</th>${list.map((h) => `<td>${fn(h)}</td>`).join('')}</tr>`;
   box.innerHTML = `<div class="panel-top"><h2>Compare homes</h2><div><button class="btn quiet" data-pdf>Save as PDF</button><button class="btn quiet" data-close>Close</button></div></div>
     <div class="scroll"><table><thead><tr><td></td>${list.map((h) => `<th scope="col"><a href="#home/${encodeURIComponent(h.id)}">${photo(h)}${esc(title(h))}</a></th>`).join('')}</tr></thead><tbody>
-    ${r('Rent', (h) => `<b>${money(h.rent)}</b>${h.rent === low ? '<br>Lowest' : ''}`)}${r('Area', (h) => esc(h.place))}${r('Home', (h) => `${kind(h)}<br>${size(h)}`)}${r('Rent per sq ft', (h) => perFoot(h) || 'Not stated')}${r('Beach', (h) => (h.approx ? 'Address hidden' : `${walk(h.walk?.beach)}<br>${esc(h.walk?.beach?.name || '')}`))}${r('Coffee', (h) => (h.approx ? 'Address hidden' : walk(h.walk?.cafe)))}${r('Groceries', (h) => (h.approx ? 'Address hidden' : walk(h.walk?.grocery)))}
+    ${r('Rent', (h) => `<b>${money(h.rent)}</b>${h.rent === low ? '<br>Lowest' : ''}`)}${r('Area', (h) => esc(h.place))}${r('Home', (h) => `${kind(h)}<br>${size(h)}`)}${r('Furnished', (h) => esc(furniture(h).row))}${r('Rent per sq ft', (h) => perFoot(h) || 'Not stated')}${r('Beach', (h) => (h.approx ? 'Address hidden' : `${walk(h.walk?.beach)}<br>${esc(h.walk?.beach?.name || '')}`))}${r('Coffee', (h) => (h.approx ? 'Address hidden' : walk(h.walk?.cafe)))}${r('Groceries', (h) => (h.approx ? 'Address hidden' : walk(h.walk?.grocery)))}
     ${r('To the office, 7 AM', (h) => span(h.drive?.morning))}${r('Home again, 4:45 PM', (h) => span(h.drive?.evening))}${r('Renovated', (h) => (h.renovated ? 'Yes' : 'Not stated'))}${r('Parking', parkingText)}${r('Pets', (h) => esc(petText(h)))}${r('Lease', (h) => esc(h.lease.note))}${r('Move-in', moveIn)}${r('Look', (h) => `${link(h.links[0].url, esc(h.links[0].name))}<br>${look(h)}`)}</tbody></table></div>`;
   box.showModal();
   box.onclick = (e) => { if (e.target === box || e.target.closest('[data-close], a[href^="#home"]')) box.close(); else if (e.target.closest('[data-pdf]')) makePdf(list.map((h) => h.id), true, e.target); };

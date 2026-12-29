@@ -35,6 +35,70 @@
   "575 Keolu Drive #B|96734": [
    21.3842167,
    -157.7388332
+  ],
+  "45-995 Wailele Rd #35|96744": [
+   21.418263983388,
+   -157.793422187714
+  ],
+  "871 Ala Lilikoi St #8713|96818": [
+   21.345289919882,
+   -157.912851804437
+  ],
+  "91-1019 Kaimoana St|96706": [
+   21.313657067908,
+   -158.016445093899
+  ],
+  "94-1053 Molale St|96797": [
+   21.399980629036,
+   -157.995033831495
+  ],
+  "2045 Mott Smith Dr. - Middle Floor|96822": [
+   21.313035451194,
+   -157.835524575588
+  ],
+  "91-2011 Kaioli Street #4403|96706": [
+   21.321526195211,
+   -158.024677620634
+  ],
+  "2290 Akepa St|96782": [
+   21.426312196647,
+   -157.953935724459
+  ],
+  "2045 Mott Smith Dr. - Top Floor|96822": [
+   21.313035451194,
+   -157.835524575588
+  ],
+  "91-1199 Kanela St, M-39|96706": [
+   21.33176276395,
+   -158.013763569548
+  ],
+  "322 Aoloa St #1312|96734": [
+   21.392025035798,
+   -157.737386666241
+  ],
+  "91-1062 Akolo St.|96707": [
+   21.337668795221,
+   -158.072691729295
+  ],
+  "1304 7th Ave|96816": [
+   21.287321904298,
+   -157.803680505675
+  ],
+  "1312 Kina Street|96734": [
+   21.370661920671,
+   -157.726927486294
+  ],
+  "44-149 Kauinohea Place|96744": [
+   21.413691684238,
+   -157.764891264945
+  ],
+  "92-2018 Kulihi Street|96707": [
+   21.348995728839,
+   -158.074830909531
+  ],
+  "724 Kakala Street #1002|96707": [
+   21.325971307692,
+   -158.08016361585
   ]
  },
  "walk": {
@@ -1335,6 +1399,818 @@
     "lon": -158.07964
    },
    "dining": 11
+  },
+  "21.34729,-158.03532": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 79,
+    "miles": 3.69,
+    "lat": 21.3097,
+    "lon": -158.00933
+   },
+   "cafe": {
+    "name": "The Coffee Bean & Tea Leaf",
+    "minutes": 35,
+    "miles": 1.62,
+    "lat": 21.33437,
+    "lon": -158.02454
+   },
+   "grocery": {
+    "name": "Foodland",
+    "minutes": 35,
+    "miles": 1.62,
+    "lat": 21.33447,
+    "lon": -158.02467
+   },
+   "dining": 1
+  },
+  "21.31973,-158.02281": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 33,
+    "miles": 1.54,
+    "lat": 21.3097,
+    "lon": -158.00933
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 21,
+    "miles": 0.97,
+    "lat": 21.32703,
+    "lon": -158.01993
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 28,
+    "miles": 1.3,
+    "lat": 21.32696,
+    "lon": -158.02013
+   },
+   "dining": 1
+  },
+  "21.31446,-158.03123": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 46,
+    "miles": 2.16,
+    "lat": 21.3097,
+    "lon": -158.00933
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 32,
+    "miles": 1.47,
+    "lat": 21.32762,
+    "lon": -158.02129
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 33,
+    "miles": 1.55,
+    "lat": 21.32696,
+    "lon": -158.02013
+   },
+   "dining": 0
+  },
+  "21.35032,-158.03647": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 111,
+    "miles": 5.17,
+    "lat": 21.30378,
+    "lon": -158.04431
+   },
+   "cafe": {
+    "name": "Local Joe West",
+    "minutes": 30,
+    "miles": 1.39,
+    "lat": 21.35891,
+    "lon": -158.04968
+   },
+   "grocery": {
+    "name": "Foodland",
+    "minutes": 90,
+    "miles": 4.19,
+    "lat": 21.33447,
+    "lon": -158.02467
+   },
+   "dining": 1
+  },
+  "21.33695,-158.11337": {
+   "measured": true,
+   "beach": {
+    "name": "Shoreline by Ko Olina",
+    "minutes": 17,
+    "miles": 0.85,
+    "lat": 21.33452,
+    "lon": -158.12314,
+    "about": true
+   },
+   "cafe": {
+    "name": "Ulu Cafe",
+    "minutes": 19,
+    "miles": 0.96,
+    "lat": 21.33919,
+    "lon": -158.12459,
+    "about": true
+   },
+   "grocery": {
+    "name": "Down to Earth",
+    "minutes": 41,
+    "miles": 2.04,
+    "lat": 21.32962,
+    "lon": -158.09032,
+    "about": true
+   },
+   "dining": 0
+  },
+  "21.35057,-158.07532": {
+   "measured": true,
+   "beach": {
+    "name": "Shoreline by Ko Olina",
+    "minutes": 85,
+    "miles": 4.25,
+    "lat": 21.33205,
+    "lon": -158.12204,
+    "about": true
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 47,
+    "miles": 2.19,
+    "lat": 21.32898,
+    "lon": -158.08675
+   },
+   "grocery": {
+    "name": "Mālama Market",
+    "minutes": 20,
+    "miles": 0.93,
+    "lat": 21.34785,
+    "lon": -158.08122
+   },
+   "dining": 0
+  },
+  "21.37056,-157.72714": {
+   "measured": true,
+   "beach": {
+    "name": "Shoreline by Waimanalo Beach",
+    "minutes": 30,
+    "miles": 1.49,
+    "lat": 21.36636,
+    "lon": -157.70989,
+    "about": true
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 15,
+    "miles": 0.68,
+    "lat": 21.37829,
+    "lon": -157.72884
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 14,
+    "miles": 0.63,
+    "lat": 21.37731,
+    "lon": -157.72928
+   },
+   "dining": 2
+  },
+  "21.45421,-157.82674": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 15,
+    "miles": 0.71,
+    "lat": 21.45829,
+    "lon": -157.83166
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 74,
+    "miles": 3.46,
+    "lat": 21.42018,
+    "lon": -157.80521
+   },
+   "grocery": {
+    "name": "Times Supermarkets",
+    "minutes": 56,
+    "miles": 2.6,
+    "lat": 21.43637,
+    "lon": -157.82608
+   },
+   "dining": 0
+  },
+  "21.40533,-158.16843": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 13,
+    "miles": 0.58,
+    "lat": 21.40399,
+    "lon": -158.17695
+   },
+   "cafe": {
+    "name": "Countryside Cafe",
+    "minutes": 49,
+    "miles": 2.27,
+    "lat": 21.42756,
+    "lon": -158.1786
+   },
+   "grocery": {
+    "name": "Sack N Save",
+    "minutes": 58,
+    "miles": 2.69,
+    "lat": 21.3875,
+    "lon": -158.15084
+   },
+   "dining": 0
+  },
+  "21.33728,-157.69843": {
+   "measured": true,
+   "beach": {
+    "name": "Waimanalo Beach",
+    "minutes": 2,
+    "miles": 0.1,
+    "lat": 21.3376,
+    "lon": -157.69716
+   },
+   "cafe": {
+    "name": "Hawaiian Island Cafe",
+    "minutes": 45,
+    "miles": 2.09,
+    "lat": 21.34834,
+    "lon": -157.72132
+   },
+   "grocery": {
+    "name": "Shima's Supermarket",
+    "minutes": 45,
+    "miles": 2.12,
+    "lat": 21.34777,
+    "lon": -157.72261
+   },
+   "dining": 2
+  },
+  "21.47108,-158.01773": {
+   "measured": true,
+   "beach": {
+    "name": "Kaiaka Bay Beach",
+    "minutes": 266,
+    "miles": 13.24,
+    "lat": 21.58585,
+    "lon": -158.11721,
+    "about": true
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 22,
+    "miles": 1.11,
+    "lat": 21.45878,
+    "lon": -158.01664,
+    "about": true
+   },
+   "grocery": {
+    "name": "Foodland",
+    "minutes": 25,
+    "miles": 1.22,
+    "lat": 21.45757,
+    "lon": -158.01622,
+    "about": true
+   },
+   "dining": 0
+  },
+  "21.37832,-157.73462": {
+   "measured": true,
+   "beach": {
+    "name": "Shoreline by Kailua Beach",
+    "minutes": 43,
+    "miles": 2,
+    "lat": 21.39901,
+    "lon": -157.72921
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 17,
+    "miles": 0.79,
+    "lat": 21.37829,
+    "lon": -157.72884
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 18,
+    "miles": 0.86,
+    "lat": 21.37731,
+    "lon": -157.72928
+   },
+   "dining": 2
+  },
+  "21.29178,-157.81075": {
+   "measured": true,
+   "beach": {
+    "name": "Queen Kapi'olani Beach",
+    "minutes": 43,
+    "miles": 2.02,
+    "lat": 21.27125,
+    "lon": -157.82331
+   },
+   "cafe": {
+    "name": "The Coffee Bean & Tea Leaf",
+    "minutes": 11,
+    "miles": 0.51,
+    "lat": 21.28814,
+    "lon": -157.81406
+   },
+   "grocery": {
+    "name": "Foodland",
+    "minutes": 12,
+    "miles": 0.56,
+    "lat": 21.28797,
+    "lon": -157.81398
+   },
+   "dining": 23
+  },
+  "21.29146,-157.69350": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 39,
+    "miles": 1.83,
+    "lat": 21.28145,
+    "lon": -157.71195
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 27,
+    "miles": 1.26,
+    "lat": 21.28487,
+    "lon": -157.70675
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 26,
+    "miles": 1.2,
+    "lat": 21.28521,
+    "lon": -157.70685
+   },
+   "dining": 0
+  },
+  "21.31005,-157.81013": {
+   "measured": true,
+   "beach": {
+    "name": "Ala Moana Beach",
+    "minutes": 74,
+    "miles": 3.43,
+    "lat": 21.28846,
+    "lon": -157.84643
+   },
+   "cafe": {
+    "name": "Andy's",
+    "minutes": 1,
+    "miles": 0.04,
+    "lat": 21.30992,
+    "lon": -157.81028
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 15,
+    "miles": 0.69,
+    "lat": 21.30878,
+    "lon": -157.81037
+   },
+   "dining": 15
+  },
+  "21.33129,-157.83957": {
+   "measured": true,
+   "beach": {
+    "name": "Ala Moana Beach",
+    "minutes": 90,
+    "miles": 4.2,
+    "lat": 21.29163,
+    "lon": -157.85537
+   },
+   "cafe": {
+    "name": "Conversations",
+    "minutes": 37,
+    "miles": 1.74,
+    "lat": 21.32357,
+    "lon": -157.85728
+   },
+   "grocery": {
+    "name": "Foodland",
+    "minutes": 45,
+    "miles": 2.11,
+    "lat": 21.32121,
+    "lon": -157.85906
+   },
+   "dining": 1
+  },
+  "21.39625,-157.99644": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 189,
+    "miles": 8.78,
+    "lat": 21.30579,
+    "lon": -158.02846
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 34,
+    "miles": 1.59,
+    "lat": 21.39953,
+    "lon": -158.00687
+   },
+   "grocery": {
+    "name": "Waipahu Market",
+    "minutes": 27,
+    "miles": 1.28,
+    "lat": 21.3839,
+    "lon": -158.0024
+   },
+   "dining": 0
+  },
+  "21.41826,-157.79342": {
+   "measured": true,
+   "beach": {
+    "name": "Kailua Beach",
+    "minutes": 121,
+    "miles": 5.61,
+    "lat": 21.41956,
+    "lon": -157.74426
+   },
+   "cafe": {
+    "name": "Cafe Kalawe",
+    "minutes": 11,
+    "miles": 0.53,
+    "lat": 21.41475,
+    "lon": -157.79966
+   },
+   "grocery": {
+    "name": "Kaneohe Market",
+    "minutes": 15,
+    "miles": 0.68,
+    "lat": 21.41654,
+    "lon": -157.80094
+   },
+   "dining": 5
+  },
+  "21.31366,-158.01645": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 24,
+    "miles": 1.1,
+    "lat": 21.3097,
+    "lon": -158.00933
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 25,
+    "miles": 1.16,
+    "lat": 21.32703,
+    "lon": -158.01993
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 35,
+    "miles": 1.65,
+    "lat": 21.32696,
+    "lon": -158.02013
+   },
+   "dining": 1
+  },
+  "21.34529,-157.91285": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 108,
+    "miles": 5.02,
+    "lat": 21.30479,
+    "lon": -157.88572
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 21,
+    "miles": 0.99,
+    "lat": 21.33586,
+    "lon": -157.91574
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 6,
+    "miles": 0.26,
+    "lat": 21.34435,
+    "lon": -157.91394
+   },
+   "dining": 5
+  },
+  "21.42631,-157.95394": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 291,
+    "miles": 13.55,
+    "lat": 21.30479,
+    "lon": -157.88572
+   },
+   "cafe": {
+    "name": "The Coffee Bean & Tea Leaf",
+    "minutes": 68,
+    "miles": 3.18,
+    "lat": 21.3957,
+    "lon": -157.9691
+   },
+   "grocery": {
+    "name": "H Mart",
+    "minutes": 69,
+    "miles": 3.23,
+    "lat": 21.39523,
+    "lon": -157.96874
+   },
+   "dining": 1
+  },
+  "21.39998,-157.99503": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 209,
+    "miles": 9.74,
+    "lat": 21.30579,
+    "lon": -158.02846
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 28,
+    "miles": 1.3,
+    "lat": 21.39953,
+    "lon": -158.00687
+   },
+   "grocery": {
+    "name": "Foodland",
+    "minutes": 27,
+    "miles": 1.28,
+    "lat": 21.41223,
+    "lon": -157.99845
+   },
+   "dining": 0
+  },
+  "21.31304,-157.83552": {
+   "measured": true,
+   "beach": {
+    "name": "Ala Moana Beach",
+    "minutes": 58,
+    "miles": 2.72,
+    "lat": 21.28846,
+    "lon": -157.84643
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 26,
+    "miles": 1.21,
+    "lat": 21.30167,
+    "lon": -157.84233
+   },
+   "grocery": {
+    "name": "Village Market",
+    "minutes": 19,
+    "miles": 0.9,
+    "lat": 21.30541,
+    "lon": -157.8381
+   },
+   "dining": 2
+  },
+  "21.32153,-158.02468": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 34,
+    "miles": 1.57,
+    "lat": 21.3097,
+    "lon": -158.00933
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 14,
+    "miles": 0.64,
+    "lat": 21.32762,
+    "lon": -158.02129
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 15,
+    "miles": 0.72,
+    "lat": 21.32696,
+    "lon": -158.02013
+   },
+   "dining": 3
+  },
+  "21.33176,-158.01376": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 46,
+    "miles": 2.16,
+    "lat": 21.31006,
+    "lon": -158.00794
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 16,
+    "miles": 0.74,
+    "lat": 21.32703,
+    "lon": -158.01993
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 21,
+    "miles": 0.98,
+    "lat": 21.32696,
+    "lon": -158.02013
+   },
+   "dining": 2
+  },
+  "21.28732,-157.80368": {
+   "measured": true,
+   "beach": {
+    "name": "Queen Kapi'olani Beach",
+    "minutes": 42,
+    "miles": 1.97,
+    "lat": 21.27086,
+    "lon": -157.82262
+   },
+   "cafe": {
+    "name": "The Curb Kaimuki",
+    "minutes": 5,
+    "miles": 0.23,
+    "lat": 21.28505,
+    "lon": -157.80321
+   },
+   "grocery": {
+    "name": "Times Supermarkets",
+    "minutes": 8,
+    "miles": 0.37,
+    "lat": 21.28703,
+    "lon": -157.80796
+   },
+   "dining": 34
+  },
+  "21.39203,-157.73739": {
+   "measured": true,
+   "beach": {
+    "name": "Kailua Beach",
+    "minutes": 17,
+    "miles": 0.8,
+    "lat": 21.39896,
+    "lon": -157.72899
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 7,
+    "miles": 0.32,
+    "lat": 21.39345,
+    "lon": -157.74073
+   },
+   "grocery": {
+    "name": "Times Supermarkets",
+    "minutes": 7,
+    "miles": 0.33,
+    "lat": 21.39395,
+    "lon": -157.74012
+   },
+   "dining": 19
+  },
+  "21.33767,-158.07269": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 78,
+    "miles": 3.89,
+    "lat": 21.29637,
+    "lon": -158.08657,
+    "about": true
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 36,
+    "miles": 1.66,
+    "lat": 21.32898,
+    "lon": -158.08675
+   },
+   "grocery": {
+    "name": "Foodland",
+    "minutes": 24,
+    "miles": 1.13,
+    "lat": 21.32988,
+    "lon": -158.07859
+   },
+   "dining": 6
+  },
+  "21.37066,-157.72693": {
+   "measured": true,
+   "beach": {
+    "name": "Shoreline by Waimanalo Beach",
+    "minutes": 30,
+    "miles": 1.48,
+    "lat": 21.36636,
+    "lon": -157.70989,
+    "about": true
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 14,
+    "miles": 0.66,
+    "lat": 21.37829,
+    "lon": -157.72884
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 13,
+    "miles": 0.61,
+    "lat": 21.37731,
+    "lon": -157.72928
+   },
+   "dining": 2
+  },
+  "21.41369,-157.76489": {
+   "measured": true,
+   "beach": {
+    "name": "Kailua Beach",
+    "minutes": 56,
+    "miles": 2.58,
+    "lat": 21.41839,
+    "lon": -157.7441
+   },
+   "cafe": {
+    "name": "Tradition Coffee Roasters",
+    "minutes": 64,
+    "miles": 2.98,
+    "lat": 21.39739,
+    "lon": -157.76969
+   },
+   "grocery": {
+    "name": "Safeway",
+    "minutes": 50,
+    "miles": 2.33,
+    "lat": 21.42326,
+    "lon": -157.74808
+   },
+   "dining": 0
+  },
+  "21.34900,-158.07483": {
+   "measured": true,
+   "beach": {
+    "name": "Shoreline by Ko Olina",
+    "minutes": 85,
+    "miles": 4.23,
+    "lat": 21.33205,
+    "lon": -158.12204,
+    "about": true
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 44,
+    "miles": 2.07,
+    "lat": 21.32898,
+    "lon": -158.08675
+   },
+   "grocery": {
+    "name": "Mālama Market",
+    "minutes": 17,
+    "miles": 0.81,
+    "lat": 21.34785,
+    "lon": -158.08122
+   },
+   "dining": 0
+  },
+  "21.32597,-158.08016": {
+   "measured": true,
+   "beach": {
+    "name": "Unnamed beach",
+    "minutes": 55,
+    "miles": 2.71,
+    "lat": 21.29637,
+    "lon": -158.08657,
+    "about": true
+   },
+   "cafe": {
+    "name": "Starbucks",
+    "minutes": 14,
+    "miles": 0.67,
+    "lat": 21.32898,
+    "lon": -158.08675
+   },
+   "grocery": {
+    "name": "Foodland",
+    "minutes": 10,
+    "miles": 0.48,
+    "lat": 21.32988,
+    "lon": -158.07859
+   },
+   "dining": 5
   }
  },
  "drive": {
@@ -1597,6 +2473,134 @@
   "21.34170,-158.11880": {
    "minutes": 39,
    "miles": 24.7
+  },
+  "21.34729,-158.03532": {
+   "minutes": 30,
+   "miles": 17.1
+  },
+  "21.31973,-158.02281": {
+   "minutes": 34,
+   "miles": 18.9
+  },
+  "21.31446,-158.03123": {
+   "minutes": 35,
+   "miles": 19.3
+  },
+  "21.35032,-158.03647": {
+   "minutes": 32,
+   "miles": 19.2
+  },
+  "21.33695,-158.11337": {
+   "minutes": 38,
+   "miles": 24.3
+  },
+  "21.35057,-158.07532": {
+   "minutes": 30,
+   "miles": 20.1
+  },
+  "21.37056,-157.72714": {
+   "minutes": 25,
+   "miles": 11.7
+  },
+  "21.45421,-157.82674": {
+   "minutes": 29,
+   "miles": 14.2
+  },
+  "21.40533,-158.16843": {
+   "minutes": 47,
+   "miles": 28.9
+  },
+  "21.33728,-157.69843": {
+   "minutes": 29,
+   "miles": 14.2
+  },
+  "21.47108,-158.01773": {
+   "minutes": 33,
+   "miles": 19.9
+  },
+  "21.37832,-157.73462": {
+   "minutes": 24,
+   "miles": 11.5
+  },
+  "21.29178,-157.81075": {
+   "minutes": 9,
+   "miles": 4.2
+  },
+  "21.29146,-157.69350": {
+   "minutes": 25,
+   "miles": 12.7
+  },
+  "21.31005,-157.81013": {
+   "minutes": 10,
+   "miles": 3.8
+  },
+  "21.33129,-157.83957": {
+   "minutes": 5,
+   "miles": 1.7
+  },
+  "21.39625,-157.99644": {
+   "minutes": 21,
+   "miles": 12.6
+  },
+  "21.41826,-157.79342": {
+   "minutes": 22,
+   "miles": 10.5
+  },
+  "21.31366,-158.01645": {
+   "minutes": 35,
+   "miles": 19.1
+  },
+  "21.34529,-157.91285": {
+   "minutes": 10,
+   "miles": 5.3
+  },
+  "21.42631,-157.95394": {
+   "minutes": 25,
+   "miles": 13.4
+  },
+  "21.39998,-157.99503": {
+   "minutes": 21,
+   "miles": 12.6
+  },
+  "21.31304,-157.83552": {
+   "minutes": 5,
+   "miles": 2.3
+  },
+  "21.32153,-158.02468": {
+   "minutes": 32,
+   "miles": 18.5
+  },
+  "21.33176,-158.01376": {
+   "minutes": 32,
+   "miles": 18.3
+  },
+  "21.28732,-157.80368": {
+   "minutes": 9,
+   "miles": 4.6
+  },
+  "21.39203,-157.73739": {
+   "minutes": 21,
+   "miles": 10.7
+  },
+  "21.33767,-158.07269": {
+   "minutes": 30,
+   "miles": 20
+  },
+  "21.37066,-157.72693": {
+   "minutes": 25,
+   "miles": 11.7
+  },
+  "21.41369,-157.76489": {
+   "minutes": 23,
+   "miles": 11.8
+  },
+  "21.34900,-158.07483": {
+   "minutes": 30,
+   "miles": 20
+  },
+  "21.32597,-158.08016": {
+   "minutes": 31,
+   "miles": 20.4
   }
  }
 }
