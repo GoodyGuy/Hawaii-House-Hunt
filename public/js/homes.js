@@ -26,7 +26,7 @@ export const from = (h) => (h.approx ? `${h.place}, HI ${h.zip}` : h.line1 ? `${
 const today = () => new Date().toLocaleDateString('en-CA');
 export const moveIn = (h) => (!h.available ? 'Move-in date not stated' : h.available <= today() ? 'Available now' : `Available ${day(h.available)}`);
 const inApril = (h) => h.available >= APRIL[0] && h.available <= APRIL[1];
-export const parkingText = (h) => (h.parking.stalls == null ? 'Not stated, ask' : `${h.parking.stalls} ${h.parking.stalls === 1 ? 'stall' : 'stalls'}${h.parking.note && h.parking.stalls <= 1 && /not stated/.test(h.parking.note) ? ' or more' : ''}`);
+export const parkingText = (h) => (h.parking.stalls == null ? 'Not stated, ask' : `${h.parking.stalls} ${h.parking.stalls === 1 ? 'stall' : 'stalls'}${h.parking.note && h.parking.stalls <= 1 && /not stated|mistake/.test(h.parking.note) ? ' or more' : ''}`);
 export const petText = (h) => (h.pets.allowed ? h.pets.note || 'Pets considered' : h.pets.allowed === false ? 'No pets' : 'Not stated, ask');
 export const photo = (h, i = 0, cls = '') => (h.photos[i] ? `<img src="${esc(h.photos[i])}" alt="" loading="lazy" referrerpolicy="no-referrer"${cls && ` class="${cls}"`}>` : '<span class="no-photo">No photo on the listing</span>');
 const arrow = (n, tab = '') => `<button type="button" class="step ${n < 0 ? 'prev' : 'next'}" data-step="${n}" aria-label="${n < 0 ? 'Previous' : 'Next'} photo"${tab}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${n < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7'}"/></svg></button>`;
@@ -315,7 +315,7 @@ export function openHome(id) {
       <h2>${esc(title(h))}</h2><p class="facts">${esc(h.place)}, HI ${esc(h.zip)}</p>
       <p class="price">${money(cost(h).total)} <span>a month</span></p><p class="split">${split(h)}</p><p>${kind(h)}, ${size(h)}</p>${h.rentNote ? `<p class="soft">${esc(h.rentNote)}. Ask what a 2-year lease costs.</p>` : ''}
       ${notes(h)}${concerns(h).map(([, x]) => `<p class="alert">${esc(x)}</p>`).join('')}${h.lowPrice ? '<p class="alert">This rent is far below others like it. Do not send money until you or someone you trust has seen the home and met the owner or agent.</p>' : ''}
-      ${h.gone ? `<p class="alert">This listing was taken down around ${day(h.gone)}.</p>` : h.unchecked ? `<p class="soft">Not checked again since ${day(h.lastSeen)}, because its site was not read in the last refresh.</p>` : ''}
+      ${h.gone ? `<p class="alert">This listing was taken down around ${day(h.gone)}.</p>` : h.unchecked && Date.now() - new Date(h.lastSeen) > 3 * 864e5 ? `<p class="soft">Not checked again since ${day(h.lastSeen)}, because its site was not read in the last refresh.</p>` : ''}
       <p class="cta">${h.links.map((l, i) => link(l.url, `${i ? 'Also on' : 'See the listing on'} ${esc(l.name)}${h.links.length > 1 && l.rent !== h.rent ? ` (${money(l.rent)})` : ''}`, i ? 'btn quiet' : 'btn')).join('')}${h.approx ? '' : link(streetView(h.lat, h.lon), 'Look around in Street View', 'btn quiet')}</p>
       ${h.approx ? `<p class="soft">The listing hides the exact address, so Street View and walking times are not possible yet. ${look(h)}</p>` : ''}</div>
       <div class="where"><div class="map" aria-label="Map of this home"></div>${h.approx ? `<p>The listing hides the address. This is only the middle of ZIP code ${esc(h.zip)}.</p>` : ''}</div>

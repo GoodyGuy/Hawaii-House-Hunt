@@ -4286,7 +4286,7 @@
    "lease": {
     "months": null,
     "short": false,
-    "note": "Terms: 6 Months"
+    "note": "Terms: 6 Months, ask about 2 years"
    },
    "available": "2026-12-20",
    "listed": "2026-12-19",
@@ -7316,7 +7316,7 @@
    "lease": {
     "months": null,
     "short": false,
-    "note": "Terms: 6 Months"
+    "note": "Terms: 6 Months, ask about 2 years"
    },
    "available": "2026-11-20",
    "listed": "2026-11-20",
@@ -8563,7 +8563,7 @@
    "lease": {
     "months": null,
     "short": false,
-    "note": "Terms: 6 Months, Month to Month"
+    "note": "Terms: 6 Months, Month to Month, ask about 2 years"
    },
    "available": "2026-10-19",
    "listed": "2026-10-19",
@@ -14073,8 +14073,8 @@
     "note": ""
    },
    "parking": {
-    "stalls": 21,
-    "note": ""
+    "stalls": 1,
+    "note": "The listing says 21, which looks like a mistake"
    },
    "lease": {
     "months": null,
@@ -14231,7 +14231,7 @@
    "lease": {
     "months": null,
     "short": false,
-    "note": "Terms: 6 Months"
+    "note": "Terms: 6 Months, ask about 2 years"
    },
    "available": "2026-12-10",
    "listed": "2026-12-10",
@@ -14900,7 +14900,7 @@
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -31137,21 +31137,21 @@
    "halfBaths": 0,
    "sqft": 1147,
    "type": "apartment",
-   "brief": true,
-   "furnished": "unknown",
-   "furnishedProof": "",
+   "brief": false,
+   "furnished": "no",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-18",
    "listed": "2026-12-19",
@@ -31283,12 +31283,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 7000
   },
   "zillow:619033": {
    "id": "zillow:619033",
@@ -31306,21 +31310,21 @@
    "halfBaths": 0,
    "sqft": 2658,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-01",
    "listed": "2026-11-10",
@@ -31441,12 +31445,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": 1966,
+   "view": "",
+   "deposit": 6900
   },
   "zillow:614880": {
    "id": "zillow:614880",
@@ -31464,21 +31472,21 @@
    "halfBaths": 0,
    "sqft": 2275,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-20",
    "listed": "2026-12-14",
@@ -31597,12 +31605,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 6800
   },
   "zillow:615248": {
    "id": "zillow:615248",
@@ -31620,25 +31632,25 @@
    "halfBaths": 0,
    "sqft": 2826,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-05",
    "listed": "2026-12-05",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/baff8b762e21b3331efa4eeaf7dd5e59-p_e.jpg",
@@ -31730,7 +31742,7 @@
    "place": "ʻĀina Haina",
    "lowPrice": false,
    "rank": {
-    "score": 51,
+    "score": 59,
     "parts": [
      {
       "label": "Beach on foot",
@@ -31749,7 +31761,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -31771,12 +31783,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": 1950,
+   "view": "",
+   "deposit": 6600
   },
   "zillow:630869": {
    "id": "zillow:630869",
@@ -31794,21 +31810,21 @@
    "halfBaths": 0,
    "sqft": 2752,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-09-15",
@@ -31943,12 +31959,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 6600
   },
   "zillow:466267980": {
    "id": "zillow:466267980",
@@ -31962,25 +31982,25 @@
    "lon": -157.76207,
    "rent": 6500,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 2881,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-07",
    "listed": "2026-11-29",
@@ -32103,12 +32123,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 6500
   },
   "zillow:615382": {
    "id": "zillow:615382",
@@ -32296,21 +32320,21 @@
    "halfBaths": 0,
    "sqft": 1942,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-02-01",
    "listed": "2026-12-29",
@@ -32450,12 +32474,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 6200
   },
   "zillow:459116156": {
    "id": "zillow:459116156",
@@ -32701,25 +32729,25 @@
    "halfBaths": 0,
    "sqft": 2128,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-01",
    "listed": "2026-12-11",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/cec5d6866d39be6f84e4dd5ebbbc1fd9-p_e.jpg",
@@ -32822,7 +32850,7 @@
    "place": "Mānoa and Makiki",
    "lowPrice": false,
    "rank": {
-    "score": 27,
+    "score": 35,
     "parts": [
      {
       "label": "Beach on foot",
@@ -32841,7 +32869,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -32863,12 +32891,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 6000
   },
   "zillow:586837": {
    "id": "zillow:586837",
@@ -32886,15 +32918,15 @@
    "halfBaths": 0,
    "sqft": 1808,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -32904,7 +32936,7 @@
    },
    "available": "2026-12-14",
    "listed": "2026-12-13",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/a7ed1e18bd1358208c4bd04d19c73e79-p_e.jpg",
@@ -32991,7 +33023,7 @@
    "place": "Nuʻuanu",
    "lowPrice": false,
    "rank": {
-    "score": 43,
+    "score": 51,
     "parts": [
      {
       "label": "Beach on foot",
@@ -33010,7 +33042,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -33032,12 +33064,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 6000
   },
   "zillow:2062941246": {
    "id": "zillow:2062941246",
@@ -33055,21 +33091,21 @@
    "halfBaths": 0,
    "sqft": 1148,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-12-02",
@@ -33192,12 +33228,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 6000
   },
   "zillow:592764": {
    "id": "zillow:592764",
@@ -33215,15 +33255,15 @@
    "halfBaths": 0,
    "sqft": 1703,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
     "allowed": null,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -33233,7 +33273,7 @@
    },
    "available": null,
    "listed": "2026-06-23",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/6fa31bc130d048f0e9b7eeb897e7a156-p_e.jpg",
@@ -33312,7 +33352,7 @@
    "place": "Mānoa and Makiki",
    "lowPrice": false,
    "rank": {
-    "score": 42,
+    "score": 50,
     "parts": [
      {
       "label": "Beach on foot",
@@ -33331,7 +33371,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -33353,12 +33393,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5950
   },
   "zillow:465014289": {
    "id": "zillow:465014289",
@@ -33372,19 +33416,19 @@
    "lon": -157.7046,
    "rent": 5800,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1539,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -33394,7 +33438,7 @@
    },
    "available": null,
    "listed": "2026-09-03",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/e8c25180684803c09402072ace00cefc-p_e.jpg",
@@ -33494,7 +33538,7 @@
    "place": "Hawaiʻi Kai",
    "lowPrice": false,
    "rank": {
-    "score": 44,
+    "score": 52,
     "parts": [
      {
       "label": "Beach on foot",
@@ -33513,7 +33557,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -33535,12 +33579,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5800
   },
   "zillow:82468810": {
    "id": "zillow:82468810",
@@ -33610,8 +33658,8 @@
     "https://photos.zillowstatic.com/fp/dc06f410a43b3bd5282b6c5a9236740e-p_e.jpg",
     "https://photos.zillowstatic.com/fp/16c7cf007690b59497911b7a27b3f456-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "Now listed for sale",
    "links": [
     {
      "name": "Zillow",
@@ -33716,7 +33764,8 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "aside": "Now listed for sale"
   },
   "zillow:623537": {
    "id": "zillow:623537",
@@ -33734,21 +33783,21 @@
    "halfBaths": 0,
    "sqft": 2095,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-25",
    "listed": "2026-12-05",
@@ -33874,12 +33923,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5780
   },
   "zillow:2102208297": {
    "id": "zillow:2102208297",
@@ -34231,25 +34284,25 @@
    "halfBaths": 0,
    "sqft": 2574,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-11-25",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/bcb6a89067d249eda37abc367eab6647-p_e.jpg",
@@ -34312,7 +34365,7 @@
    "place": "Nuʻuanu",
    "lowPrice": false,
    "rank": {
-    "score": 22,
+    "score": 30,
     "parts": [
      {
       "label": "Beach on foot",
@@ -34331,7 +34384,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -34353,12 +34406,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5500
   },
   "zillow:588654": {
    "id": "zillow:588654",
@@ -34376,25 +34433,25 @@
    "halfBaths": 0,
    "sqft": 2200,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-11-29",
    "listed": "2026-12-01",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/bd07640b77dc03e5d45912a7f7a8eb30-p_e.jpg",
@@ -34472,7 +34529,7 @@
    "place": "Nuʻuanu",
    "lowPrice": false,
    "rank": {
-    "score": 37,
+    "score": 45,
     "parts": [
      {
       "label": "Beach on foot",
@@ -34491,7 +34548,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -34513,12 +34570,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5500
   },
   "zillow:618766": {
    "id": "zillow:618766",
@@ -34720,21 +34781,21 @@
    "halfBaths": 0,
    "sqft": 1427,
    "type": "townhome",
-   "brief": true,
-   "furnished": "unknown",
-   "furnishedProof": "",
+   "brief": false,
+   "furnished": "no",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-07-21",
@@ -34862,12 +34923,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5500
   },
   "zillow:465501816": {
    "id": "zillow:465501816",
@@ -35040,11 +35105,11 @@
    "halfBaths": 0,
    "sqft": 1700,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
@@ -35054,11 +35119,11 @@
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Zillow says month to month, ask about 2 years"
    },
    "available": null,
    "listed": "2026-10-19",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/750037ed1f42fd48b5b92ac3604ee6ee-p_e.jpg",
@@ -35117,7 +35182,7 @@
    "place": "Salt Lake",
    "lowPrice": false,
    "rank": {
-    "score": 22,
+    "score": 30,
     "parts": [
      {
       "label": "Beach on foot",
@@ -35136,7 +35201,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -35158,12 +35223,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5250
   },
   "zillow:608564": {
    "id": "zillow:608564",
@@ -35177,25 +35246,25 @@
    "lon": -157.8078,
    "rent": 5250,
    "beds": 4,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1400,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-01",
    "listed": "2026-11-05",
@@ -35316,12 +35385,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5250
   },
   "zillow:713719": {
    "id": "zillow:713719",
@@ -35339,21 +35412,21 @@
    "halfBaths": 0,
    "sqft": 3967,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-01",
    "listed": "2026-09-26",
@@ -35492,12 +35565,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5150
   },
   "zillow:2108008938": {
    "id": "zillow:2108008938",
@@ -35511,15 +35588,15 @@
    "lon": -157.77734,
    "rent": 5000,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1280,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
@@ -35527,13 +35604,13 @@
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-07",
    "listed": "2026-12-11",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/5c020c43d9e36a48971795a8a72d9430-p_e.jpg",
@@ -35617,7 +35694,7 @@
    "place": "Kāneʻohe",
    "lowPrice": false,
    "rank": {
-    "score": 22,
+    "score": 30,
     "parts": [
      {
       "label": "Beach on foot",
@@ -35636,7 +35713,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -35658,12 +35735,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5000
   },
   "zillow:596208": {
    "id": "zillow:596208",
@@ -35681,21 +35762,21 @@
    "halfBaths": 0,
    "sqft": 2300,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-22",
    "listed": "2026-12-09",
@@ -35822,12 +35903,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5000
   },
   "zillow:466521583": {
    "id": "zillow:466521583",
@@ -35845,21 +35930,21 @@
    "halfBaths": 0,
    "sqft": 1440,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 24,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Two-year lease offered"
    },
    "available": "2027-01-01",
    "listed": "2026-11-10",
@@ -35985,12 +36070,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 5000
   },
   "zillow:92346006": {
    "id": "zillow:92346006",
@@ -36174,29 +36263,29 @@
    "lon": -158.02144,
    "rent": 4950,
    "beds": 4,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 2118,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-02-01",
    "listed": "2026-12-29",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/a95bb9fbfbe6744fc7277069ccee985f-p_e.jpg",
@@ -36273,7 +36362,7 @@
    "place": "ʻEwa Beach",
    "lowPrice": false,
    "rank": {
-    "score": 19,
+    "score": 27,
     "parts": [
      {
       "label": "Beach on foot",
@@ -36292,7 +36381,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -36319,12 +36408,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4950
   },
   "zillow:2056942801": {
    "id": "zillow:2056942801",
@@ -36505,25 +36598,25 @@
    "lon": -157.742,
    "rent": 4900,
    "beds": 4,
-   "fullBaths": 4,
-   "halfBaths": 0,
+   "fullBaths": 3,
+   "halfBaths": 1,
    "sqft": 2000,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-02-01",
    "listed": "2026-11-22",
@@ -36627,12 +36720,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4900
   },
   "zillow:715410": {
    "id": "zillow:715410",
@@ -36650,21 +36747,21 @@
    "halfBaths": 0,
    "sqft": 2532,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 4,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-17",
    "listed": "2026-12-17",
@@ -36792,12 +36889,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4900
   },
   "zillow:443458223": {
    "id": "zillow:443458223",
@@ -36811,25 +36912,25 @@
    "lon": -158.04149,
    "rent": 4800,
    "beds": 4,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1365,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-02-01",
    "listed": "2026-12-16",
@@ -36973,12 +37074,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4800
   },
   "zillow:466747022": {
    "id": "zillow:466747022",
@@ -36996,21 +37101,21 @@
    "halfBaths": 0,
    "sqft": 1474,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-11-22",
@@ -37136,12 +37241,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4800
   },
   "zillow:59792017": {
    "id": "zillow:59792017",
@@ -37155,19 +37264,19 @@
    "lon": -158.01923,
    "rent": 4695,
    "beds": 4,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1957,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -37177,7 +37286,7 @@
    },
    "available": null,
    "listed": "2026-10-15",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/0682888b75db422cb0f6a69489e2e553-p_e.jpg",
@@ -37266,7 +37375,7 @@
    "place": "ʻEwa Beach",
    "lowPrice": false,
    "rank": {
-    "score": 16,
+    "score": 24,
     "parts": [
      {
       "label": "Beach on foot",
@@ -37285,7 +37394,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -37312,12 +37421,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4695
   },
   "zillow:59791643": {
    "id": "zillow:59791643",
@@ -37335,15 +37448,15 @@
    "halfBaths": 0,
    "sqft": 1800,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -37488,12 +37601,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": 2001,
+   "view": "",
+   "deposit": 3200
   },
   "zillow:616983": {
    "id": "zillow:616983",
@@ -37511,21 +37628,21 @@
    "halfBaths": 0,
    "sqft": 1700,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-11-18",
@@ -37644,12 +37761,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4600
   },
   "zillow:82447612": {
    "id": "zillow:82447612",
@@ -37667,25 +37788,25 @@
    "halfBaths": 0,
    "sqft": 1507,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-05",
    "listed": "2026-12-01",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/585c10c19cfae8fdfdfa32dad633edac-p_e.jpg",
@@ -37962,7 +38083,7 @@
    "place": "Kailua",
    "lowPrice": false,
    "rank": {
-    "score": 41,
+    "score": 49,
     "parts": [
      {
       "label": "Beach on foot",
@@ -37981,7 +38102,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -38003,12 +38124,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4600
   },
   "zillow:119092833": {
    "id": "zillow:119092833",
@@ -38022,29 +38147,29 @@
    "lon": -158.08199,
    "rent": 4500,
    "beds": 4,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1722,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-23",
    "listed": "2026-12-25",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/a05a3f5553572ce361eddc0a281e7898-p_e.jpg",
@@ -38144,7 +38269,7 @@
    "place": "Kapolei and Ko Olina",
    "lowPrice": false,
    "rank": {
-    "score": 9,
+    "score": 17,
     "parts": [
      {
       "label": "Beach on foot",
@@ -38163,7 +38288,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -38190,12 +38315,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4500
   },
   "zillow:446007589": {
    "id": "zillow:446007589",
@@ -38887,25 +39016,25 @@
    "lon": -158.06458,
    "rent": 4400,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1754,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-17",
    "listed": "2026-12-18",
@@ -39032,12 +39161,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4400
   },
   "zillow:51613765": {
    "id": "zillow:51613765",
@@ -39055,21 +39188,21 @@
    "halfBaths": 0,
    "sqft": 1694,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-17",
    "listed": "2026-11-25",
@@ -39193,12 +39326,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": 2000,
+   "view": "",
+   "deposit": 4400
   },
   "zillow:649788": {
    "id": "zillow:649788",
@@ -39216,21 +39353,21 @@
    "halfBaths": 0,
    "sqft": 1720,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-01",
    "listed": "2026-11-28",
@@ -39363,12 +39500,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4300
   },
   "zillow:649307": {
    "id": "zillow:649307",
@@ -39382,25 +39523,25 @@
    "lon": -157.84663,
    "rent": 4300,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1431,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-24",
    "listed": "2026-10-06",
@@ -39425,8 +39566,8 @@
     "https://photos.zillowstatic.com/fp/3c1586ebadcce7642fa4bacffc159572-p_e.jpg",
     "https://photos.zillowstatic.com/fp/0b3b5e72823e33d98468d19b395f0641-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -39526,12 +39667,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "Mountain Views",
+   "deposit": 4300,
+   "aside": "One full bathroom and one half"
   },
   "zillow:693060": {
    "id": "zillow:693060",
@@ -39549,25 +39695,25 @@
    "halfBaths": 0,
    "sqft": 1559,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-26",
    "listed": "2026-12-28",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/c5d0efb00c6b11ca0641566e137d51de-p_e.jpg",
@@ -39651,7 +39797,7 @@
    "place": "Waipahu",
    "lowPrice": false,
    "rank": {
-    "score": 23,
+    "score": 31,
     "parts": [
      {
       "label": "Beach on foot",
@@ -39670,7 +39816,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -39692,12 +39838,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4250
   },
   "zillow:2092088660": {
    "id": "zillow:2092088660",
@@ -39924,25 +40074,25 @@
    "lon": -158.00473,
    "rent": 4200,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1167,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-15",
    "listed": "2026-12-24",
@@ -40079,12 +40229,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4200
   },
   "zillow:586384": {
    "id": "zillow:586384",
@@ -40098,29 +40252,29 @@
    "lon": -157.85887,
    "rent": 4200,
    "beds": 4,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1188,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-26",
    "listed": "2026-12-15",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/79d551de640170c1ee2bfbb99f60edd3-p_e.jpg",
@@ -40195,7 +40349,7 @@
    "place": "Nuʻuanu",
    "lowPrice": false,
    "rank": {
-    "score": 40,
+    "score": 48,
     "parts": [
      {
       "label": "Beach on foot",
@@ -40214,7 +40368,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -40236,12 +40390,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4200
   },
   "zillow:630877": {
    "id": "zillow:630877",
@@ -40259,21 +40417,21 @@
    "halfBaths": 0,
    "sqft": 1500,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-11-22",
@@ -40401,12 +40559,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4200
   },
   "zillow:465499831": {
    "id": "zillow:465499831",
@@ -40420,19 +40582,19 @@
    "lon": -158.01521,
    "rent": 4200,
    "beds": 4,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1538,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -40575,12 +40737,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": null
   },
   "zillow:82425121": {
    "id": "zillow:82425121",
@@ -40760,15 +40926,15 @@
    "halfBaths": 0,
    "sqft": 1560,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -40778,7 +40944,7 @@
    },
    "available": null,
    "listed": "2026-12-06",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/0298ff38ddd8dcc4c14a3ce4e49757aa-p_e.jpg",
@@ -40852,7 +41018,7 @@
    "place": "Ala Moana",
    "lowPrice": false,
    "rank": {
-    "score": 41,
+    "score": 49,
     "parts": [
      {
       "label": "Beach on foot",
@@ -40871,7 +41037,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -40893,12 +41059,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": null
   },
   "zillow:465764815": {
    "id": "zillow:465764815",
@@ -40916,21 +41086,21 @@
    "halfBaths": 0,
    "sqft": 1500,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 4,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-12-11",
@@ -41049,12 +41219,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4200
   },
   "zillow:2102659157": {
    "id": "zillow:2102659157",
@@ -41068,25 +41242,25 @@
    "lon": -158.0135,
    "rent": 4100,
    "beds": 4,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1512,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 14,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "14 to 18-month lease, ask about 2 years"
    },
    "available": "2026-12-07",
    "listed": "2026-12-03",
@@ -41214,12 +41388,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": 2005,
+   "view": "",
+   "deposit": 4100
   },
   "zillow:72212502": {
    "id": "zillow:72212502",
@@ -41237,25 +41415,25 @@
    "halfBaths": 0,
    "sqft": 1127,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-02",
    "listed": "2026-12-15",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/9d20a26657a0aab7db979fc3d1000777-p_e.jpg",
@@ -41345,7 +41523,7 @@
    "place": "Mililani",
    "lowPrice": false,
    "rank": {
-    "score": 22,
+    "score": 30,
     "parts": [
      {
       "label": "Beach on foot",
@@ -41364,7 +41542,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -41386,12 +41564,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000
   },
   "zillow:713571": {
    "id": "zillow:713571",
@@ -41405,25 +41587,25 @@
    "lon": -157.91577,
    "rent": 4000,
    "beds": 4,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 2100,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-19",
    "listed": "2026-12-21",
@@ -41451,8 +41633,8 @@
     "https://photos.zillowstatic.com/fp/5466e88fe5bd589d6a0938924a130faa-p_e.jpg",
     "https://photos.zillowstatic.com/fp/4e566c47d5237a69cfc8c5adf69e8e57-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -41552,12 +41734,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000,
+   "aside": "One full bathroom and one half"
   },
   "zillow:595972": {
    "id": "zillow:595972",
@@ -41571,25 +41758,25 @@
    "lon": -157.81065,
    "rent": 4000,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1170,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-01",
    "listed": "2026-12-11",
@@ -41605,8 +41792,8 @@
     "https://photos.zillowstatic.com/fp/aaae0a19119fe3835cb955d1275d6ca9-p_e.jpg",
     "https://photos.zillowstatic.com/fp/64263d8b77cfdf87043ce55ffdbf5b5e-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -41706,12 +41893,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 2000,
+   "aside": "One full bathroom and one half"
   },
   "zillow:635347": {
    "id": "zillow:635347",
@@ -41729,25 +41921,25 @@
    "halfBaths": 0,
    "sqft": 1487,
    "type": "house",
-   "brief": true,
-   "furnished": "unknown",
-   "furnishedProof": "",
+   "brief": false,
+   "furnished": "partly",
+   "furnishedProof": "Partly, ask what stays",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-10-30",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/ff6f148ba5a7afa89c7d1b9237b5b2dd-p_e.jpg",
@@ -41820,7 +42012,7 @@
    "place": "Kailua",
    "lowPrice": false,
    "rank": {
-    "score": 64,
+    "score": 72,
     "parts": [
      {
       "label": "Beach on foot",
@@ -41839,7 +42031,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -41861,12 +42053,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": null
   },
   "zillow:450167530": {
    "id": "zillow:450167530",
@@ -41884,21 +42080,21 @@
    "halfBaths": 0,
    "sqft": 1173,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-10-07",
@@ -42070,12 +42266,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000
   },
   "zillow:603488": {
    "id": "zillow:603488",
@@ -42093,21 +42293,21 @@
    "halfBaths": 0,
    "sqft": 1764,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-07",
    "listed": "2026-11-19",
@@ -42243,12 +42443,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000
   },
   "zillow:72217620": {
    "id": "zillow:72217620",
@@ -42266,25 +42470,25 @@
    "halfBaths": 0,
    "sqft": 1636,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-15",
    "listed": "2026-12-19",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/76438d438505cfec731686bb3721e197-p_e.jpg",
@@ -42372,7 +42576,7 @@
    "place": "ʻAiea",
    "lowPrice": false,
    "rank": {
-    "score": 6,
+    "score": 14,
     "parts": [
      {
       "label": "Beach on foot",
@@ -42391,7 +42595,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -42413,12 +42617,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000
   },
   "zillow:2092133443": {
    "id": "zillow:2092133443",
@@ -42432,29 +42640,29 @@
    "lon": -158.03119,
    "rent": 4000,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1556,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-10-30",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/3392d75252071436173cb5f63b65cf5b-p_e.jpg",
@@ -42556,7 +42764,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -42583,12 +42791,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000
   },
   "zillow:589049": {
    "id": "zillow:589049",
@@ -42606,25 +42818,25 @@
    "halfBaths": 0,
    "sqft": 1200,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-11-18",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/10f27ec74076aae1a9605e9fcd03fe72-p_e.jpg",
@@ -42713,7 +42925,7 @@
    "place": "Nuʻuanu",
    "lowPrice": false,
    "rank": {
-    "score": 25,
+    "score": 33,
     "parts": [
      {
       "label": "Beach on foot",
@@ -42732,7 +42944,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -42754,12 +42966,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3950
   },
   "zillow:669969": {
    "id": "zillow:669969",
@@ -42777,25 +42993,25 @@
    "halfBaths": 0,
    "sqft": 1909,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 6,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Starts with a 6-month lease, ask about 2 years"
    },
    "available": null,
    "listed": "2026-12-17",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/63d5354ccc1d92e80d88431167981a9b-p_e.jpg",
@@ -42877,7 +43093,7 @@
    "place": "ʻEwa Beach",
    "lowPrice": false,
    "rank": {
-    "score": 21,
+    "score": 29,
     "parts": [
      {
       "label": "Beach on foot",
@@ -42896,7 +43112,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -42923,12 +43139,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000
   },
   "zillow:662662": {
    "id": "zillow:662662",
@@ -42946,21 +43166,21 @@
    "halfBaths": 0,
    "sqft": 1021,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-18",
    "listed": "2026-11-28",
@@ -43085,12 +43305,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3900
   },
   "zillow:453015750": {
    "id": "zillow:453015750",
@@ -43104,25 +43328,25 @@
    "lon": -158.08052,
    "rent": 3850,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1401,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-19",
    "listed": "2026-12-03",
@@ -43260,12 +43484,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3850
   },
   "zillow:331710521": {
    "id": "zillow:331710521",
@@ -43312,8 +43540,8 @@
     "https://photos.zillowstatic.com/fp/d22002f75dd6ff4086fb30c72c02f6af-p_e.jpg",
     "https://photos.zillowstatic.com/fp/a22bc8684a7c23657292b3efc2810d36-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "Now listed for sale",
    "links": [
     {
      "name": "Zillow",
@@ -43418,7 +43646,8 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "aside": "Now listed for sale"
   },
   "zillow:2060794322": {
    "id": "zillow:2060794322",
@@ -43436,21 +43665,21 @@
    "halfBaths": 0,
    "sqft": 1104,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-08-11",
@@ -43589,12 +43818,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3800
   },
   "zillow:460961628": {
    "id": "zillow:460961628",
@@ -43608,29 +43841,29 @@
    "lon": -157.78957,
    "rent": 3800,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1008,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-01",
    "listed": "2026-12-03",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/5dadb826f8532234f78fef2b01d4be15-p_e.jpg",
@@ -43643,8 +43876,8 @@
     "https://photos.zillowstatic.com/fp/e953892d76e4a5afaff1a19f2f002909-p_e.jpg",
     "https://photos.zillowstatic.com/fp/15f9d68ce981bb4354138494bbb059b0-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -43703,7 +43936,7 @@
    "place": "Kāneʻohe",
    "lowPrice": false,
    "rank": {
-    "score": 37,
+    "score": 45,
     "parts": [
      {
       "label": "Beach on foot",
@@ -43722,7 +43955,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -43744,12 +43977,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3800,
+   "aside": "One full bathroom and one half"
   },
   "zillow:82459968": {
    "id": "zillow:82459968",
@@ -43987,7 +44225,7 @@
     "https://photos.zillowstatic.com/fp/da1247481c376a4dfa5e979e1c8ef9ad-p_e.jpg"
    ],
    "look": null,
-   "out": null,
+   "out": "Now listed for sale",
    "links": [
     {
      "name": "Zillow",
@@ -44097,7 +44335,8 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "aside": "Now listed for sale"
   },
   "zillow:454861062": {
    "id": "zillow:454861062",
@@ -44284,11 +44523,11 @@
    "halfBaths": 0,
    "sqft": 1635,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
@@ -44416,12 +44655,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": 1991,
+   "view": "",
+   "deposit": null
   },
   "zillow:117891345": {
    "id": "zillow:117891345",
@@ -44435,15 +44678,15 @@
    "lon": -158.0597,
    "rent": 3750,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1349,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
@@ -44451,9 +44694,9 @@
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 6,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Starts with a 6-month lease, ask about 2 years"
    },
    "available": "2026-12-15",
    "listed": "2026-11-28",
@@ -44579,12 +44822,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3750
   },
   "zillow:467063713": {
    "id": "zillow:467063713",
@@ -44602,25 +44849,25 @@
    "halfBaths": 0,
    "sqft": 1259,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 1,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-01",
    "listed": "2026-12-13",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/cc4f84c806b7bce93c4ad0105c949f4f-p_e.jpg",
@@ -44703,7 +44950,7 @@
    "place": "ʻEwa Beach",
    "lowPrice": false,
    "rank": {
-    "score": 15,
+    "score": 23,
     "parts": [
      {
       "label": "Beach on foot",
@@ -44722,7 +44969,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -44749,12 +44996,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3750
   },
   "zillow:2062966178": {
    "id": "zillow:2062966178",
@@ -44942,25 +45193,25 @@
    "lon": -158.01923,
    "rent": 3750,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1300,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-10-24",
@@ -45086,12 +45337,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": 2007,
+   "view": "",
+   "deposit": 3750
   },
   "zillow:607474": {
    "id": "zillow:607474",
@@ -45109,25 +45364,25 @@
    "halfBaths": 0,
    "sqft": 1200,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 1,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-10",
    "listed": "2026-12-02",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/07e6fdbd9a36e5aa7122b064555f4bb9-p_e.jpg",
@@ -45205,7 +45460,7 @@
    "place": "Kaimukī and Kāhala",
    "lowPrice": false,
    "rank": {
-    "score": 42,
+    "score": 50,
     "parts": [
      {
       "label": "Beach on foot",
@@ -45224,7 +45479,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -45246,12 +45501,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3700
   },
   "zillow:674504": {
    "id": "zillow:674504",
@@ -45265,29 +45524,29 @@
    "lon": -158.02275,
    "rent": 3700,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1501,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-14",
    "listed": "2026-12-16",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/5cef2d8386af6897242e8fe573e5e5c8-p_e.jpg",
@@ -45367,7 +45626,7 @@
    "place": "ʻEwa Beach",
    "lowPrice": false,
    "rank": {
-    "score": 25,
+    "score": 33,
     "parts": [
      {
       "label": "Beach on foot",
@@ -45386,7 +45645,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -45413,12 +45672,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3700
   },
   "zillow:72186349": {
    "id": "zillow:72186349",
@@ -45436,25 +45699,25 @@
    "halfBaths": 0,
    "sqft": 1126,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Pets negotiable"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-16",
    "listed": "2026-12-16",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/3f6506136e1448b98a9717a1e0318c4f-p_e.jpg",
@@ -45536,7 +45799,7 @@
    "place": "Pearl City",
    "lowPrice": false,
    "rank": {
-    "score": 16,
+    "score": 24,
     "parts": [
      {
       "label": "Beach on foot",
@@ -45555,7 +45818,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -45577,12 +45840,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3700
   },
   "zillow:464692330": {
    "id": "zillow:464692330",
@@ -45600,21 +45867,21 @@
    "halfBaths": 0,
    "sqft": 1420,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-08-20",
@@ -45734,12 +46001,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3697
   },
   "zillow:2105219381": {
    "id": "zillow:2105219381",
@@ -45757,21 +46028,21 @@
    "halfBaths": 0,
    "sqft": 1278,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-02-01",
    "listed": "2026-12-21",
@@ -45891,12 +46162,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3700
   },
   "zillow:467280907": {
    "id": "zillow:467280907",
@@ -45914,21 +46189,21 @@
    "halfBaths": 0,
    "sqft": 1056,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
     "months": null,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Zillow says 6 months, ask about 2 years"
    },
    "available": "2027-01-12",
    "listed": "2026-12-26",
@@ -46045,12 +46320,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3700
   },
   "zillow:51612796": {
    "id": "zillow:51612796",
@@ -46068,25 +46347,25 @@
    "halfBaths": 0,
    "sqft": 1363,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-15",
    "listed": "2026-11-14",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/21261f027e0978fbfa76c4b414066a33-p_e.jpg",
@@ -46160,7 +46439,7 @@
    "place": "Waiʻanae",
    "lowPrice": false,
    "rank": {
-    "score": 21,
+    "score": 29,
     "parts": [
      {
       "label": "Beach on foot",
@@ -46179,7 +46458,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -46206,12 +46485,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3600
   },
   "zillow:72208653": {
    "id": "zillow:72208653",
@@ -46584,29 +46867,29 @@
    "lon": -158.1096,
    "rent": 3595,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1173,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 1,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-01",
    "listed": "2026-12-24",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/9b52567698e852ccc128094e44b4aaea-p_e.jpg",
@@ -46700,7 +46983,7 @@
    "place": "Kapolei and Ko Olina",
    "lowPrice": false,
    "rank": {
-    "score": 19,
+    "score": 27,
     "parts": [
      {
       "label": "Beach on foot",
@@ -46719,7 +47002,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -46746,12 +47029,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3595
   },
   "zillow:702491": {
    "id": "zillow:702491",
@@ -46765,19 +47052,19 @@
    "lon": -157.96062,
    "rent": 3500,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1252,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -46813,8 +47100,8 @@
     "https://photos.zillowstatic.com/fp/dae63374fc83bc1e14e4cbcb7ccf9533-p_e.jpg",
     "https://photos.zillowstatic.com/fp/d3336c01b16f7372b4e104c5b805a3f9-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -46914,12 +47201,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500,
+   "aside": "One full bathroom and one half"
   },
   "zillow:577703": {
    "id": "zillow:577703",
@@ -46937,21 +47229,21 @@
    "halfBaths": 0,
    "sqft": 1200,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-19",
    "listed": "2026-11-29",
@@ -47071,12 +47363,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500
   },
   "zillow:645878": {
    "id": "zillow:645878",
@@ -47255,25 +47551,25 @@
    "lon": -158.00017,
    "rent": 3500,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1060,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-15",
    "listed": "2026-12-17",
@@ -47300,8 +47596,8 @@
     "https://photos.zillowstatic.com/fp/f69b8da16ccedaa3b4aa074f6133cf83-p_e.jpg",
     "https://photos.zillowstatic.com/fp/27d92f1761c41e7263c862f83c51d72f-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -47401,12 +47697,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500,
+   "aside": "One full bathroom and one half"
   },
   "zillow:350818500": {
    "id": "zillow:350818500",
@@ -47424,21 +47725,21 @@
    "halfBaths": 0,
    "sqft": 1800,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-09-26",
@@ -47564,12 +47865,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "City And Mountain Views",
+   "deposit": 3500
   },
   "zillow:697447": {
    "id": "zillow:697447",
@@ -47587,21 +47892,21 @@
    "halfBaths": 0,
    "sqft": 1129,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Off-street parking, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-11-19",
@@ -47720,12 +48025,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500
   },
   "zillow:713973": {
    "id": "zillow:713973",
@@ -48083,11 +48392,11 @@
    "halfBaths": 0,
    "sqft": 1337,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
@@ -48095,13 +48404,13 @@
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-01",
    "listed": "2026-11-24",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/f7fb19bbd4a16dfe76e17c85d1fae99b-p_e.jpg",
@@ -48191,7 +48500,7 @@
    "place": "Kapolei and Ko Olina",
    "lowPrice": false,
    "rank": {
-    "score": 0,
+    "score": 6,
     "parts": [
      {
       "label": "Beach on foot",
@@ -48210,7 +48519,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -48237,12 +48546,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500
   },
   "zillow:667628": {
    "id": "zillow:667628",
@@ -48260,21 +48573,21 @@
    "halfBaths": 0,
    "sqft": 1335,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-21",
    "listed": "2026-12-23",
@@ -48404,12 +48717,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3400
   },
   "zillow:61729114": {
    "id": "zillow:61729114",
@@ -48427,15 +48744,15 @@
    "halfBaths": 0,
    "sqft": 1005,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -48557,12 +48874,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3395
   },
   "zillow:2089553745": {
    "id": "zillow:2089553745",
@@ -48733,29 +49054,29 @@
    "lon": -157.88,
    "rent": 3300,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1200,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 1,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-20",
    "listed": "2026-12-06",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/aa4c0fa7f5aaabf087e5dbb298863ab6-p_e.jpg",
@@ -48804,7 +49125,7 @@
    "place": "Kalihi and Moanalua",
    "lowPrice": false,
    "rank": {
-    "score": 8,
+    "score": 16,
     "parts": [
      {
       "label": "Beach on foot",
@@ -48823,7 +49144,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -48845,12 +49166,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3300
   },
   "zillow:607357": {
    "id": "zillow:607357",
@@ -48864,25 +49189,25 @@
    "lon": -157.797,
    "rent": 3275,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1156,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-09",
    "listed": "2026-12-11",
@@ -48911,8 +49236,8 @@
     "https://photos.zillowstatic.com/fp/08aa7a049525c2ffef31420be7f2622c-p_e.jpg",
     "https://photos.zillowstatic.com/fp/fa5c11eb485b2f6d83d0939d1e51416b-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -48987,12 +49312,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3400,
+   "aside": "One full bathroom and one half"
   },
   "zillow:580738": {
    "id": "zillow:580738",
@@ -49010,21 +49340,21 @@
    "halfBaths": 0,
    "sqft": 1360,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-19",
    "listed": "2026-12-17",
@@ -49151,12 +49481,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3200
   },
   "zillow:667064": {
    "id": "zillow:667064",
@@ -49170,19 +49504,19 @@
    "lon": -158.16248,
    "rent": 3200,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1100,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "-Pets Negotiable"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 5,
     "note": ""
    },
    "lease": {
@@ -49216,8 +49550,8 @@
     "https://photos.zillowstatic.com/fp/6523bc506ea00885f210c5da9ab7853b-p_e.jpg",
     "https://photos.zillowstatic.com/fp/7435aaa8d69e68089322f0fb21bfde11-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -49322,12 +49656,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3200,
+   "aside": "One full bathroom and one half"
   },
   "zillow:665312": {
    "id": "zillow:665312",
@@ -49345,16 +49684,16 @@
    "halfBaths": 0,
    "sqft": 1212,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
     "allowed": null,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
     "months": null,
@@ -49363,7 +49702,7 @@
    },
    "available": "2026-12-02",
    "listed": "2026-12-03",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/c3acc8c9c9bc64c63c054d95d13974af-p_e.jpg",
@@ -49437,7 +49776,7 @@
    "place": "Waiʻanae",
    "lowPrice": false,
    "rank": {
-    "score": 33,
+    "score": 41,
     "parts": [
      {
       "label": "Beach on foot",
@@ -49456,7 +49795,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -49483,12 +49822,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3200
   },
   "zillow:443589072": {
    "id": "zillow:443589072",
@@ -49506,11 +49849,11 @@
    "halfBaths": 0,
    "sqft": 1100,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
@@ -49524,7 +49867,7 @@
    },
    "available": null,
    "listed": "2026-10-09",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/e1309ca6494cd2e48252ddf13c65615c-p_e.jpg",
@@ -49595,7 +49938,7 @@
    "place": "ʻAiea",
    "lowPrice": false,
    "rank": {
-    "score": 38,
+    "score": 46,
     "parts": [
      {
       "label": "Beach on foot",
@@ -49614,7 +49957,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -49636,12 +49979,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": 2022,
+   "view": "",
+   "deposit": null
   },
   "zillow:665420": {
    "id": "zillow:665420",
@@ -49681,7 +50028,7 @@
    "description": "",
    "photos": [],
    "look": null,
-   "out": null,
+   "out": "Now listed for sale",
    "links": [
     {
      "name": "Zillow",
@@ -49791,7 +50138,8 @@
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": true,
+   "aside": "Now listed for sale"
   },
   "zillow:72202794": {
    "id": "zillow:72202794",
@@ -49805,29 +50153,29 @@
    "lon": -158.0122,
    "rent": 3200,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1484,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Off-street parking, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-05",
    "listed": "2026-12-29",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/42e16098f89925d8214559b6cb7ab026-p_e.jpg",
@@ -49900,7 +50248,7 @@
    "place": "Mililani",
    "lowPrice": false,
    "rank": {
-    "score": 30,
+    "score": 38,
     "parts": [
      {
       "label": "Beach on foot",
@@ -49919,7 +50267,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -49941,12 +50289,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3200
   },
   "zillow:72185559": {
    "id": "zillow:72185559",
@@ -49964,21 +50316,21 @@
    "halfBaths": 0,
    "sqft": 1023,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Small Dogs"
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-01",
    "listed": "2026-11-19",
@@ -50112,12 +50464,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3050
   },
   "zillow:586875": {
    "id": "zillow:586875",
@@ -50131,25 +50487,25 @@
    "lon": -157.85359,
    "rent": 3000,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1736,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": null,
    "listed": "2026-11-18",
@@ -50175,8 +50531,8 @@
     "https://photos.zillowstatic.com/fp/2ead4fb41db314e10eb356a2f1033b0d-p_e.jpg",
     "https://photos.zillowstatic.com/fp/50b20af29746e56e09e26cd53a2f38f0-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -50276,12 +50632,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000,
+   "aside": "One full bathroom and one half"
   },
   "zillow:666336": {
    "id": "zillow:666336",
@@ -50299,21 +50660,21 @@
    "halfBaths": 0,
    "sqft": 1400,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-01",
    "listed": "2026-11-12",
@@ -50426,12 +50787,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3280
   },
   "zillow:2060577940": {
    "id": "zillow:2060577940",
@@ -50445,29 +50810,29 @@
    "lon": -158.02025,
    "rent": 3000,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1088,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-31",
    "listed": "2026-11-22",
-   "renovated": false,
+   "renovated": true,
    "description": "",
    "photos": [
     "https://photos.zillowstatic.com/fp/a5b5d5de18d974cc1e24ec4d6327b3b0-p_e.jpg",
@@ -50484,8 +50849,8 @@
     "https://photos.zillowstatic.com/fp/5af38b901331854319f91e17378e712a-p_e.jpg",
     "https://photos.zillowstatic.com/fp/1188039a6bb628e47806d007686dd60f-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -50545,7 +50910,7 @@
    "place": "Mililani",
    "lowPrice": false,
    "rank": {
-    "score": 14,
+    "score": 22,
     "parts": [
      {
       "label": "Beach on foot",
@@ -50564,7 +50929,7 @@
      },
      {
       "label": "Renovated",
-      "points": 0,
+      "points": 8,
       "max": 8
      },
      {
@@ -50586,12 +50951,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000,
+   "aside": "One full bathroom and one half"
   },
   "zillow:466304873": {
    "id": "zillow:466304873",
@@ -50609,21 +50979,21 @@
    "halfBaths": 0,
    "sqft": 1500,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-01",
    "listed": "2026-10-30",
@@ -50706,12 +51076,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000
   },
   "zillow:457014042": {
    "id": "zillow:457014042",
@@ -50729,21 +51103,21 @@
    "halfBaths": 0,
    "sqft": 1200,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 1,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-10",
    "listed": "2026-12-11",
@@ -50868,12 +51242,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 2999
   },
   "zillow:466459593": {
    "id": "zillow:466459593",
@@ -50891,21 +51269,21 @@
    "halfBaths": 0,
    "sqft": 1300,
    "type": "house",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
-    "months": null,
+    "months": 6,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "Starts with a 6-month lease, ask about 2 years"
    },
    "available": "2026-12-15",
    "listed": "2026-12-29",
@@ -51026,12 +51404,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 3250
   },
   "zillow:82471191": {
    "id": "zillow:82471191",
@@ -51045,25 +51427,25 @@
    "lon": -157.82022,
    "rent": 2950,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1395,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2026-12-01",
    "listed": "2026-12-02",
@@ -51082,8 +51464,8 @@
     "https://photos.zillowstatic.com/fp/242eb719964c620f5c74de1a86bf9fe6-p_e.jpg",
     "https://photos.zillowstatic.com/fp/03bfc77c63c02be5c8c2099efab0c37d-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -51183,12 +51565,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 2950,
+   "aside": "One full bathroom and one half"
   },
   "zillow:72202371": {
    "id": "zillow:72202371",
@@ -51202,19 +51589,19 @@
    "lon": -158.01558,
    "rent": 2900,
    "beds": 3,
-   "fullBaths": 3,
-   "halfBaths": 0,
+   "fullBaths": 2,
+   "halfBaths": 1,
    "sqft": 1256,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
-    "note": ""
+    "allowed": true,
+    "note": "Dogs, Small Dogs"
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -51351,12 +51738,16 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": 1974,
+   "view": "",
+   "deposit": 2900
   },
   "zillow:463901657": {
    "id": "zillow:463901657",
@@ -51370,19 +51761,19 @@
    "lon": -157.80444,
    "rent": 2900,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1200,
    "type": "apartment",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
+    "stalls": 2,
     "note": ""
    },
    "lease": {
@@ -51414,8 +51805,8 @@
     "https://photos.zillowstatic.com/fp/25a90d61b92e1f0ebbf39dea327b622c-p_e.jpg",
     "https://photos.zillowstatic.com/fp/75b00216f87639fbec05379e8be4d3f4-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -51515,12 +51906,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 2900,
+   "aside": "One full bathroom and one half"
   },
   "zillow:2090744084": {
    "id": "zillow:2090744084",
@@ -51534,25 +51930,25 @@
    "lon": -158.1455,
    "rent": 2850,
    "beds": 3,
-   "fullBaths": 2,
-   "halfBaths": 0,
+   "fullBaths": 1,
+   "halfBaths": 1,
    "sqft": 1176,
    "type": "townhome",
-   "brief": true,
+   "brief": false,
    "furnished": "unknown",
-   "furnishedProof": "",
+   "furnishedProof": "Zillow lists it as furnished",
    "pets": {
-    "allowed": null,
+    "allowed": false,
     "note": ""
    },
    "parking": {
-    "stalls": null,
-    "note": ""
+    "stalls": 1,
+    "note": "Off-street parking, number not stated"
    },
    "lease": {
-    "months": null,
+    "months": 12,
     "short": false,
-    "note": "Length not stated, ask about 2 years"
+    "note": "One-year lease"
    },
    "available": "2027-01-04",
    "listed": "2026-12-03",
@@ -51577,8 +51973,8 @@
     "https://photos.zillowstatic.com/fp/1c18921faf41ffef1db4b06d9cef915a-p_e.jpg",
     "https://photos.zillowstatic.com/fp/07f5ea697557079e2969696e75fb8179-p_e.jpg"
    ],
-   "look": "empty",
-   "out": null,
+   "look": null,
+   "out": "One full bathroom and one half",
    "links": [
     {
      "name": "Zillow",
@@ -51683,12 +52079,17 @@
     }
    ],
    "firstSeen": "2026-12-29T02:36:34.469Z",
-   "lastSeen": "2026-12-29T02:36:34.469Z",
+   "lastSeen": "2026-12-29T03:04:43.977Z",
    "isNew": false,
    "back": false,
    "gone": null,
    "drop": null,
-   "unchecked": true
+   "unchecked": false,
+   "rentNote": "",
+   "built": null,
+   "view": "",
+   "deposit": 2850,
+   "aside": "One full bathroom and one half"
   }
  },
  "pages": {
@@ -53460,6 +53861,2790 @@
    "sqft": 1024,
    "type": "townhome",
    "available": null
+  },
+  "zillow:630877": {
+   "rent": 4200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4200,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1500,
+   "type": "house",
+   "available": null
+  },
+  "zillow:465499831": {
+   "rent": 4200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": null,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1538,
+   "type": "townhome",
+   "available": null
+  },
+  "zillow:443459984": {
+   "rent": 4200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": null,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 1560,
+   "type": "apartment",
+   "available": null
+  },
+  "zillow:465764815": {
+   "rent": 4200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 4,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4200,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1500,
+   "type": "apartment",
+   "available": null
+  },
+  "zillow:2102659157": {
+   "rent": 4100,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 14,
+    "short": false,
+    "note": "14 to 18-month lease, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": 2005,
+   "view": "",
+   "deposit": 4100,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1512,
+   "type": "house",
+   "available": "2026-12-07"
+  },
+  "zillow:72212502": {
+   "rent": 4100,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1127,
+   "type": "condo",
+   "available": "2027-01-02"
+  },
+  "zillow:713571": {
+   "rent": 4000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 2100,
+   "type": "house",
+   "available": "2026-12-19"
+  },
+  "zillow:595972": {
+   "rent": 4000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 2000,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1170,
+   "type": "apartment",
+   "available": "2027-01-01"
+  },
+  "zillow:635347": {
+   "rent": 4000,
+   "furnished": "partly",
+   "furnishedProof": "Partly, ask what stays",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": null,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1487,
+   "type": "house",
+   "available": null
+  },
+  "zillow:450167530": {
+   "rent": 4000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 1173,
+   "type": "townhome",
+   "available": null
+  },
+  "zillow:603488": {
+   "rent": 4000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1764,
+   "type": "house",
+   "available": "2026-12-07"
+  },
+  "zillow:72217620": {
+   "rent": 4000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1636,
+   "type": "apartment",
+   "available": "2027-01-15"
+  },
+  "zillow:2092133443": {
+   "rent": 4000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4000,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1556,
+   "type": "townhome",
+   "available": null
+  },
+  "zillow:589049": {
+   "rent": 3950,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3950,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1200,
+   "type": "house",
+   "available": null
+  },
+  "zillow:669969": {
+   "rent": 3950,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 6,
+    "short": false,
+    "note": "Starts with a 6-month lease, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1909,
+   "type": "house",
+   "available": null
+  },
+  "zillow:662662": {
+   "rent": 3900,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3900,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1021,
+   "type": "house",
+   "available": "2026-12-18"
+  },
+  "zillow:453015750": {
+   "rent": 3850,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3850,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1401,
+   "type": "condo",
+   "available": "2026-12-19"
+  },
+  "zillow:2060794322": {
+   "rent": 3800,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3800,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1104,
+   "type": "house",
+   "available": null
+  },
+  "zillow:460961628": {
+   "rent": 3800,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3800,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1008,
+   "type": "house",
+   "available": "2027-01-01"
+  },
+  "zillow:2079710864": {
+   "rent": 3800,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": null,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": 1991,
+   "view": "",
+   "deposit": null,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1635,
+   "type": "townhome",
+   "available": "2026-12-01"
+  },
+  "zillow:117891345": {
+   "rent": 3750,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": null,
+    "note": ""
+   },
+   "lease": {
+    "months": 6,
+    "short": false,
+    "note": "Starts with a 6-month lease, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3750,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1349,
+   "type": "house",
+   "available": "2026-12-15"
+  },
+  "zillow:467063713": {
+   "rent": 3750,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3750,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1259,
+   "type": "house",
+   "available": "2027-01-01"
+  },
+  "zillow:82457926": {
+   "rent": 3750,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": 2007,
+   "view": "",
+   "deposit": 3750,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1300,
+   "type": "house",
+   "available": null
+  },
+  "zillow:607474": {
+   "rent": 3700,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3700,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1200,
+   "type": "house",
+   "available": "2026-12-10"
+  },
+  "zillow:674504": {
+   "rent": 3700,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3700,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1501,
+   "type": "house",
+   "available": "2026-12-14"
+  },
+  "zillow:72186349": {
+   "rent": 3700,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Pets negotiable"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3700,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1126,
+   "type": "townhome",
+   "available": "2026-12-16"
+  },
+  "zillow:464692330": {
+   "rent": 3700,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3697,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1420,
+   "type": "apartment",
+   "available": null
+  },
+  "zillow:2105219381": {
+   "rent": 3700,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3700,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1278,
+   "type": "townhome",
+   "available": "2027-02-01"
+  },
+  "zillow:467280907": {
+   "rent": 3700,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Zillow says 6 months, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3700,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1056,
+   "type": "condo",
+   "available": "2027-01-12"
+  },
+  "zillow:51612796": {
+   "rent": 3600,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3600,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1363,
+   "type": "house",
+   "available": "2026-12-15"
+  },
+  "zillow:467266634": {
+   "rent": 3595,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3595,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1173,
+   "type": "townhome",
+   "available": "2027-01-01"
+  },
+  "zillow:702491": {
+   "rent": 3500,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1252,
+   "type": "house",
+   "available": null
+  },
+  "zillow:577703": {
+   "rent": 3500,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1200,
+   "type": "apartment",
+   "available": "2026-12-19"
+  },
+  "zillow:660568": {
+   "rent": 3500,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1060,
+   "type": "house",
+   "available": "2027-01-15"
+  },
+  "zillow:350818500": {
+   "rent": 3500,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "City And Mountain Views",
+   "deposit": 3500,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1800,
+   "type": "house",
+   "available": null
+  },
+  "zillow:697447": {
+   "rent": 3500,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Off-street parking, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1129,
+   "type": "house",
+   "available": null
+  },
+  "zillow:72205615": {
+   "rent": 3500,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": null,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3500,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1337,
+   "type": "townhome",
+   "available": "2026-12-01"
+  },
+  "zillow:667628": {
+   "rent": 3400,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3400,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 1335,
+   "type": "house",
+   "available": "2026-12-21"
+  },
+  "zillow:61729114": {
+   "rent": 3395,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3395,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1005,
+   "type": "townhome",
+   "available": null
+  },
+  "zillow:466950383": {
+   "rent": 3300,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3300,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1200,
+   "type": "house",
+   "available": "2026-12-20"
+  },
+  "zillow:607357": {
+   "rent": 3275,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3400,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1156,
+   "type": "house",
+   "available": "2026-12-09"
+  },
+  "zillow:580738": {
+   "rent": 3200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3200,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1360,
+   "type": "house",
+   "available": "2026-12-19"
+  },
+  "zillow:667064": {
+   "rent": 3200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "-Pets Negotiable"
+   },
+   "parking": {
+    "stalls": 5,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3200,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1100,
+   "type": "house",
+   "available": null
+  },
+  "zillow:665312": {
+   "rent": 3200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": null,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3200,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1212,
+   "type": "house",
+   "available": "2026-12-02"
+  },
+  "zillow:443589072": {
+   "rent": 3200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": null,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": 2022,
+   "view": "",
+   "deposit": null,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1100,
+   "type": "house",
+   "available": null
+  },
+  "zillow:72202794": {
+   "rent": 3200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Off-street parking, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3200,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1484,
+   "type": "townhome",
+   "available": "2027-01-05"
+  },
+  "zillow:72185559": {
+   "rent": 3050,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3050,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1023,
+   "type": "condo",
+   "available": "2026-12-01"
+  },
+  "zillow:586875": {
+   "rent": 3000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1736,
+   "type": "apartment",
+   "available": null
+  },
+  "zillow:666336": {
+   "rent": 3000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3280,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1400,
+   "type": "house",
+   "available": "2026-12-01"
+  },
+  "zillow:2060577940": {
+   "rent": 3000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1088,
+   "type": "townhome",
+   "available": "2026-12-31"
+  },
+  "zillow:466304873": {
+   "rent": 3000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3000,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1500,
+   "type": "house",
+   "available": "2027-01-01"
+  },
+  "zillow:457014042": {
+   "rent": 2999,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 2999,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1200,
+   "type": "apartment",
+   "available": "2026-12-10"
+  },
+  "zillow:466459593": {
+   "rent": 2980,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 6,
+    "short": false,
+    "note": "Starts with a 6-month lease, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 3250,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1300,
+   "type": "house",
+   "available": "2026-12-15"
+  },
+  "zillow:82471191": {
+   "rent": 2950,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 2950,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1395,
+   "type": "apartment",
+   "available": "2026-12-01"
+  },
+  "zillow:72202371": {
+   "rent": 2900,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": 1974,
+   "view": "",
+   "deposit": 2900,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1256,
+   "type": "townhome",
+   "available": null
+  },
+  "zillow:463901657": {
+   "rent": 2900,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 2900,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1200,
+   "type": "apartment",
+   "available": null
+  },
+  "zillow:2090744084": {
+   "rent": 2850,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Off-street parking, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 2850,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1176,
+   "type": "townhome",
+   "available": "2027-01-04"
+  },
+  "zillow:457129688": {
+   "rent": 7000,
+   "furnished": "no",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 7000,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1147,
+   "type": "condo",
+   "available": "2026-12-18"
+  },
+  "zillow:619033": {
+   "rent": 6900,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": 1966,
+   "view": "",
+   "deposit": 6900,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 2658,
+   "type": "house",
+   "available": "2027-01-01"
+  },
+  "zillow:614880": {
+   "rent": 6800,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 6800,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 2275,
+   "type": "house",
+   "available": "2026-12-20"
+  },
+  "zillow:615248": {
+   "rent": 6600,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": 1950,
+   "view": "",
+   "deposit": 6600,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 2826,
+   "type": "house",
+   "available": "2026-12-05"
+  },
+  "zillow:630869": {
+   "rent": 6600,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 6600,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 2752,
+   "type": "house",
+   "available": null
+  },
+  "zillow:466267980": {
+   "rent": 6500,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 6500,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 2881,
+   "type": "house",
+   "available": "2026-12-07"
+  },
+  "zillow:92357599": {
+   "rent": 6200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 6200,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 1942,
+   "type": "house",
+   "available": "2027-02-01"
+  },
+  "zillow:467018554": {
+   "rent": 6000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 6000,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 2128,
+   "type": "house",
+   "available": "2027-01-01"
+  },
+  "zillow:586837": {
+   "rent": 6000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 6000,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1808,
+   "type": "house",
+   "available": "2026-12-14"
+  },
+  "zillow:2062941246": {
+   "rent": 6000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 6000,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1148,
+   "type": "house",
+   "available": null
+  },
+  "zillow:592764": {
+   "rent": 5950,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": null,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5950,
+   "fullBaths": 4,
+   "halfBaths": 0,
+   "sqft": 1703,
+   "type": "house",
+   "available": null
+  },
+  "zillow:465014289": {
+   "rent": 5800,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5800,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1539,
+   "type": "townhome",
+   "available": null
+  },
+  "zillow:623537": {
+   "rent": 5780,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5780,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 2095,
+   "type": "house",
+   "available": "2026-12-25"
+  },
+  "zillow:589540": {
+   "rent": 5500,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5500,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 2574,
+   "type": "house",
+   "available": null
+  },
+  "zillow:588654": {
+   "rent": 5500,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5500,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 2200,
+   "type": "house",
+   "available": "2026-11-29"
+  },
+  "zillow:2087335979": {
+   "rent": 5500,
+   "furnished": "no",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5500,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1427,
+   "type": "townhome",
+   "available": null
+  },
+  "zillow:714842": {
+   "rent": 5250,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": null,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Zillow says month to month, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5250,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1700,
+   "type": "house",
+   "available": null
+  },
+  "zillow:608564": {
+   "rent": 5250,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5250,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1400,
+   "type": "house",
+   "available": "2026-12-01"
+  },
+  "zillow:713719": {
+   "rent": 5150,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5150,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 3967,
+   "type": "house",
+   "available": "2027-01-01"
+  },
+  "zillow:2108008938": {
+   "rent": 5000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": null,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5000,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1280,
+   "type": "house",
+   "available": "2026-12-07"
+  },
+  "zillow:596208": {
+   "rent": 5000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5000,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 2300,
+   "type": "house",
+   "available": "2026-12-22"
+  },
+  "zillow:466521583": {
+   "rent": 5000,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 24,
+    "short": false,
+    "note": "Two-year lease offered"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 5000,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1440,
+   "type": "apartment",
+   "available": "2027-01-01"
+  },
+  "zillow:82517585": {
+   "rent": 4950,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4950,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 2118,
+   "type": "house",
+   "available": "2027-02-01"
+  },
+  "zillow:635888": {
+   "rent": 4900,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4900,
+   "fullBaths": 3,
+   "halfBaths": 1,
+   "sqft": 2000,
+   "type": "house",
+   "available": "2027-02-01"
+  },
+  "zillow:715410": {
+   "rent": 4900,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 4,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4900,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 2532,
+   "type": "house",
+   "available": "2026-12-17"
+  },
+  "zillow:443458223": {
+   "rent": 4800,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Cats, Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4800,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1365,
+   "type": "house",
+   "available": "2027-02-01"
+  },
+  "zillow:466747022": {
+   "rent": 4800,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4800,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1474,
+   "type": "apartment",
+   "available": null
+  },
+  "zillow:59792017": {
+   "rent": 4695,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Small Dogs"
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4695,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1957,
+   "type": "house",
+   "available": null
+  },
+  "zillow:59791643": {
+   "rent": 4600,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": null,
+    "short": false,
+    "note": "Length not stated, ask about 2 years"
+   },
+   "renovated": false,
+   "description": "",
+   "built": 2001,
+   "view": "",
+   "deposit": 3200,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1800,
+   "type": "apartment",
+   "available": null
+  },
+  "zillow:616983": {
+   "rent": 4600,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4600,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1700,
+   "type": "apartment",
+   "available": null
+  },
+  "zillow:82447612": {
+   "rent": 4600,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4600,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1507,
+   "type": "townhome",
+   "available": "2027-01-05"
+  },
+  "zillow:119092833": {
+   "rent": 4500,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4500,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1722,
+   "type": "house",
+   "available": "2027-01-23"
+  },
+  "zillow:674635": {
+   "rent": 4400,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4400,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1754,
+   "type": "house",
+   "available": "2026-12-17"
+  },
+  "zillow:51613765": {
+   "rent": 4400,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": 2000,
+   "view": "",
+   "deposit": 4400,
+   "fullBaths": 3,
+   "halfBaths": 0,
+   "sqft": 1694,
+   "type": "house",
+   "available": "2026-12-17"
+  },
+  "zillow:649788": {
+   "rent": 4300,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4300,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1720,
+   "type": "house",
+   "available": "2026-12-01"
+  },
+  "zillow:649307": {
+   "rent": 4300,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Dogs, Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "Mountain Views",
+   "deposit": 4300,
+   "fullBaths": 1,
+   "halfBaths": 1,
+   "sqft": 1431,
+   "type": "house",
+   "available": "2026-12-24"
+  },
+  "zillow:693060": {
+   "rent": 4250,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": true,
+    "note": "Small Dogs"
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4250,
+   "fullBaths": 2,
+   "halfBaths": 0,
+   "sqft": 1559,
+   "type": "house",
+   "available": "2026-12-26"
+  },
+  "zillow:54895304": {
+   "rent": 4200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 2,
+    "note": ""
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": false,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4200,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1167,
+   "type": "house",
+   "available": "2027-01-15"
+  },
+  "zillow:586384": {
+   "rent": 4200,
+   "furnished": "unknown",
+   "furnishedProof": "Zillow lists it as furnished",
+   "rentNote": "",
+   "pets": {
+    "allowed": false,
+    "note": ""
+   },
+   "parking": {
+    "stalls": 1,
+    "note": "Parking mentioned, number not stated"
+   },
+   "lease": {
+    "months": 12,
+    "short": false,
+    "note": "One-year lease"
+   },
+   "renovated": true,
+   "description": "",
+   "built": null,
+   "view": "",
+   "deposit": 4200,
+   "fullBaths": 2,
+   "halfBaths": 1,
+   "sqft": 1188,
+   "type": "house",
+   "available": "2026-12-26"
   }
  },
  "summary": {
